@@ -1,7 +1,7 @@
 <!-- Walkable area map: canvas + real <button> nodes on top + a position marker.
      Tapping an available node moves the marker along the path (~250 ms per
      tile, instant with reduced motion), then opens the lesson. The marker is a
-     placeholder sprite until /pixel-art draws a lab figure (plan M1b). -->
+     researcher in lab coat (`map-marker`), standing on the path cell. -->
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
@@ -147,8 +147,8 @@ onBeforeUnmount(() => observer?.disconnect())
         </template>
       </div>
       <div v-if="markerCell && unlocked" class="map-marker" aria-hidden="true"
-        :style="{ left: markerCell.x * TILE * scale + 'px', top: (markerCell.y * TILE - 12) * scale + 'px' }">
-        <PixelSprite sprite="arrow-down" :scale="scale" />
+        :style="{ left: markerCell.x * TILE * scale + 'px', top: (markerCell.y * TILE - 9) * scale + 'px' }">
+        <PixelSprite sprite="map-marker" :scale="scale" />
       </div>
     </div>
     <p class="map-hint" aria-live="polite">{{ hint }}</p>

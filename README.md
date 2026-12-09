@@ -13,7 +13,7 @@ Gelernt wird in **Gebieten** (z. B. „Laborführerschein“, „Moleküle bauen
 **Fair:** keine Käufe, keine Währung, keine Tageslimits, keine Wartezeiten, keine Serien. Herzen gelten nur in einer Lektion und füllen sich durchs Lernen wieder auf. Alles läuft lokal im Browser, ohne Konto und ohne Server.
 
 ## Stand
-Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export. Labor, Periodensystem und Reaktionsbuch sind schon in der Navigation, kommen aber erst mit M2 und M3. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
+Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export, dazu die eigene Pixel-Grafik (Labor-Karte, Forscherfigur, Navigations-Icons, Abzeichen „Laborführerschein“). Labor, Periodensystem und Reaktionsbuch sind schon in der Navigation, kommen aber erst mit M2 und M3. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
 
 Der Spielstand liegt im Browser unter einem eigenen Schlüssel (`chemiewelten.save`) und kommt Lernwelten nicht in die Quere, auch wenn beide unter derselben Adresse laufen.
 

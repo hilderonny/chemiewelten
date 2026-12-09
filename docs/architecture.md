@@ -4,7 +4,7 @@
 | Milestone | Status | Plan |
 |---|---|---|
 | M1 Scaffold: code taken over from Lernwelten and trimmed (areas without worlds, no avatar/items/illustrations/share/generator), own save key, five-tab navigation, demo area `labor` | ✔ | `plans/M1-scaffold.md` |
-| M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | planned | `plans/M1b-art.md` |
+| M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | ✔ (owner approval of sprites pending) | `plans/M1b-art.md` |
 | M2 Chemistry data, interactive exercises (`build`, `lab`, `balance`), coach tutorials | planned | `plans/M2-lab-exercises.md` |
 | M3 Free lab (combine to discover), reaction book, periodic table | planned | `plans/M3-sandbox-and-elements.md` |
 | M4 First areas (content) | planned | `plans/M4-first-areas.md` |
@@ -38,8 +38,8 @@ The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 202
 - Dev only: `#/review?area=<id>` (content review), `#/styleguide`.
 
 ### Pixel system (`src/pixel/`, `src/map/`)
-- Palette (`palette.js`, the only place for colours, exposed as CSS variables by `css.js`), text sprites (`schema.js`), rasteriser (`raster.js`), sprite registry (`sprites/index.js`: icons, badge frames, biome tiles), badges (`badge.js`), area theme → CSS (`theme.js`).
-- Biomes (`biomes/`): `tech` (placeholder until `lab`, M1b).
+- Palette (`palette.js`, the only place for colours, exposed as CSS variables by `css.js`), text sprites (`schema.js`), rasteriser (`raster.js`), sprite registry (`sprites/index.js`: icons incl. 8×8 nav icons and the 16×16 `map-marker`, area badge symbols `sprites/area-icons.js`, badge frames, biome tiles), badges (`badge.js`), area theme → CSS (`theme.js`).
+- Biomes (`biomes/`): `lab` (lab floor, walkway, sink, benches, shelves, fume hood, safety shower, Erlenmeyer flask landmark).
 - Map generator (`map/generate.js`, deterministic per area id) and renderer (`map/render.js`).
 
 ## Cross-cutting mechanisms

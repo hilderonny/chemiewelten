@@ -1,8 +1,7 @@
 // Biome tilesets by id. Every id in BIOMES (content/schema.js) needs one here.
-import tech from './tech.js'
+import lab from './lab.js'
 
-// `tech` is a placeholder from Lernwelten until the biome `lab` is drawn (plan M1b).
-export const biomes = { tech }
+export const biomes = { lab }
 
 /** All sprites of a biome (for the registry and the tests). */
 export function biomeSprites(b) {

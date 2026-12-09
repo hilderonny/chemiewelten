@@ -9,7 +9,7 @@ All game art is **text**: rows of characters, one character = one palette colour
 
 ## 1. Read first
 - `src/pixel/palette.js` (32 colours with single-char keys; UI tokens; `PRIMARY_KEYS`/`ACCENT_KEYS`).
-- `src/pixel/schema.js` (`Sprite`, `sprite()`, `recolor()`), one existing module of the same kind (`src/pixel/sprites/icons.js`, `src/pixel/sprites/badges.js`, `src/pixel/biomes/tech.js`).
+- `src/pixel/schema.js` (`Sprite`, `sprite()`, `recolor()`), one existing module of the same kind (`src/pixel/sprites/icons.js`, `src/pixel/sprites/badges.js`, `src/pixel/biomes/lab.js`).
 - `docs/architecture.md` → "Pixel system".
 
 ## 2. Format
@@ -49,7 +49,7 @@ New art must look like it belongs to the existing set. Before drawing, render th
 - `path` and `water` (or a stand-in such as a rug) seamless, no outline; `pathEdge` a darker key that frames the path.
 - ≥ 4 decorations (16×16, 1 px `0` outline, standing on the bottom rows, 3–5 colours, light top left), each a different object typical of the place.
 - Landmark 32×32: one building/object, bottom aligned, door in the middle, outline.
-- Nodes: never draw new ones. `open` and `locked` are the `tech` sprites unchanged (via `recolor(..., {})`); `done` is the same shape with the **red flag unchanged** and only the stone recoloured to the biome colour (base, shade, highlight), e.g. `recolor(tech.tiles.node.done, { … })` (test).
+- Nodes: never draw new ones. `open` and `locked` are the `lab` sprites unchanged (via `recolor(..., {})`); `done` is the same shape with the **red flag unchanged** and only the stone recoloured to the biome colour (base, shade, highlight), e.g. `recolor(tech.tiles.node.done, { … })` (test).
 
 **Area badge symbol** (compare with all of `src/pixel/sprites/area-icons.js` once it exists, and look at the composed badges in the style guide)
 - One object, centred, filling the 16×16 field (≥ 12 px in its larger dimension, test), chunky shapes, no thin 1 px details except an outline-like line (string, rope).

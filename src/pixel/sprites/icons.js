@@ -80,8 +80,6 @@ export const arrowRight = sprite('arrow-right', `
   .00.....
 `)
 export const arrowLeft = { ...arrowRight, id: 'arrow-left', frames: arrowRight.frames.map((f) => f.map((r) => [...r].reverse().join(''))) }
-// Map position marker (placeholder until a lab figure is drawn): arrow-right transposed.
-export const arrowDown = { ...arrowRight, id: 'arrow-down', w: arrowRight.h, h: arrowRight.w, frames: arrowRight.frames.map((f) => [...f[0]].map((_, x) => f.map((r) => r[x]).join(''))) }
 
 export const book = sprite('book', `
   ........
@@ -117,7 +115,7 @@ export const sparkle = sprite('sparkle', `
 sparkle.fps = 6
 
 // Share: arrow out of a tray (profile „Link teilen“).
-// Bottom navigation: learn (map), me. Labor, Elemente and Buch use placeholder icons until M3.
+// Bottom navigation: learn (map), lab (flask), elements (atom), book (reaction book), me.
 export const navLearn = sprite('nav-learn', `
   ..0000..
   .0cBlG0.
@@ -138,8 +136,59 @@ export const navMe = sprite('nav-me', `
   0BBBBBb0
   00000000
 `)
-export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, arrowDown, book, sparkle,
-  navLearn, navMe]
+export const navLab = sprite('nav-lab', `
+  ..0000..
+  ..0cc0..
+  ..0cc0..
+  .0c5cc0.
+  .0cccc0.
+  0llllll0
+  0lGllGl0
+  00000000
+`)
+export const navElements = sprite('nav-elements', `
+  ..0000..
+  .0c..c0.
+  0c.00.c0
+  0.0RR0.0
+  0.0Rr0.0
+  0c.00.c0
+  .0c..c0.
+  ..0000..
+`)
+export const navBook = sprite('nav-book', `
+  ........
+  00000000
+  0550c550
+  0440c0c0
+  0550c0c0
+  0440clG0
+  0550c550
+  00000000
+`)
+
+// Map position marker: a researcher in lab coat and goggles, 16×16, bottom aligned.
+export const mapMarker = sprite('map-marker', `
+  ................
+  ................
+  ......0000......
+  .....0nnnn0.....
+  ....0nNNNNn0....
+  ....0c0000c0....
+  ....0aaaaaa0....
+  ....0aaAAaa0....
+  .....0aaaa0.....
+  ....00555500....
+  ...0555T55550...
+  ..0a55555554a0..
+  ...0555555540...
+  ...0554444540...
+  ....0110110.....
+  ....000.000.....
+`)
+
+export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle,
+  navLearn, navLab, navElements, navBook, navMe, mapMarker]
 
 // Achievement icons, 16×16, one per category (unearned = grey recolour).
 export const achMilestone = sprite('ach-milestone', `

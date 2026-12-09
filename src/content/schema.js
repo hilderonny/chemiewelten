@@ -100,8 +100,7 @@ export const Lesson = z.object({
 })
 
 // Map tilesets (src/pixel/biomes/<id>.js). New biome → tileset first, then add it here.
-// `tech` is a placeholder taken over from Lernwelten until the biome `lab` is drawn (plan M1b).
-export const BIOMES = ['tech']
+export const BIOMES = ['lab']
 
 export const Theme = z.object({
   primary: z.enum(PRIMARY_KEYS).describe('Palette key; buttons with white text'),

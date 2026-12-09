@@ -4,5 +4,6 @@
   "description": "Lerne das Labor kennen: Regeln, Geräte und wie du experimentierst.",
   "audience": { "minAge": 10, "maxAge": 14 },
   "unlock": {},
-  "lessons": ["sicher-im-labor"]
+  "lessons": ["sicher-im-labor"],
+  "badgeIcon": "area-labor"
 }

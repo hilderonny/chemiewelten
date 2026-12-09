@@ -70,7 +70,7 @@ describe('biomes', () => {
     const list = Object.values(biomes)
     expect(new Set(list.map((b) => b.background)).size, 'background unique per biome').toBe(list.length)
     const mask = (s) => s.frames[0].map((r) => r.replace(/[^.0]/g, 'x'))
-    const ref = biomes.tech.tiles.node
+    const ref = biomes.lab.tiles.node
     for (const b of list) {
       const n = b.tiles.node
       expect(n.open.frames, b.id).toEqual(ref.open.frames)
@@ -86,7 +86,7 @@ describe('biomes', () => {
 })
 
 describe('map generator', () => {
-  const biome = biomes.tech
+  const biome = biomes.lab
   const gen = (n, seed = 'labor') => generateMap({ lessonCount: n, biome, seed })
   const key = (p) => `${p.x},${p.y}`
 
@@ -151,11 +151,10 @@ describe('area badges', () => {
     }
     expect(Sprite.safeParse(badgeSprite(defaultTheme, { earned: false })).success).toBe(true)
   })
-  // Badge symbols are drawn with /pixel-art (plan M1b); until then an area
-  // without `badgeIcon` shows the biome landmark. Symbols that exist must follow the shared look.
-  it('area badge symbols follow the shared look', () => {
+  it('every area has its own 16×16 badge symbol in the shared look', () => {
     const icons = new Set()
-    for (const a of areas.filter((x) => x.badgeIcon)) {
+    for (const a of areas) {
+      expect(a.badgeIcon, `${a.id} badgeIcon`).toBeTruthy()
       const icon = getSprite(a.badgeIcon)
       expect(icon, a.badgeIcon).toBeTruthy()
       expect([icon.w, icon.h]).toEqual([16, 16])
@@ -174,14 +173,14 @@ describe('area badges', () => {
     expect(new Set(ids).size).toBe(ids.length)
   })
   it('draws one pip per tier, also on the locked badge', () => {
-    const theme = { primary: 'b', accent: 'T', biome: 'tech' }
+    const theme = { primary: 'b', accent: 'T', biome: 'lab' }
     const pips = (s) => [...s.frames[0][28]].filter((c) => c === '5').length
     expect(pips(badgeSprite(theme, { tier: 3 }))).toBe(3)
     expect(pips(badgeSprite(theme, { tier: 3, earned: false }))).toBe(3)
     expect(pips(badgeSprite(theme))).toBe(0)
   })
   it('replaces every frame placeholder (no stray frame colours)', () => {
-    const s = badgeSprite({ primary: 'b', accent: 'T', biome: 'tech' })
+    const s = badgeSprite({ primary: 'b', accent: 'T', biome: 'lab' })
     const rows = s.frames[0]
     expect(rows[1][14]).toBe('b') // ring = primary
     expect(rows[4][14]).toBe('T') // inner ring = accent

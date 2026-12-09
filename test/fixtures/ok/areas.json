@@ -1,4 +1,4 @@
 {
-  "theme": { "primary": "t", "accent": "T", "icon": "🧪", "biome": "tech" },
+  "theme": { "primary": "t", "accent": "T", "icon": "🧪", "biome": "lab" },
   "areas": ["basics", "advanced"]
 }

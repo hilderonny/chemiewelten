@@ -21,6 +21,6 @@
 3. Docs: `docs/architecture.md` (Progress M1b ✔, Pixel system), `docs/assumptions.md` (mark 3–5 as resolved by appending a new entry), `CLAUDE.md` status.
 
 ## 3. Acceptance
-- [ ] Tests, validate, build green
+- [x] Tests, validate, build green
 - [ ] Owner approved the sprites in `#/styleguide`
-- [ ] No `tech`, `arrow-down` or placeholder nav icons left
+- [x] No `tech`, `arrow-down` or placeholder nav icons left
