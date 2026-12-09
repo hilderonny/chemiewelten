@@ -13,7 +13,7 @@ Gelernt wird in **Gebieten** (z. B. „Laborführerschein“, „Moleküle bauen
 **Fair:** keine Käufe, keine Währung, keine Tageslimits, keine Wartezeiten, keine Serien. Herzen gelten nur in einer Lektion und füllen sich durchs Lernen wieder auf. Alles läuft lokal im Browser, ohne Konto und ohne Server.
 
 ## Stand
-Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export, dazu die eigene Pixel-Grafik (Labor-Karte, Forscherfigur, Navigations-Icons, Abzeichen „Laborführerschein“). Labor, Periodensystem und Reaktionsbuch sind schon in der Navigation, kommen aber erst mit M2 und M3. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
+Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export, dazu die eigene Pixel-Grafik (Labor-Karte, Forscherfigur, Navigations-Icons, Abzeichen „Laborführerschein“). Mit M2 kamen die Chemie-Daten (alle 118 Elemente, 91 Stoffe, 54 Reaktionen) und die drei interaktiven Aufgabentypen dazu: Molekül bauen, Laborbank und Gleichungs-Waage, jeweils mit Coach-Schritten, die die Bedienung erklären. Zum Ausprobieren gibt es die Beispiellektion „Erste Experimente“ im Laborführerschein. Freies Labor, Periodensystem und Reaktionsbuch sind schon in der Navigation, kommen aber erst mit M3. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
 
 Der Spielstand liegt im Browser unter einem eigenen Schlüssel (`chemiewelten.save`) und kommt Lernwelten nicht in die Quere, auch wenn beide unter derselben Adresse laufen.
 
@@ -31,8 +31,9 @@ Inhalte prüfen: `npm run dev`, dann `#/review?area=<gebiet>`. Styleguide: `#/st
 
 ## Aufbau
 
-- `src/content/`: Gebiete und Lektionen (JSON), Erfolge, Schemas
-- `src/lib/`: Spielregeln (`progression.js`) und Antwortprüfung (`grade.js`)
+- `src/content/`: Gebiete und Lektionen (JSON), Chemie-Daten (`chem/`), Erfolge, Schemas
+- `src/lib/`: Spielregeln (`progression.js`), Antwortprüfung (`grade.js`) und Chemie-Regeln (`chem.js`)
+- `src/components/exercises/`: Aufgaben, Molekül-Baukasten, Laborbank, Gleichungs-Waage, Coach
 - `src/stores/game.js`: Spielstand
 - `src/pixel/`, `src/map/`: Pixel-Grafik und Gebietskarten
 - `plans/`: Meilensteine · `docs/`: Architektur, Annahmen, Inhaltsregeln

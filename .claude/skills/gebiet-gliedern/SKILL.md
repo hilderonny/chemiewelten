@@ -23,6 +23,8 @@ Ask the owner in **one** message, offering defaults they can just confirm: for a
 - `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements „Du kannst …“.
 - Progression: each lesson builds only on earlier lessons of this area and on the prerequisite areas; the first lesson needs only those.
 - Fit the age of `area.audience`: the younger, the smaller the steps (one concept per lesson) and the more concrete the goals.
+- Plan where the controls of the interactive exercises (molecule builder, lab bench and its tools, equation balance) are introduced: each control once, in the first lesson that needs it (coach steps), never before the player can understand what it does. Name it in that lesson's `topic`. Goals that are about doing chemistry (build, experiment, balance) should be checkable with the interactive types.
+- Check that the substances and reactions the area needs exist in `src/content/chem/` or list the missing ones for the lesson session.
 - Do not change `area.json` `lessons` here (it lists only lessons whose file exists).
 
 ## 4. Check

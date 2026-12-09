@@ -53,6 +53,14 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 | `order` | 3–6 items listed in the **correct** order (the app shuffles). The order must be objectively determined. |
 | `match` | 3–5 pairs, every right side unique. |
 | `input` | Answer is 1–3 words. List common spelling variants in `answers` (grading ignores case and extra spaces). |
+| `build` | `elements`: the tray (builder elements only, the needed ones plus at most 1–2 extra). `target: { substance }` when exactly that molecule counts; `target: { formula }` when every isomer counts, `accept` to allow only some of them. At most 12 atoms, no rings (5×5 grid, neighbour bonds). |
+| `lab` | `shelf` 2–6 substances, `tools` only those the task needs. `goal: { reaction: [ids] }` (one must happen; the validator checks it can) or `goal: { question }` (experiment, then answer what was observed). The prompt says what to do, not which button. |
+| `balance` | `reaction` with an equation of 2–5 substances; the answer is the smallest whole-number coefficients (data guarantees them). |
+
+### Coach (interactive exercises)
+- The first exercise that uses a control introduces it with a coach step (`target` = tool id): `tray`, `stage`, `bond`, `check` for `build`; `shelf`, `beaker`, `check` plus each used tool (`heat`, `stir`, `catalyst`, `light`, `current`) for `lab`; `coef`, `check` for `balance`. The validator rejects a tool used before its coach step.
+- 1–5 steps, each one short instruction (du). Prefer a real event as `until` (`atom-placed`, `bond-changed`, `added`, `heat-on`, `stirred`, `catalyst-added`, `light-on`, `current-on`, `reaction`, `coef-changed`); use `tap` (button „Weiter“) only for explanations.
+- Coached exercises cost no hearts; later exercises of the same type without coach are the real check. `hint` (optional) replaces the default help of the „?“ button.
 
 ### Code in exercises
 - Every type may have `code`: a snippet shown as a code block below the prompt (no syntax highlighting; keep lines ≤ 40 characters where possible, long lines scroll inside the block).
@@ -82,4 +90,7 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
 
 ## Subject rules
 ### Chemistry
-- Added with M2 (interactive exercise types, chemistry data) and M4 (first areas): analogies, notation of formulas, which models are used at which age.
+- **Formulas in text** with Unicode subscripts (H₂O, CO₂, Ca(OH)₂); in data files (`formula`) ASCII (`H2O`, `Ca(OH)2`), the app converts.
+- **Model level:** atoms as balls with a fixed number of bonds (valence: H 1, O 2, N 3, C 4, F/Cl/Br/I 1, S 2); no charges, lone pairs or orbitals. Salts and ions only as substances with name and formula.
+- **Data first:** every substance, reaction and element used in a lesson exists in `src/content/chem/`. New reaction → reactants, conditions, products, balanced equation, effects, a German `text` (explains what happens and why) and a `hint` (riddle, does not give away the reactants by name). New element in a substance → `discoverable: true` and a `fact` (one sentence a 10-year-old understands).
+- **Safety:** substances that are dangerous for children carry `danger`; lessons using them include a learn card or tip that this happens only in the virtual lab. Household experiments get „Nur zusammen mit Erwachsenen ausprobieren.“

@@ -1,0 +1,11 @@
+[
+{"when": {"anyOf": ["gold"]}, "text": "Gold ist ein Edelmetall: Es reagiert fast mit nichts. Darum glänzt Goldschmuck auch nach Jahrhunderten noch."},
+{"when": {"elementCategory": "noble-gas"}, "text": "Edelgase wie Helium, Neon und Argon reagieren so gut wie nie. Darum heißen sie „edel“."},
+{"when": {"anyOf": ["sand"]}, "text": "Sand ist sehr beständig. Nur in großer Hitze und mit ganz besonderen Stoffen reagiert er."},
+{"when": {"missing": "heat"}, "text": "Fast! Diese Stoffe brauchen noch Wärme – vielleicht mehr, als du gerade gibst."},
+{"when": {"missing": "catalyst"}, "text": "Fast! Hier fehlt ein Helfer, der die Reaktion anstößt: ein Katalysator."},
+{"when": {"missing": "light"}, "text": "Fast! Diese Stoffe brauchen Licht, damit es losgeht."},
+{"when": {"missing": "current"}, "text": "Fast! Hier fehlt elektrischer Strom."},
+{"when": {"missing": "stir"}, "text": "Fast! Rühr mal um."},
+{"when": {}, "text": "Nichts passiert. Diese Stoffe reagieren unter diesen Bedingungen nicht miteinander."}
+]

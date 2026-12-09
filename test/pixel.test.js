@@ -4,6 +4,8 @@ import { readFileSync } from 'node:fs'
 import { Sprite } from '../src/pixel/schema.js'
 import { palette, hex, contrast, TEXT_PAIRS, PRIMARY_KEYS, ACCENT_KEYS, ui } from '../src/pixel/palette.js'
 import { allSprites, getSprite } from '../src/pixel/sprites/index.js'
+import { rasterLine } from '../src/pixel/raster.js'
+import { builderElements } from '../src/content/chem/index.js'
 import { biomes } from '../src/pixel/biomes/index.js'
 import { BIOMES } from '../src/content/schema.js'
 import { areas, areaTheme, badgeOf, defaultTheme } from '../src/content/index.js'
@@ -185,5 +187,21 @@ describe('area badges', () => {
     expect(rows[1][14]).toBe('b') // ring = primary
     expect(rows[4][14]).toBe('T') // inner ring = accent
     expect(pixels(s).flat().filter(Boolean).length).toBeGreaterThan(500)
+  })
+})
+
+describe('lab art', () => {
+  it('every builder element has an atom sprite', () => {
+    for (const e of builderElements) expect(getSprite(`atom-${e.symbol.toLowerCase()}`), e.symbol).toBeTruthy()
+  })
+  it('every substance look and lab tool has a sprite', () => {
+    for (const id of ['bottle', 'powder', 'lump', 'metal', 'gas', 'beaker', 'burner', 'burner-low', 'burner-high', 'stirrer', 'lamp', 'battery', 'catalyst', 'thermo-warm', 'thermo-cold', 'bubble', 'smoke', 'spark', 'fire', 'flakes', 'pan', 'balance-stand']) {
+      expect(getSprite(id), id).toBeTruthy()
+    }
+  })
+  it('rasterLine draws a connected line with the given width', () => {
+    expect(rasterLine(0, 0, 3, 0, '0')).toEqual([[0, 0, '0'], [1, 0, '0'], [2, 0, '0'], [3, 0, '0']])
+    expect(rasterLine(0, 0, 2, 2, '0').map(([x, y]) => `${x},${y}`)).toEqual(['0,0', '1,1', '2,2'])
+    expect(rasterLine(0, 0, 2, 0, '0', 2)).toHaveLength(8) // 2×2 brush along 3 pixels
   })
 })

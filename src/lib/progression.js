@@ -114,3 +114,12 @@ export function achievementProgress(def, stats) {
 export function newAchievements(defs, stats, earned) {
   return defs.filter((d) => !earned[d.id] && achievementProgress(d, stats).done).map((d) => d.id)
 }
+
+/**
+ * Hearts a wrong answer costs: 0 for exercises with a coach (tutorials are
+ * for learning the controls, never a penalty), else 1. A coached mistake
+ * also does not count against the lesson's stars.
+ */
+export function heartCost(exercise) {
+  return exercise.coach?.length ? 0 : 1
+}

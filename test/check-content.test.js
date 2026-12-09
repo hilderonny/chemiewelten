@@ -1,6 +1,6 @@
 // Area, outline and lesson rules of the content checker, run on fixture content.
 import { describe, it, expect } from 'vitest'
-import { cpSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { checkContent } from '../scripts/lib/check-content.mjs'
@@ -112,4 +112,27 @@ describe('checkContent lesson steps', () => {
     expect(p).toMatch(/last step must be an exercise/)
     expect(p).toMatch(/duplicate step ids/)
   })
+
+  it('rejects a lab tool used before a coach step introduces it (tutorial guard)', async () => {
+    const root = variant(({ file, edit }) => {
+      const dir = file('areas/basics/lessons')
+      const name = readdirSync(dir)[0]
+      edit(`areas/basics/lessons/${name}`, (l) => {
+        l.steps.push({ id: 'lab1', type: 'lab', prompt: 'p', explanation: 'x', shelf: ['kupfer', 'sauerstoff'], tools: ['heat'], goal: { reaction: ['kupfer-oxidiert'] },
+          coach: [{ target: 'shelf', text: 't', until: 'tap' }, { target: 'beaker', text: 't', until: 'added' }, { target: 'check', text: 't', until: 'tap' }] })
+      })
+    })
+    expect((await problemsOf(root)).join()).toMatch(/tool "heat" is used before a coach step introduces it/)
+  })
+
+  it('rejects a lab goal the shelf cannot reach', async () => {
+    const root = variant(({ file, edit }) => {
+      const name = readdirSync(file('areas/basics/lessons'))[0]
+      edit(`areas/basics/lessons/${name}`, (l) => {
+        l.steps.push({ id: 'lab1', type: 'lab', prompt: 'p', explanation: 'x', shelf: ['kupfer'], tools: [], goal: { reaction: ['kupfer-oxidiert'] } })
+      })
+    })
+    expect((await problemsOf(root)).join()).toMatch(/kupfer-oxidiert cannot happen/)
+  })
 })
+

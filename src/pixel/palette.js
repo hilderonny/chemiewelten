@@ -71,3 +71,13 @@ export function contrast(hexA, hexB) {
   const [x, y] = [lum(hexA), lum(hexB)].sort((m, n) => n - m)
   return (x + 0.05) / (y + 0.05)
 }
+
+/** German colour words for text descriptions (lab effects); never shown without text. */
+export const COLOR_NAMES = {
+  0: 'schwarz', 1: 'schwarz', 2: 'grau', 3: 'grau', 4: 'hellgrau', 5: 'weiß',
+  r: 'dunkelrot', R: 'rot', p: 'rosa', o: 'rotbraun', O: 'orange', y: 'ockergelb', Y: 'gelb',
+  g: 'dunkelgrün', G: 'grün', l: 'hellgrün', t: 'blaugrün', T: 'türkis',
+  b: 'dunkelblau', B: 'blau', c: 'hellblau', v: 'violett', V: 'violett',
+  n: 'dunkelbraun', N: 'braun', k: 'hellbraun', s: 'beige', S: 'hellbeige',
+  a: 'hautfarben', A: 'hautfarben', e: 'braun', E: 'dunkelbraun',
+}

@@ -3,8 +3,10 @@
 import { readdir, readFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { AreaIndex, Area, Lesson, Outline } from '../../src/content/schema.js'
+import { z } from 'zod'
+import { AreaIndex, Area, Lesson, Outline, Element, Substance, Reaction, NoReaction, INTERACTIVE_TYPES } from '../../src/content/schema.js'
 import { checkExercise, checkLesson, checkOutline, checkAreaGraph } from '../../src/content/checks.js'
+import { checkChemData, checkChemExercise, checkTutorials, unreachableSubstances } from '../../src/content/chem-checks.js'
 
 export { checkExercise }
 export const CONTENT_DIR = new URL('../../src/content/', import.meta.url).pathname
@@ -17,12 +19,33 @@ const jsonIds = async (p) => existsSync(p)
   ? (await readdir(p)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
   : []
 
-/** Checks `<root>/areas.json` and every `<root>/areas/<id>/`. */
+const CHEM_FILES = { elements: ['elements.json', Element], substances: ['substances.json', Substance], reactions: ['reactions.json', Reaction], noReaction: ['no-reaction.json', NoReaction] }
+
+/** Reads and schema-checks `<dir>/*.json` of the chemistry data. Returns `{ data, problems }`. */
+export async function loadChemData(dir = join(CONTENT_DIR, 'chem')) {
+  const problems = []
+  const data = {}
+  for (const [key, [file, schema]] of Object.entries(CHEM_FILES)) {
+    const p = join(dir, file)
+    const r = z.array(schema).safeParse(await readJson(p))
+    if (!r.success) { problems.push(`${p}: ${r.error.message}`); data[key] = [] } else data[key] = r.data
+  }
+  return { data, problems }
+}
+
+/** Checks `<root>/areas.json`, every `<root>/areas/<id>/` and the chemistry data (`<root>/chem/`, default: the app's). */
 export async function checkContent(root = CONTENT_DIR) {
   const problems = []
   const warnings = []
   const add = (where, msg) => problems.push(`${where}: ${msg}`)
   const graph = [] // { ref, unlock } of every valid area
+  const played = [] // { where, lesson } in play order (tutorial guard)
+  const chemDir = existsSync(join(root, 'chem')) ? join(root, 'chem') : join(CONTENT_DIR, 'chem')
+  const chem = await loadChemData(chemDir)
+  problems.push(...chem.problems)
+  const chemResult = checkChemData(chem.data)
+  for (const msg of chemResult.problems) add(chemDir, msg)
+  warnings.push(...chemResult.warnings)
 
   const indexPath = join(root, 'areas.json')
   if (!existsSync(indexPath)) { add(root, 'missing areas.json'); return { problems, warnings, areaIds: new Set() } }
@@ -51,6 +74,8 @@ export async function checkContent(root = CONTENT_DIR) {
       if (!l.success) { add(p, l.error.message); continue }
       if (l.data.id !== id) add(p, `id "${l.data.id}" must match file name`)
       for (const msg of checkLesson(l.data)) add(p, msg)
+      for (const st of l.data.steps) if (INTERACTIVE_TYPES.includes(st.type)) for (const msg of checkChemExercise(st, chem.data)) add(p, msg)
+      played.push({ where: `${areaId}/${id}`, lesson: l.data })
     }
 
     const outlinePath = join(areaDir, 'outline.json')
@@ -64,5 +89,8 @@ export async function checkContent(root = CONTENT_DIR) {
     }
   }
   for (const msg of checkAreaGraph(graph)) add(root, msg)
+  for (const msg of checkTutorials(played)) add(root, msg)
+  const unreachable = unreachableSubstances(played, chem.data)
+  if (unreachable.length) warnings.push(`${unreachable.length} substances are on no lesson shelf and made by no reaction: ${unreachable.join(', ')}`)
   return { problems, warnings, areaIds }
 }

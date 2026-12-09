@@ -4,8 +4,8 @@
 | Milestone | Status | Plan |
 |---|---|---|
 | M1 Scaffold: code taken over from Lernwelten and trimmed (areas without worlds, no avatar/items/illustrations/share/generator), own save key, five-tab navigation, demo area `labor` | ✔ | `plans/M1-scaffold.md` |
-| M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | ✔ (owner approval of sprites pending) | `plans/M1b-art.md` |
-| M2 Chemistry data, interactive exercises (`build`, `lab`, `balance`), coach tutorials | planned | `plans/M2-lab-exercises.md` |
+| M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | ✔ | `plans/M1b-art.md` |
+| M2 Chemistry data, interactive exercises (`build`, `lab`, `balance`), coach tutorials | ✔ | `plans/M2-lab-exercises.md` |
 | M3 Free lab (combine to discover), reaction book, periodic table | planned | `plans/M3-sandbox-and-elements.md` |
 | M4 First areas (content) | planned | `plans/M4-first-areas.md` |
 
@@ -18,14 +18,30 @@ The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 202
 - `areas.json` (`AreaIndex`): default `theme` (`primary`/`accent` palette keys, `biome`, emoji `icon`) and `areas` (ids in display order).
 - `areas/<id>/area.json` (`Area`): `id`, `title`, `description`, `audience {minAge, maxAge}` (advisory only), `theme?` (partial override), `badgeIcon?` (16×16 sprite id; default: biome landmark), `unlock {minLevel?, after?: [areaId]}`, `lessons[]` (path order, only existing files).
 - `areas/<id>/outline.json` (`Outline`): `areaId`, `lessons [{ id, title, topic, goals[] }]`; not loaded by the app (checker and dev review page only, `outlines.dev.js`).
-- `areas/<id>/lessons/<id>.json` (`Lesson`): `steps` interleave learn cards and exercises (`choice`, `multi`, `truefalse`, `gap`, `order`, `match`, `input`). Lessons are lazy-loaded; only titles are bundled eagerly (Vite plugin `lessonTitles` in `vite.config.js`).
+- `areas/<id>/lessons/<id>.json` (`Lesson`): `steps` interleave learn cards and exercises (`choice`, `multi`, `truefalse`, `gap`, `order`, `match`, `input` and the interactive `build`, `lab`, `balance`). Lessons are lazy-loaded; only titles are bundled eagerly (Vite plugin `lessonTitles` in `vite.config.js`).
 - `index.js`: `areas`, `getArea`, `areaTheme`, `badgeOf`, `hasLesson`, `lessonFileIds`, `lessonTitle`, `loadLesson`, `areaLabel`.
 - `checks.js`: pure content rules (lesson structure, outline consistency, unlock graph) used by the validator and the review page.
+- `chem/`: chemistry data, see „Chemistry data and rules“. `chem-checks.js`: pure checks of that data, of interactive exercises against it and the tutorial guard.
 - `achievements.js`: definitions (`stat`, numeric `goal`, `category`), derived from the save only.
 
 ### Game rules (`src/lib/progression.js`) and grading (`src/lib/grade.js`)
 - XP (10 per exercise on first clear, +20 flawless), stars, levels (`xpForLevel`), hearts per lesson (3, 4 from level 5, 5 from level 10), area unlock, badges, achievement stats. Pure and tested.
 - `grade(ex, response)` and `solutionText(ex)` per exercise type.
+- `heartCost(ex)`: 0 for exercises with a `coach` (a mistake there costs no heart and does not count against the stars), else 1.
+
+### Chemistry data and rules (`src/content/chem/`, `src/lib/chem.js`)
+- `elements.json` (`Element`): all 118 elements `{ number, symbol, name, group (null for La–Lu, Ac–Lr), period, category, state, valence?, color?, shade?, fact?, discoverable }`. Builder elements (H, C, N, O, F, Cl, S, Br, I) have `valence` and atom colours (palette keys). `discoverable` ⇔ the element occurs in a substance; then `fact` is required.
+- `substances.json` (`Substance`): `{ id, name, formula?, state, look { kind: bottle|powder|lump|gas|metal, color }, molecule?, danger? }`; `molecule` = `{ atoms, bonds: [[i, j, order]] }` for covalent molecules (≤ 12 atoms); `formula` omitted only for mixtures (red cabbage juice, starch).
+- `reactions.json` (`Reaction`): `{ id, kind, name, reactants (≤ 3), conditions { heat: low|high, stir, catalyst: substanceId, light, current }, products, equation?, effects, text, hint }`. `equation` is required except for `dissolving` and `indicator`; effects: `bubbles`, `flame`, `glow`, `smoke`, `warm`, `cold`, `spark`, `color:<key>`, `precipitate:<key>`. Chains (copper → copper oxide → copper sulfate → copper, water ⇄ hydrogen + oxygen) serve the free lab (M3).
+- `no-reaction.json` (`NoReaction`): hints `{ when { anyOf?, elementCategory?, missing? }, text }`, most specific first, last one the catch-all.
+- `index.js`: `chemData`, `getElement`, `getSubstance`, `getReaction`, `formulaOf`, `valenceOf`, `builderElements`. `effects.js`: German sentences for effects (aria-live text).
+- `src/lib/chem.js` (pure, tested, no simulation or randomness): `parseFormula`, `prettyFormula` (Unicode subscripts), `atomCounts`, `elementBalance`, `isBalanced`, `smallestCoefs`, `equationText`, `moleculeFormula` (Hill order), `freeValences`, `isComplete`, `sameMolecule` (graph isomorphism; drawing order irrelevant), `missingConditions`, `react(contents, conditions, data)` → `{ reaction }` (most reactants, then most conditions, then data order; `heat: high` meets `low`; extra substances and conditions do not hurt) or `{ none, missing }` with the first fitting no-reaction hint.
+
+### Interactive exercises and coach (`src/components/exercises/`)
+- `ExerciseView` dispatches `build` → `BuildExercise` (tray, 5×5 stage, „Bindung“ mode, auto-docking of neighbours, bonds as pixel lines), `lab` → `LabExercise` (shelf, beaker, tools heat/stir/catalyst/light/current, `react` after every action, one reaction per action, products stay in the beaker, max. 3 added substances) with `LabStage` (one canvas: beaker, burner, tools, effects for ~2 s at 6 fps, then the final state; reduced motion: final state at once), `balance` → `BalanceExercise` (steppers 1–12, tilting balance, per-element table with ✓/✗).
+- Input: tap-then-tap, drag (pointer, also touch) and keyboard (all controls are buttons). Responses: `build` molecule, `lab` `{ reactions, option? }`, `balance` coefficients.
+- Coach: `coach` steps `{ target: toolId, text, until: event }`; `CoachOverlay` highlights `[data-tool=<target>]` (the „Prüfen“ button is `check`), „Weiter“ for `until: tap`, always „Überspringen“. Components emit the events (`atom-placed`, `bond-changed`, `added`, `heat-on`, `stirred`, `catalyst-added`, `light-on`, `current-on`, `reaction`, `coef-changed`). The „?“ button replays the coach or shows `hint` / a short help per type.
+- Tutorial guard (validator): walking areas, lessons and steps in play order, every tool an exercise uses (`toolsOf`) must have been the `target` of a coach step in that or an earlier exercise.
 
 ### Save game (`src/stores/game.js`)
 - Pinia store, persisted under **`chemiewelten.save`** (never `lernwelten.save`: both apps share the GitHub Pages origin). Shape `SaveGame` v1: `app: "chemiewelten"`, `version`, `profile {name, age}`, `xp`, `completed {"area/lesson": {stars}}`, `badges {areaId: {earnedAt, seen}}`, `achievements {id: {earnedAt, seen}}`, `seenLevel`.
@@ -38,15 +54,21 @@ The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 202
 - Dev only: `#/review?area=<id>` (content review), `#/styleguide`.
 
 ### Pixel system (`src/pixel/`, `src/map/`)
-- Palette (`palette.js`, the only place for colours, exposed as CSS variables by `css.js`), text sprites (`schema.js`), rasteriser (`raster.js`), sprite registry (`sprites/index.js`: icons incl. 8×8 nav icons and the 16×16 `map-marker`, area badge symbols `sprites/area-icons.js`, badge frames, biome tiles), badges (`badge.js`), area theme → CSS (`theme.js`).
+- Palette (`palette.js`, the only place for colours, exposed as CSS variables by `css.js`), text sprites (`schema.js`), rasteriser (`raster.js`, incl. `rasterLine`/`drawLine` for bonds, rods, wires and the balance beam), sprite registry (`sprites/index.js`: icons incl. 8×8 nav icons and the 16×16 `map-marker`, area badge symbols `sprites/area-icons.js`, lab sprites `sprites/lab.js` (atom template, beaker, burner off/low/high, shelf looks, tools, effects, balance), atoms `sprites/atoms.js` (`atom-<symbol>`, palette swap per builder element), badge frames, biome tiles), German colour words `COLOR_NAMES`, badges (`badge.js`), area theme → CSS (`theme.js`).
 - Biomes (`biomes/`): `lab` (lab floor, walkway, sink, benches, shelves, fume hood, safety shower, Erlenmeyer flask landmark).
 - Map generator (`map/generate.js`, deterministic per area id) and renderer (`map/render.js`).
 
 ## Cross-cutting mechanisms
 - **Fairness:** no timers, limits, currency or streaks; hearts are lesson-local; badges and achievements are never taken away.
 - **Accessibility:** 360 px width, touch targets ≥ 44 px, status never by colour alone, `prefers-reduced-motion` disables animations.
-- **Validation:** `npm run validate` (`scripts/validate-content.mjs` → `scripts/lib/check-content.mjs`) checks schema, ids vs. folders, outline consistency and the unlock graph; the same check runs in `npm test`.
+- **Validation:** `npm run validate` (`scripts/validate-content.mjs` → `scripts/lib/check-content.mjs`) checks schema, ids vs. folders, outline consistency, the unlock graph, the chemistry data (118 elements, references, molecules fill valences and match formulas, balanced equations with smallest coefficients, no two reactions with the same input), interactive exercises (builder elements, reachable lab goals, equations) and the tutorial guard; substances no lesson shelf offers and no reaction makes are a warning. The same check runs in `npm test`.
 - **Deployment:** GitHub Actions (`.github/workflows/deploy.yml`) runs tests, validate and build and deploys `dist/` to GitHub Pages on push to `main`. PWA via vite-plugin-pwa with its own `cacheId`.
+
+## Decisions M2
+- Chemistry is data plus pure rules (`chem.js`), no simulation; the lab only shows what a reaction entry says.
+- The builder uses a square grid with neighbour bonds only (enough for school molecules up to 12 atoms, no rings); a placed atom docks to neighbours with free bonds.
+- Coached exercises are free (no heart, no mistake); every tool is introduced once by a coach step before it is used (validator).
+- Effects play once (~2 s) and then hold still; no endless animation.
 
 ## Decisions M1
 - Copy and trim instead of a shared package; Chemiewelten evolves on its own.

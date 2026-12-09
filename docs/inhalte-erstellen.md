@@ -17,6 +17,7 @@ Die Inhalte von Chemiewelten schreiben Claude-Code-Sessions mit Projekt-Skills. 
 - `src/content/areas/<gebiet>/area.json`: Titel, Beschreibung, Alter, Freischaltung, Lektionsliste
 - `src/content/areas/<gebiet>/outline.json`: Gliederung (wird von der App nicht geladen)
 - `src/content/areas/<gebiet>/lessons/<lektion>.json`: die Lektionen
+- `src/content/chem/`: Chemie-Daten (Elemente, Stoffe, Reaktionen, Hinweise „nichts passiert“)
 - `docs/content-guide.md`: verbindliche Regeln für alle Inhalte (Englisch, für Claude)
 
 ## Wichtig
@@ -24,3 +25,5 @@ Die Inhalte von Chemiewelten schreiben Claude-Code-Sessions mit Projekt-Skills. 
 - IDs von Gebieten und Lektionen stehen in Spielständen. Einmal veröffentlicht, nie umbenennen.
 - Altersangaben sind Empfehlungen, keine Sperren.
 - Gefährliche Reaktionen gibt es nur im virtuellen Labor, mit Erklärung warum.
+- Interaktive Aufgaben: Molekül bauen (`build`), Laborbank (`lab`) und Gleichungs-Waage (`balance`). Jedes Bedienelement wird beim ersten Mal mit einem Coach-Schritt erklärt; solche Aufgaben kosten keine Herzen. Die Prüfung meldet, wenn ein Bedienelement vor seiner Erklärung vorkommt.
+- Jeder Stoff und jede Reaktion in einer Lektion muss in den Chemie-Daten stehen. Gleichungen prüft `npm run validate` automatisch.

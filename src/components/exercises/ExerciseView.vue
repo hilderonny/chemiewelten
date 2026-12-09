@@ -1,12 +1,16 @@
 <!-- Renders any exercise type. Emits `change` with the current response,
-     or null while the response is incomplete. -->
+     or null while the response is incomplete. Interactive types (build, lab,
+     balance) have their own components and also emit `tool` (coach events). -->
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { shuffle } from '../../lib/grade.js'
 import InlineText from '../InlineText.vue'
+import BuildExercise from './BuildExercise.vue'
+import LabExercise from './LabExercise.vue'
+import BalanceExercise from './BalanceExercise.vue'
 
 const props = defineProps({ exercise: Object, locked: Boolean })
-const emit = defineEmits(['change'])
+const emit = defineEmits(['change', 'tool'])
 const ex = computed(() => props.exercise)
 
 // Per-type state, reset whenever the exercise changes.
@@ -122,6 +126,10 @@ function pairOfRight(r) {
       <ol class="order-list"><li v-for="(it, i) in slots" :key="it"><button class="chip" @click="returnChip(i)">{{ it }}</button></li></ol>
       <div class="bank"><button v-for="(w, i) in bank" :key="w" class="chip" @click="takeChip(i)">{{ w }}</button></div>
     </template>
+
+    <BuildExercise v-else-if="ex.type === 'build'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
+    <LabExercise v-else-if="ex.type === 'lab'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
+    <BalanceExercise v-else-if="ex.type === 'balance'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
 
     <template v-else-if="ex.type === 'match'">
       <p class="hint">{{ activeLeft == null ? 'Tippe links einen Begriff an, dann rechts das passende Gegenstück.' : 'Jetzt rechts das Gegenstück wählen.' }}</p>

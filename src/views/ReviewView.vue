@@ -94,6 +94,8 @@ watch(shownAreas, async () => {
                 </ul>
                 <p v-if="ex.type === 'gap' && ex.distractors.length">Ablenker: <span class="answer">{{ ex.distractors.join(', ') }}</span></p>
                 <p><strong>Lösung:</strong> <span class="answer">{{ ex.type === 'input' ? ex.answers.join(' | ') : solutionText(ex) }}</span></p>
+                <p v-if="ex.type === 'lab'">Regal: {{ ex.shelf.join(', ') }}<template v-if="ex.tools.length"> · Geräte: {{ ex.tools.join(', ') }}</template></p>
+                <ol v-if="ex.coach" class="review-coach"><li v-for="(c, k) in ex.coach" :key="k">Coach <code>{{ c.target }}</code> bis <code>{{ c.until }}</code>: {{ c.text }}</li></ol>
                 <p><strong>Erklärung:</strong> <InlineText :text="ex.explanation" /></p>
                 </template>
               </li>

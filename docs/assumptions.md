@@ -12,3 +12,11 @@ Numbered; append new ones, never renumber.
 | 6 | Learn card illustrations were not taken over. | Not needed for M1; can be added later as a plan if pictures prove useful. |
 | 7 | The demo lesson `labor/sicher-im-labor` (lab safety) stays until M4 replaces the area content; its id may be dropped then because no published saves exist yet. | Needed so the app runs end to end in M1. |
 | 8 | Assumptions 3–5 are resolved by M1b: biome `lab` replaces `tech`, the map marker is the 16×16 lab figure `map-marker`, the nav icons are `nav-lab`, `nav-elements`, `nav-book`. Nav icons stay 8×8 (not 16×16 as written in the plan) to match `nav-learn` and `nav-me`. | Consistent bottom navigation. |
+| 9 | The M2 data set has 30 discoverable elements (plan: ~40), 91 substances and 54 reactions covering every kind and effect. | Only elements that occur in real school reactions of the data are discoverable; more come with the M4 areas. |
+| 10 | „Every substance reachable“ is a validator **warning** until M4: most substances are on no lesson shelf yet. | Only the sample lesson exists; making it an error now would block validation. Turn it into an error once the M4 areas are written. |
+| 11 | `dissolving` and `indicator` reactions may omit `equation`; mixtures (red cabbage juice, starch) have no `formula`. | Dissolving does not change the substance and indicator colours are not school-level equations. |
+| 12 | A catalyst is a substance given with the „Katalysator“ tool (not counted in the beaker); in the zinc–iodine reaction water acts as catalyst. | Keeps `react` simple: the condition names the exact substance. |
+| 13 | A mistake in a coached exercise costs neither a heart nor a star. | Tutorials teach the controls; the plan only fixed hearts, stars follow the same idea. |
+| 14 | The builder grid is 5×5 cells (48 px) with bonds only between orthogonal neighbours. | Fits 360 px at scale 3 with ≥ 44 px targets; enough for the school molecules of the data (≤ 9 atoms, no rings). |
+| 15 | One reaction per player action; products stay in the beaker and can react with the next action. | Chains stay visible step by step and nothing cascades unexpectedly. |
+| 16 | The sample lesson `labor/erste-experimente` uses all three interactive types with coach; M4 replaces the area content. | Plan M2 step 7. |

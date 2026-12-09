@@ -5,15 +5,16 @@
 import { ref, computed, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { loadLesson, getArea, areaTheme } from '../content/index.js'
-import { exercisesOf } from '../content/schema.js'
+import { exercisesOf, INTERACTIVE_TYPES } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
-import { HEART_REGEN_RUN, lessonStars } from '../lib/progression.js'
+import { HEART_REGEN_RUN, lessonStars, heartCost } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
 import InlineText from '../components/InlineText.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import RewardDialog from '../components/RewardDialog.vue'
+import CoachOverlay from '../components/exercises/CoachOverlay.vue'
 import { themeStyle } from '../pixel/theme.js'
 
 const props = defineProps({ areaId: String, lessonId: String })
@@ -38,6 +39,26 @@ const lostHeart = ref(-1) // index of the heart that just broke (animation)
 watch(hearts, (now, before) => { lostHeart.value = now < before ? now : -1 })
 
 const current = computed(() => queue.value[0])
+const attempt = ref(0) // remounts an exercise when it comes back after a mistake
+const exerciseEl = ref(null)
+
+// Coach (interactive exercises): index of the current step, -1 = off.
+const HELP = {
+  build: 'Wähle oben ein Atom und tippe auf ein freies Feld – oder zieh es hin. Mit „Bindung“ und zwei Nachbaratomen wechselst du zwischen Einfach-, Doppel- und Dreifachbindung. Die gelbe Zahl zeigt freie Bindungen.',
+  lab: 'Tippe im Regal einen Stoff an und dann auf das Glas – oder zieh ihn hinein. Schalte Brenner und andere Geräte ein und beobachte, was passiert. „Leeren“ kostet nichts.',
+  balance: 'Ändere mit − und + die Zahlen vor den Stoffen, bis links und rechts von jeder Atomsorte gleich viele stehen.',
+}
+const coachIndex = ref(-1)
+const showHelp = ref(false)
+const interactive = computed(() => current.value && INTERACTIVE_TYPES.includes(current.value.type))
+watch(current, (ex) => { coachIndex.value = ex?.coach?.length ? 0 : -1; showHelp.value = false })
+function onTool(ev) {
+  const steps = current.value?.coach
+  if (steps && coachIndex.value >= 0 && steps[coachIndex.value]?.until === ev) coachIndex.value++
+}
+function helpButton() {
+  if (current.value.coach?.length) { coachIndex.value = 0; showHelp.value = false } else showHelp.value = !showHelp.value
+}
 const stars = computed(() => lessonStars(mistakes.value))
 const progress = computed(() => (total.value ? solved.value / total.value : 0))
 
@@ -59,8 +80,8 @@ function check() {
     if (run.value % HEART_REGEN_RUN === 0 && hearts.value < maxHearts.value) hearts.value++
   } else {
     run.value = 0
-    mistakes.value++
-    hearts.value--
+    const cost = heartCost(ex) // coached exercises: no heart, no mistake
+    if (cost) { mistakes.value++; hearts.value -= cost }
   }
   feedback.value = { correct, solution: solutionText(ex), explanation: ex.explanation }
 }
@@ -84,6 +105,7 @@ function next() {
   const ex = queue.value.shift()
   if (feedback.value.correct) solved.value++
   else queue.value.push(ex) // retry later in the same lesson
+  attempt.value++
   feedback.value = null
   response.value = null
   if (hearts.value <= 0) { state.value = 'failed'; return }
@@ -117,8 +139,12 @@ onMounted(async () => { lesson.value = await loadLesson(props.areaId, props.less
       <button class="primary" @click="advance">Verstanden</button>
     </section>
 
-    <section v-else-if="state === 'play' && current" class="card" :class="{ shake: feedback && !feedback.correct }">
-      <ExerciseView :exercise="current" :locked="!!feedback" @change="response = $event" />
+    <section v-else-if="state === 'play' && current" ref="exerciseEl" class="card exercise-card" :class="{ shake: feedback && !feedback.correct }">
+      <button v-if="interactive && !feedback" class="help-btn" :aria-label="current.coach?.length ? 'Anleitung nochmal zeigen' : 'Hilfe'" @click="helpButton">?</button>
+      <ExerciseView :key="`${current.id}-${attempt}`" :exercise="current" :locked="!!feedback" @change="response = $event" @tool="onTool" />
+      <p v-if="showHelp" class="note help-note">{{ current.hint || HELP[current.type] }}</p>
+      <CoachOverlay v-if="interactive && !feedback && coachIndex >= 0 && current.coach" :steps="current.coach" :index="coachIndex" :root="exerciseEl"
+        @next="coachIndex++" @skip="coachIndex = -1" />
       <div v-if="feedback" class="feedback" :class="feedback.correct ? 'ok' : 'bad'" role="status">
         <strong class="feedback-title">
           <PixelSprite :sprite="feedback.correct ? 'check' : 'cross'" :scale="3" />
@@ -131,7 +157,7 @@ onMounted(async () => { lesson.value = await loadLesson(props.areaId, props.less
         <p><InlineText :text="feedback.explanation" /></p>
         <button class="primary" @click="next">Weiter</button>
       </div>
-      <button v-else class="primary" :disabled="response == null" @click="check">Prüfen</button>
+      <button v-else class="primary" data-tool="check" :disabled="response == null" @click="check">Prüfen</button>
     </section>
 
     <section v-else-if="state === 'failed'" class="card center">

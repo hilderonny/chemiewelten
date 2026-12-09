@@ -5,7 +5,19 @@
       "id": "sicher-im-labor",
       "title": "Sicher im Labor",
       "topic": "Demo lesson of the scaffold (M1): basic lab safety rules, replaced by the real area in M4.",
-      "goals": ["Du kannst die wichtigsten Regeln für sicheres Arbeiten im Labor nennen."]
+      "goals": [
+        "Du kannst die wichtigsten Regeln für sicheres Arbeiten im Labor nennen."
+      ]
+    },
+    {
+      "id": "erste-experimente",
+      "title": "Erste Experimente",
+      "topic": "Sample lesson of M2: the three lab tools (molecule builder, lab bench, equation balance) with coach steps; replaced by the real area in M4.",
+      "goals": [
+        "Du kannst ein Molekül aus Atomen bauen.",
+        "Du kannst an der Laborbank Stoffe mischen und erhitzen.",
+        "Du kannst eine Reaktionsgleichung ausgleichen."
+      ]
     }
   ]
 }

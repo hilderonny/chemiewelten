@@ -49,6 +49,9 @@ describe('code in exercises', () => {
     order: { prompt: 'p', items: ['a', 'b', 'c'] },
     match: { prompt: 'p', pairs: [{ left: 'a', right: '1' }, { left: 'b', right: '2' }, { left: 'c', right: '3' }] },
     input: { prompt: 'p', answers: ['a'] },
+    build: { prompt: 'p', elements: ['H'], target: { formula: 'H2' } },
+    lab: { prompt: 'p', shelf: ['wasser'], tools: [], goal: { reaction: ['wasser-elektrolyse'] } },
+    balance: { prompt: 'p', reaction: 'knallgas' },
   }
   it('has a minimal sample for every type', () => {
     expect(Object.keys(minimal).sort()).toEqual([...EXERCISE_TYPES].sort())

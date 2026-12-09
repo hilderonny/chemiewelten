@@ -1,0 +1,171 @@
+{
+  "id": "erste-experimente",
+  "title": "Erste Experimente",
+  "intro": "Du baust ein Molekül, machst ein Experiment und gleichst eine Reaktionsgleichung aus.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Atome docken an",
+      "text": "Alles um dich herum besteht aus winzigen Atomen. Atome verbinden sich zu Molekülen.\n\nJedes Atom hat eine feste Zahl an Bindungen: Wasserstoff `H` hat eine, Sauerstoff `O` hat zwei, Kohlenstoff `C` hat vier.",
+      "tip": "Ein Molekül ist fertig, wenn kein Atom mehr eine freie Bindung hat."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue ein Wassermolekül: H₂O.",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "wasser"
+      },
+      "explanation": "Sauerstoff hat zwei Bindungen. An jede dockt ein Wasserstoff-Atom an: H–O–H.",
+      "coach": [
+        {
+          "target": "tray",
+          "text": "Hier liegen die Atome. Die Zahl darunter zeigt, wie viele Bindungen ein Atom hat.",
+          "until": "tap"
+        },
+        {
+          "target": "stage",
+          "text": "Tippe O an und dann auf ein freies Feld. Du kannst das Atom auch hinziehen.",
+          "until": "atom-placed"
+        },
+        {
+          "target": "bond",
+          "text": "Neben das O gesetzte H-Atome docken von selbst an. Mit „Bindung“ und zwei Nachbaratomen änderst du eine Bindung.",
+          "until": "tap"
+        },
+        {
+          "target": "check",
+          "text": "Wenn keine gelbe Zahl mehr zu sehen ist, tippe auf „Prüfen“.",
+          "until": "tap"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Laborbank",
+      "text": "An der Laborbank gibst du Stoffe aus dem Regal in ein Becherglas. Mit dem Brenner machst du sie heiß.\n\nWenn sich Stoffe verändern und neue Stoffe entstehen, heißt das chemische Reaktion.",
+      "tip": "Echte Experimente mit Feuer machst du nur mit Erwachsenen."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Erhitze Kupfer mit Sauerstoff. Was passiert?",
+      "shelf": [
+        "kupfer",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupfer-oxidiert"
+        ]
+      },
+      "explanation": "Heißes Kupfer verbindet sich mit Sauerstoff zu schwarzem Kupferoxid. Ein neuer Stoff ist entstanden.",
+      "coach": [
+        {
+          "target": "shelf",
+          "text": "Im Regal stehen deine Stoffe.",
+          "until": "tap"
+        },
+        {
+          "target": "beaker",
+          "text": "Tippe Kupfer an und dann das Glas – oder zieh es hinein.",
+          "until": "added"
+        },
+        {
+          "target": "heat",
+          "text": "Gib noch Sauerstoff dazu. Dann tippe auf den Brenner, bis die Hitze groß ist.",
+          "until": "reaction"
+        },
+        {
+          "target": "check",
+          "text": "Super, es hat reagiert! Tippe auf „Prüfen“.",
+          "until": "tap"
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Gib Zink und Salzsäure zusammen.",
+      "shelf": [
+        "zink",
+        "salzsaeure",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Es sprudelt.",
+            "Es wird blau.",
+            "Nichts passiert."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Säure löst das Zink auf. Dabei entsteht Wasserstoff, der als Bläschen aufsteigt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nichts geht verloren",
+      "text": "Bei einer Reaktion verschwinden keine Atome. Sie ordnen sich nur neu.\n\nDarum stehen in einer Reaktionsgleichung links und rechts gleich viele Atome von jeder Sorte. Dafür schreibt man Zahlen vor die Stoffe: 2 H₂O heißt zwei Wassermoleküle.",
+      "tip": "Links und rechts: von jeder Atomsorte gleich viele."
+    },
+    {
+      "id": "e4",
+      "type": "balance",
+      "prompt": "Gleiche die Knallgas-Reaktion aus.",
+      "reaction": "knallgas",
+      "explanation": "2 H₂ + O₂ → 2 H₂O: links 4 H und 2 O, rechts auch.",
+      "coach": [
+        {
+          "target": "coef",
+          "text": "Mit + und − änderst du die Zahl vor einem Stoff. Die Tabelle zeigt, welche Atome noch fehlen.",
+          "until": "coef-changed"
+        },
+        {
+          "target": "check",
+          "text": "Wenn überall ein Häkchen steht, tippe auf „Prüfen“.",
+          "until": "tap"
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Kupfer mit Sauerstoff aus.",
+      "reaction": "kupfer-oxidiert",
+      "explanation": "2 Cu + O₂ → 2 CuO: Ein Sauerstoff-Molekül hat zwei O-Atome, also braucht es zwei Kupfer-Atome."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Methan",
+      "text": "Methan ist das Gas aus dem Gasherd. In seinem Molekül sitzt ein Kohlenstoff-Atom in der Mitte.",
+      "tip": "Kohlenstoff hat vier Bindungen."
+    },
+    {
+      "id": "e6",
+      "type": "build",
+      "prompt": "Baue ein Methanmolekül: CH₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "CH4"
+      },
+      "explanation": "An die vier Bindungen des Kohlenstoffs dockt je ein Wasserstoff-Atom an."
+    }
+  ]
+}

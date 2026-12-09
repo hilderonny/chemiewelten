@@ -61,9 +61,9 @@ Grading: `build` ⇔ complete molecule with the target formula (and `sameMolecul
 `docs/architecture.md` (modules „Chemistry data and rules“, „Interactive exercises and coach“, decisions M2), `docs/assumptions.md`, `docs/content-guide.md`, `docs/inhalte-erstellen.md`, `CLAUDE.md` status, `README.md`.
 
 ## 6. Acceptance
-- [ ] Tests, validate, build green
-- [ ] 360 px: all three types playable by drag, tap and keyboard; coach leads through the sample lesson; reduced motion shows final states
-- [ ] Docs and `README.md` updated in the same commit
+- [x] Tests, validate, build green
+- [x] 360 px: all three types playable by drag, tap and keyboard; coach leads through the sample lesson; reduced motion shows final states
+- [x] Docs and `README.md` updated in the same commit
 
 ## 7. Do not build
 Free lab, reaction book, periodic table page (M3); real simulation, 3D, sounds, randomness.

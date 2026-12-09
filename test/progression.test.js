@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { lessonXp, lessonStars, xpForLevel, levelFromXp, levelProgress, ageFit } from '../src/lib/progression.js'
+import { lessonXp, lessonStars, xpForLevel, levelFromXp, levelProgress, ageFit, heartCost } from '../src/lib/progression.js'
 
 describe('levels', () => {
   it('starts at level 1 with 0 XP', () => {
@@ -46,5 +46,12 @@ describe('ageFit', () => {
     expect(ageFit(aud, 13)).toBe('neutral')
     expect(ageFit(aud, null)).toBe('neutral')
     expect(ageFit(null, 10)).toBe('neutral')
+  })
+})
+describe('heartCost', () => {
+  it('coached exercises cost no hearts', () => {
+    expect(heartCost({ type: 'lab', coach: [{ target: 'shelf', text: 't', until: 'tap' }] })).toBe(0)
+    expect(heartCost({ type: 'lab' })).toBe(1)
+    expect(heartCost({ type: 'choice' })).toBe(1)
   })
 })

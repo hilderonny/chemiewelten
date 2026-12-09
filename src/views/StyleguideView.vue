@@ -13,9 +13,17 @@ import BadgeDialog from '../components/BadgeDialog.vue'
 import RewardDialog from '../components/RewardDialog.vue'
 import PixelAchievement from '../components/pixel/PixelAchievement.vue'
 import LearnCard from '../components/LearnCard.vue'
+import LabStage from '../components/exercises/LabStage.vue'
 import { achievements } from '../content/achievements.js'
 import { areas, badgeOf } from '../content/index.js'
 
+// Lab stage samples: every effect and tool at least once (final state).
+const labSamples = [
+  { liquid: 'B', heat: 'low', effects: ['bubbles', 'color:B'] },
+  { liquid: null, solid: 'o', heat: 'high', effects: ['flame', 'smoke'] },
+  { liquid: 'c', stir: true, catalyst: true, effects: ['precipitate:5', 'glow', 'warm'] },
+  { liquid: 'c', light: true, current: true, effects: ['spark', 'cold'] },
+]
 const sampleCard = { id: 'l1', type: 'learn', title: 'Lernkarte', text: 'Absätze werden durch eine Leerzeile getrennt.\n\nIm Text markieren `Backticks` Formeln wie `H2O`.', tip: 'Die Merke-Box enthält die eine Kernaussage.' }
 const badges = areas.map((a) => ({ key: a.id, badge: badgeOf(a), title: a.title }))
 const dialog = ref(false)
@@ -51,6 +59,11 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
         <div class="row wrap"><PixelSprite v-for="(_, f) in s.frames" :key="f" :sprite="s" :frame="f" :scale="4" /></div>
         <figcaption><code>{{ s.id }}</code> {{ s.w }}×{{ s.h }}<template v-if="s.frames.length > 1"> · {{ s.frames.length }} Frames</template></figcaption>
       </figure>
+    </div>
+
+    <h2>Laborbank (Effekte, Endzustand)</h2>
+    <div class="sg-labs">
+      <LabStage v-for="(st, i) in labSamples" :key="i" v-bind="st" />
     </div>
 
     <h2>Lernkarte</h2>
