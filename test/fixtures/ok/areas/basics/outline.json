@@ -1,0 +1,8 @@
+{
+  "areaId": "basics",
+  "lessons": [
+    { "id": "a", "title": "A", "topic": "Thema A", "goals": ["Du kannst A."] },
+    { "id": "b", "title": "B", "topic": "Thema B", "goals": ["Du kannst B."] },
+    { "id": "c", "title": "C", "topic": "Thema C", "goals": ["Du kannst C."] }
+  ]
+}

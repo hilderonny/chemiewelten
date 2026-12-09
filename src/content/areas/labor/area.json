@@ -1,0 +1,8 @@
+{
+  "id": "labor",
+  "title": "Laborführerschein",
+  "description": "Lerne das Labor kennen: Regeln, Geräte und wie du experimentierst.",
+  "audience": { "minAge": 10, "maxAge": 14 },
+  "unlock": {},
+  "lessons": ["sicher-im-labor"]
+}

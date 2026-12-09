@@ -1,6 +1,6 @@
 # M1: Scaffold (base taken over from Lernwelten)
 
-> How to run: fresh session, "Setze `plans/M1-scaffold.md` um". Decisions in section 1 are final.
+> **Status: implemented (Dec 2026).** The code was taken over from Lernwelten in one session; Chemiewelten no longer needs access to the Lernwelten repository. Art that was left as placeholders (biome `lab`, nav icons, map marker, badge symbol) is planned in `plans/M1b-art.md`. Additional decision made during implementation: the save uses its own key `chemiewelten.save` and an `app` marker, the PWA its own cache id (assumptions 1–2).
 
 ## 0. Read first
 1. `CLAUDE.md`, `README.md`, all plans in `plans/` (to know where M2–M4 go; build nothing of them now), `plans/mockups.png`.

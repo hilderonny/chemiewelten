@@ -6,7 +6,7 @@ Gamified chemistry PWA for ages 10–14, a sister project of Lernwelten (`hilder
 ## Tech stack
 Vue 3 (`<script setup>`) · Vite · Pinia · Vue Router (hash history) · vite-plugin-pwa · Zod · Vitest. Node ≥ 22. No AI API calls anywhere (no `@anthropic-ai/sdk`).
 
-## Commands (from M1)
+## Commands
 ```
 npm install
 npm run dev        # dev server
@@ -24,7 +24,7 @@ Review page `#/review?area=<id>` and style guide `#/styleguide` (dev server only
 - **Game rules only in `src/lib/progression.js`** (XP, levels, hearts, unlocks, shelf contents, tool availability, discoveries). **Answer checking only in `src/lib/grade.js`.** Components never compute either.
 - **Tutorials are part of the areas:** the first area „Laborführerschein“ introduces every control; any interactive exercise may carry `coach` steps. The validator fails when a control (tool id) is used before a coach step introduced it. Coached exercises cost no hearts.
 - **Fairness rules (non-negotiable):** no artificial scarcity, no daily limits, no timers that block play, no energy, no purchases, no currency or shop, no punishment for pausing, no streaks. Hearts are lesson-local and refill by learning (3, 4 from level 5, 5 from level 10). Badges, discoveries and achievements are never taken away. Hints in the free lab are free.
-- **Save game:** Pinia store `src/stores/game.js`, persisted in `localStorage`, validated with Zod on load and import. Changing the save shape → bump `SAVE_VERSION` + migration. Export/import via JSON file is the only device transfer.
+- **Save game:** Pinia store `src/stores/game.js`, persisted in `localStorage` under its **own key `chemiewelten.save`** (never Lernwelten's key: both apps share the GitHub Pages origin), marked with `app: "chemiewelten"`, validated with Zod on load and import. Changing the save shape → bump `SAVE_VERSION` + migration. Export/import via JSON file is the only device transfer.
 - **Look:** pixel art as in Lernwelten: palette `src/pixel/palette.js` (only place for colours), sprites as text rows, rasterised only by `src/pixel/raster.js`, integer scale, `image-rendering: pixelated`. Fonts Jersey 10, Handjet, JetBrains Mono (self-hosted). Pixel frames, no `border-radius`, gradients, blur or soft shadows; text ≥ 16 px. No audio. Animations off with `prefers-reduced-motion`. Status never by colour alone.
 - **Interaction/accessibility:** works at 360 px width, touch targets ≥ 44 px; every drag has a tap alternative and keyboard support; lab stages have an `aria-live` text summary.
 - **Safety:** dangerous reactions are virtual only, with a learn card explaining why; anything resembling a home experiment says „Nur zusammen mit Erwachsenen ausprobieren.“
@@ -37,5 +37,5 @@ Read **`docs/architecture.md` first** (exists from M1), then the code. Assumptio
 Milestones are planned in `plans/Mx-<name>.md` (template `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. End of a milestone: tests + validate + build green, docs and `README.md` updated, status below updated. Mockups: `plans/mockups.png`.
 
 ## Status / milestones
-M1 Scaffold (planned) · M2 Lab exercises + coach (planned) · M3 Free lab, reaction book, periodic table (planned) · M4 First areas (planned).
+M1 Scaffold ✔ (code taken over from Lernwelten, now independent) · M1b Art for biome `lab`, nav icons, map marker, badge symbol (planned) · M2 Lab exercises + coach (planned) · M3 Free lab, reaction book, periodic table (planned) · M4 First areas (planned).
 Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, real physics/chemistry simulation, AI calls in the app.

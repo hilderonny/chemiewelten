@@ -13,4 +13,26 @@ Gelernt wird in **Gebieten** (z. B. „Laborführerschein“, „Moleküle bauen
 **Fair:** keine Käufe, keine Währung, keine Tageslimits, keine Wartezeiten, keine Serien. Herzen gelten nur in einer Lektion und füllen sich durchs Lernen wieder auf. Alles läuft lokal im Browser, ohne Konto und ohne Server.
 
 ## Stand
-In Planung. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
+Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export. Labor, Periodensystem und Reaktionsbuch sind schon in der Navigation, kommen aber erst mit M2 und M3. Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
+
+Der Spielstand liegt im Browser unter einem eigenen Schlüssel (`chemiewelten.save`) und kommt Lernwelten nicht in die Quere, auch wenn beide unter derselben Adresse laufen.
+
+## Befehle
+
+```
+npm install
+npm run dev        # Entwicklungsserver
+npm test           # Tests
+npm run validate   # Inhalte prüfen
+npm run build      # Produktions-Build nach dist/
+```
+
+Inhalte prüfen: `npm run dev`, dann `#/review?area=<gebiet>`. Styleguide: `#/styleguide`. Wie neue Inhalte entstehen, steht in `docs/inhalte-erstellen.md`.
+
+## Aufbau
+
+- `src/content/`: Gebiete und Lektionen (JSON), Erfolge, Schemas
+- `src/lib/`: Spielregeln (`progression.js`) und Antwortprüfung (`grade.js`)
+- `src/stores/game.js`: Spielstand
+- `src/pixel/`, `src/map/`: Pixel-Grafik und Gebietskarten
+- `plans/`: Meilensteine · `docs/`: Architektur, Annahmen, Inhaltsregeln

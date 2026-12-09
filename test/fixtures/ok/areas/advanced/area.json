@@ -1,0 +1,9 @@
+{
+  "id": "advanced",
+  "title": "Fortgeschritten",
+  "description": "Baut auf Einsteiger auf",
+  "audience": { "minAge": 12, "maxAge": 15 },
+  "theme": { "accent": "G", "biome": "tech" },
+  "unlock": { "after": ["basics"] },
+  "lessons": []
+}

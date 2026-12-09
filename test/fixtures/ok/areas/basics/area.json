@@ -1,0 +1,7 @@
+{
+  "id": "basics",
+  "title": "Einsteiger",
+  "description": "Testgebiet",
+  "audience": { "minAge": 11, "maxAge": 14 },
+  "lessons": ["a", "c"]
+}

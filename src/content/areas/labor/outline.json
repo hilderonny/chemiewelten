@@ -1,0 +1,11 @@
+{
+  "areaId": "labor",
+  "lessons": [
+    {
+      "id": "sicher-im-labor",
+      "title": "Sicher im Labor",
+      "topic": "Demo lesson of the scaffold (M1): basic lab safety rules, replaced by the real area in M4.",
+      "goals": ["Du kannst die wichtigsten Regeln für sicheres Arbeiten im Labor nennen."]
+    }
+  ]
+}

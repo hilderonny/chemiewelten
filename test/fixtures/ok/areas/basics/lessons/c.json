@@ -1,0 +1,57 @@
+{
+  "id": "c",
+  "title": "c",
+  "intro": "Intro.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "text": "Lernen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ja.",
+      "answer": true,
+      "explanation": "x"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "?",
+      "code": "print(1)",
+      "format": "code",
+      "options": [
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "x"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "text": "Mehr."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "?",
+      "answers": [
+        "x"
+      ],
+      "explanation": "x"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "?",
+      "items": [
+        "1",
+        "2",
+        "3"
+      ],
+      "explanation": "x"
+    }
+  ]
+}

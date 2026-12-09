@@ -1,0 +1,53 @@
+// The one rasteriser: sprite (+frame, +colour swap) → canvas → cached data URL.
+// `pixels` is pure (testable in Node); the canvas parts need a DOM.
+import { palette, TRANSPARENT } from './palette.js'
+import { swapRow } from './schema.js'
+
+/** Rows of hex colours (null = transparent) for one frame. */
+export function pixels(sprite, frame = 0, swap = null) {
+  return sprite.frames[frame % sprite.frames.length].map((row) =>
+    [...swapRow(row, swap)].map((ch) => (ch === TRANSPARENT ? null : palette[ch])))
+}
+
+const canvases = new Map()
+const urls = new Map()
+const keyOf = (sprite, frame, swap) => `${sprite.id}|${frame}|${swap ? JSON.stringify(swap) : ''}`
+
+/** Canvas of one frame at 1× (cached). Draw it scaled with smoothing off. */
+export function spriteCanvas(sprite, frame = 0, swap = null) {
+  const key = keyOf(sprite, frame, swap)
+  let c = canvases.get(key)
+  if (!c) {
+    c = document.createElement('canvas')
+    c.width = sprite.w
+    c.height = sprite.h
+    const ctx = c.getContext('2d')
+    pixels(sprite, frame, swap).forEach((row, y) => row.forEach((col, x) => {
+      if (col) { ctx.fillStyle = col; ctx.fillRect(x, y, 1, 1) }
+    }))
+    canvases.set(key, c)
+  }
+  return c
+}
+
+/** PNG data URL of one frame at 1× (cached); shown scaled via `image-rendering: pixelated`. */
+export function spriteUrl(sprite, frame = 0, swap = null) {
+  const key = keyOf(sprite, frame, swap)
+  let u = urls.get(key)
+  if (!u) {
+    u = spriteCanvas(sprite, frame, swap).toDataURL()
+    urls.set(key, u)
+  }
+  return u
+}
+
+/** Draws a sprite frame onto a 2D context at integer `scale`. */
+export function drawSprite(ctx, sprite, x, y, { frame = 0, swap = null, scale = 1 } = {}) {
+  ctx.imageSmoothingEnabled = false
+  ctx.drawImage(spriteCanvas(sprite, frame, swap), x, y, sprite.w * scale, sprite.h * scale)
+}
+
+/** True when the player asked the system for less motion. */
+export function reducedMotion() {
+  return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+}
