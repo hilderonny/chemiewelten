@@ -163,6 +163,9 @@ describe('bottom navigation', () => {
     expect(navTarget(me, '/lab', '/area/labor')).toBe('/me')
     expect(src('src/main.js')).toContain('rememberLearnPath(to.path)')
   })
+  it('icons are static (no animation in the navigation)', () => {
+    expect(src('src/components/BottomNav.vue')).toMatch(/<PixelSprite :sprite="it\.icon"[^>]*:animate="false"/)
+  })
   it('is wired into the app (hidden in lessons) and routes come from it', () => {
     expect(src('src/App.vue')).toMatch(/<BottomNav v-if="!inLesson"/)
     expect(src('src/main.js')).toContain('NAV_ITEMS.map')
