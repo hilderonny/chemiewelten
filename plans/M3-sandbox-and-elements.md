@@ -42,10 +42,10 @@ A player who finished „Laborführerschein“ opens „Labor“, finds the subs
 `docs/architecture.md` (modules „Free lab“, „Reaction book“, „Periodic table“, save v2, decisions M3), `docs/assumptions.md`, `docs/content-guide.md` (writing `hint`, `fact`, chains), `README.md`, `CLAUDE.md` status.
 
 ## 6. Acceptance
-- [ ] Tests, validate, build green
-- [ ] 360 px: free lab, book and periodic table usable by touch and keyboard; table scrolls horizontally, list view works
-- [ ] Discoveries survive export/import; old v1 save loads
-- [ ] Docs and `README.md` updated in the same commit
+- [x] Tests, validate, build green
+- [x] 360 px: free lab, book and periodic table usable by touch and keyboard; table scrolls horizontally, list view works
+- [x] Discoveries survive export/import; old v1 save loads
+- [x] Docs and `README.md` updated in the same commit
 
 ## 7. Do not build
 Merge mechanics (combining identical items into higher tiers), energy, timers, random drops, sharing discoveries, isotopes/electron configurations, 3D atoms.

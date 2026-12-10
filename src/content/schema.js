@@ -272,3 +272,10 @@ export const NoReaction = z.object({
   }).strict(),
   text: z.string(),
 }).strict()
+
+// chains.json: reaction chains where each step uses a product of an earlier one (free lab, achievements).
+export const Chain = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string(),
+  reactions: z.array(z.string()).min(2),
+}).strict()

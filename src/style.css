@@ -271,3 +271,44 @@ code.mono { background: var(--c-4); padding: 0 .25em; }
 @media (prefers-reduced-motion: reduce) { .coach-target { animation: none; } }
 .exercise-card .exercise > .prompt { padding-right: 48px; }
 .sg-labs { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+/* ---------- free lab, reaction book, periodic table (M3) ---------- */
+.shelf-filters .row { margin-bottom: .25rem; }
+.shelf .shelf-item { max-width: 100%; }
+.discovery { background: var(--c-S); box-shadow: var(--frame); padding: .4rem .75rem; margin: .75rem var(--px); }
+.discovery p { margin: .3rem 0; }
+.lab-page .button { display: inline-flex; gap: .4rem; align-items: center; }
+.book-total { font-size: 1.4rem; margin: .25rem 0; }
+.book-group h2 small { font-family: var(--font); font-size: 1.1rem; color: var(--muted); }
+.book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.book-entry { padding: .75rem 1rem; }
+.book-entry h3 { margin: 0 0 .3rem; display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; }
+.book-entry h3 small { font-family: var(--font); color: var(--muted); }
+.book-entry:not(.found) { background: var(--c-4); }
+.book-unknown { display: inline-grid; place-items: center; width: 28px; height: 28px; background: var(--paper); box-shadow: var(--frame); font-weight: 700; }
+.book-eq { font-family: var(--mono); font-size: 1.05rem; overflow-wrap: anywhere; }
+.book-effects { display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; }
+.ptable-scroll { overflow-x: auto; margin: .5rem -1rem; padding: .5rem 1rem; }
+.ptable { display: grid; grid-template-columns: repeat(18, 44px); grid-template-rows: repeat(7, 44px) 14px repeat(2, 44px); gap: 2px; width: max-content; }
+.pcell { width: 44px; height: 44px; min-height: 44px; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  line-height: 1; background: var(--paper); box-shadow: 0 0 0 2px var(--line); }
+.pcell small { font-size: .85rem; }
+.pcell strong { font-size: 1.15rem; }
+.pcell:active:not(:disabled) { transform: none; }
+.pcell.open { background: var(--c-4); }
+.pcell.absent { background: var(--bg); box-shadow: 0 0 0 1px var(--c-3); color: var(--muted); }
+.pcell.pgap { background: transparent; box-shadow: none; color: var(--muted); }
+.legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+.legend li { display: flex; align-items: center; gap: .35rem; }
+.swatch { display: inline-grid; place-items: center; width: 20px; height: 20px; box-shadow: 0 0 0 2px var(--line); font-size: .9rem; font-weight: 700; }
+.swatch.open { background: var(--c-4); }
+.swatch.absent { background: var(--bg); box-shadow: 0 0 0 1px var(--c-3); }
+.elist ul { list-style: none; margin: 0; padding: 0; }
+.elist-item { display: flex; gap: .6rem; align-items: center; width: calc(100% - 2 * var(--px)); text-align: left; }
+.elist-item.absent { color: var(--muted); }
+.elist-num { min-width: 2.2em; color: var(--muted); }
+.element-card { max-width: 420px; width: calc(100% - 2rem); border: 0; margin: auto; }
+.element-card::backdrop { background: rgb(27 22 38 / 60%); }
+.ecard-head { display: flex; gap: 1rem; align-items: center; }
+.ecard-tile { width: 88px; height: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--c-4); box-shadow: var(--frame); }
+.ecard-tile strong { font-family: var(--font-head); font-size: 2.6rem; line-height: 1; }

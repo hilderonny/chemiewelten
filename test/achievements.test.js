@@ -17,7 +17,7 @@ describe('gameStats', () => {
   it('counts lessons, perfect lessons, areas and level', () => {
     const s = stats({ 'x/a': { stars: 3 }, 'x/b': { stars: 3 }, 'y/c': { stars: 1 }, 'gone/q': { stars: 3 } },
       { badges: { x: {}, y: {} }, xp: xpForLevel(3) })
-    expect(s).toEqual({ lessons: 3, perfectLessons: 2, areas: 2, perfectAreas: 1, level: 3 })
+    expect(s).toEqual({ lessons: 3, perfectLessons: 2, areas: 2, perfectAreas: 1, level: 3, reactions: 0, elements: 0 })
   })
 })
 

@@ -1,0 +1,5 @@
+[
+{"id": "copper", "name": "Kupfer im Kreis", "reactions": ["kupfer-oxidiert", "kupferoxid-schwefelsaeure", "kupfersulfat-eisen"]},
+{"id": "lime", "name": "Der Kalkkreislauf", "reactions": ["kalk-brennen", "kalk-loeschen", "kalkwasser-probe"]},
+{"id": "salt", "name": "Vom Gas zum Salz", "reactions": ["chlorknallgas", "chlorwasserstoff-loesen", "salzsaeure-natronlauge"]}
+]

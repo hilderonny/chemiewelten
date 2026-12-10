@@ -4,15 +4,28 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { readFile } from 'node:fs/promises'
 
 // `lesson.json?title` → a module exporting only the lesson title, so the map
-// can show titles without bundling the (lazy-loaded) lessons.
+// can show titles without bundling the (lazy-loaded) lessons; `?lab` likewise
+// for the lab data of a lesson (free lab shelf, tools, discovered elements).
 function lessonTitles() {
   return {
     name: 'lesson-titles',
     enforce: 'pre',
     async load(id) {
-      if (!id.endsWith('.json?title')) return null
-      const { title } = JSON.parse(await readFile(id.slice(0, -'?title'.length), 'utf8'))
-      return `export const title = ${JSON.stringify(title)}`
+      if (id.endsWith('.json?title')) {
+        const { title } = JSON.parse(await readFile(id.slice(0, -'?title'.length), 'utf8'))
+        return `export const title = ${JSON.stringify(title)}`
+      }
+      // `lesson.json?lab` → the interactive steps reduced to what the free lab
+      // needs (substances used, coach targets), without the lesson text.
+      if (id.endsWith('.json?lab')) {
+        const { steps } = JSON.parse(await readFile(id.slice(0, -'?lab'.length), 'utf8'))
+        const lab = steps.filter((s) => ['build', 'lab', 'balance'].includes(s.type)).map((s) => ({
+          type: s.type, shelf: s.shelf, target: s.target, accept: s.accept, reaction: s.reaction,
+          coach: s.coach?.map((c) => ({ target: c.target })),
+        }))
+        return `export const steps = ${JSON.stringify(lab)}`
+      }
+      return null
     },
   }
 }

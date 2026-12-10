@@ -10,7 +10,7 @@ import LabExercise from './LabExercise.vue'
 import BalanceExercise from './BalanceExercise.vue'
 
 const props = defineProps({ exercise: Object, locked: Boolean })
-const emit = defineEmits(['change', 'tool'])
+const emit = defineEmits(['change', 'tool', 'reacted'])
 const ex = computed(() => props.exercise)
 
 // Per-type state, reset whenever the exercise changes.
@@ -128,7 +128,7 @@ function pairOfRight(r) {
     </template>
 
     <BuildExercise v-else-if="ex.type === 'build'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
-    <LabExercise v-else-if="ex.type === 'lab'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
+    <LabExercise v-else-if="ex.type === 'lab'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" @reacted="emit('reacted', $event)" />
     <BalanceExercise v-else-if="ex.type === 'balance'" :exercise="ex" :locked="locked" @change="emit('change', $event)" @tool="emit('tool', $event)" />
 
     <template v-else-if="ex.type === 'match'">

@@ -1,15 +1,12 @@
 // Bottom navigation: one entry per page, single source for the routes in
 // main.js and for BottomNav.vue. Paths are stored nowhere (no save impact).
-// „Labor“, „Elemente“ and „Buch“ are placeholder pages until M3.
 import { ref } from 'vue'
-
-const soon = () => import('./views/SoonView.vue')
 
 export const NAV_ITEMS = [
   { path: '/', label: 'Lernen', icon: 'nav-learn', view: 'HomeView', component: () => import('./views/HomeView.vue') },
-  { path: '/lab', label: 'Labor', icon: 'nav-lab', view: 'SoonView', component: soon, props: { title: 'Labor', text: 'Hier kannst du bald frei experimentieren.' } },
-  { path: '/elements', label: 'Elemente', icon: 'nav-elements', view: 'SoonView', component: soon, props: { title: 'Elemente', text: 'Hier entsteht bald dein Periodensystem.' } },
-  { path: '/book', label: 'Buch', icon: 'nav-book', view: 'SoonView', component: soon, props: { title: 'Reaktionsbuch', text: 'Hier sammelst du bald alle Reaktionen, die du entdeckst.' } },
+  { path: '/lab', label: 'Labor', icon: 'nav-lab', view: 'LabView', component: () => import('./views/LabView.vue') },
+  { path: '/elements', label: 'Elemente', icon: 'nav-elements', view: 'ElementsView', component: () => import('./views/ElementsView.vue') },
+  { path: '/book', label: 'Buch', icon: 'nav-book', view: 'BookView', component: () => import('./views/BookView.vue') },
   { path: '/me', label: 'Ich', icon: 'nav-me', view: 'MeView', component: () => import('./views/MeView.vue') },
 ]
 

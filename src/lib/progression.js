@@ -1,4 +1,6 @@
-// Pure game rules: XP, levels, hearts per level, area unlocks, area badges and achievements.
+// Pure game rules: XP, levels, hearts per level, area unlocks, area badges,
+// achievements and the free lab (shelf, tools, discoveries, reaction book).
+import { parseFormula } from './chem.js'
 
 export const XP_PER_CORRECT = 10
 export const XP_PERFECT_BONUS = 20
@@ -88,8 +90,13 @@ export function newBadges({ areas, isAreaDone, badges }) {
  * `areas` = `[{ id, lessons: [lessonId] }]` (current content); completed
  * lessons that no longer exist in the content do not count.
  */
-export function gameStats({ completed, badges, xp, areas }) {
+export function gameStats({ completed, badges, xp, areas, discovered = {}, reactions = [], chains = [], elements = 0 }) {
   const stats = { lessons: 0, perfectLessons: 0, areas: Object.keys(badges).length, perfectAreas: 0, level: levelFromXp(xp) }
+  // discoveries (M3): reactions found, per kind, per chain, elements found
+  stats.reactions = reactions.filter((r) => discovered[r.id]).length
+  stats.elements = elements
+  for (const r of reactions) stats[`kind-${r.kind}`] = (stats[`kind-${r.kind}`] ?? 0) + (discovered[r.id] ? 1 : 0)
+  for (const c of chains) stats[`chain-${c.id}`] = c.reactions.filter((id) => discovered[id]).length
   for (const a of areas) {
     if (!a.lessons.length) continue
     let perfect = true
@@ -122,4 +129,66 @@ export function newAchievements(defs, stats, earned) {
  */
 export function heartCost(exercise) {
   return exercise.coach?.length ? 0 : 1
+}
+
+// ---------- free lab (M3) ----------
+
+/** The area whose badge opens the free lab („Laborführerschein“). */
+export const FREE_LAB_AREA = 'labor'
+
+/** The free lab opens once the area `FREE_LAB_AREA` is done (`isAreaDone` injected). */
+export function isFreeLabUnlocked(isAreaDone) {
+  return isAreaDone(FREE_LAB_AREA)
+}
+
+/**
+ * Lab data of all completed lessons merged: `{ substances, tools }` (first
+ * appearance order). `labOf(areaId, lessonId)` → `{ substances, tools }` is injected.
+ */
+export function completedLab(completed, labOf) {
+  const substances = new Set()
+  const tools = new Set()
+  for (const key of Object.keys(completed)) {
+    const [areaId, lessonId] = key.split('/')
+    const lab = labOf(areaId, lessonId)
+    lab.substances.forEach((s) => substances.add(s))
+    lab.tools.forEach((t) => tools.add(t))
+  }
+  return { substances: [...substances], tools: [...tools] }
+}
+
+/** Free lab shelf: substances of completed lessons ∪ products of discovered reactions, no duplicates. */
+export function labShelf({ lessonSubstances, discovered, reactions }) {
+  const out = new Set(lessonSubstances)
+  for (const r of reactions) if (discovered[r.id]) r.products.forEach((p) => out.add(p))
+  return [...out]
+}
+
+/** Free lab tools: those a completed lesson introduced with a coach step, in `order`. */
+export function labTools(lessonTools, order) {
+  return order.filter((t) => lessonTools.includes(t))
+}
+
+/**
+ * Discovered elements (derived, never stored): every element in a substance of a
+ * completed lesson or in a reactant or product of a discovered reaction.
+ */
+export function discoveredElements({ lessonSubstances, discovered, reactions, formulaOf }) {
+  const ids = new Set(lessonSubstances)
+  for (const r of reactions) if (discovered[r.id]) [...r.reactants, ...r.products].forEach((id) => ids.add(id))
+  const out = new Set()
+  for (const id of ids) {
+    const f = formulaOf(id)
+    if (f) Object.keys(parseFormula(f)).forEach((sym) => out.add(sym))
+  }
+  return [...out]
+}
+
+/** Reaction book progress: `{ found, total, groups: [{ kind, found, total }] }` in `kinds` order. */
+export function bookProgress({ reactions, discovered, kinds }) {
+  const groups = kinds.map((kind) => {
+    const of = reactions.filter((r) => r.kind === kind)
+    return { kind, found: of.filter((r) => discovered[r.id]).length, total: of.length }
+  }).filter((g) => g.total)
+  return { found: reactions.filter((r) => discovered[r.id]).length, total: reactions.length, groups }
 }

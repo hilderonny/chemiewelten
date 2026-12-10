@@ -4,14 +4,17 @@ import { z } from 'zod'
 import {
   levelFromXp, lessonXp, lessonStars, isAreaUnlocked, newBadges,
   gameStats, achievementProgress, newAchievements, maxHearts, levelUpHearts, ageFit,
+  completedLab, labShelf, labTools, discoveredElements, isFreeLabUnlocked,
 } from '../lib/progression.js'
-import { getArea, areas } from '../content/index.js'
+import { getArea, areas, lessonLab } from '../content/index.js'
+import { reactions, chains, formulaOf } from '../content/chem/index.js'
+import { LAB_TOOLS } from '../content/schema.js'
 import { achievements as achievementDefs, achievementById } from '../content/achievements.js'
 
 // Own key, never shared with Lernwelten: both apps can run on the same origin
 // (GitHub Pages: hilderonny.github.io/lernwelten and …/chemiewelten share localStorage).
 export const STORAGE_KEY = 'chemiewelten.save'
-export const SAVE_VERSION = 1
+export const SAVE_VERSION = 2
 // Marks a Chemiewelten save file (export/import), so a Lernwelten save is rejected.
 export const SAVE_APP = 'chemiewelten'
 
@@ -27,6 +30,8 @@ export const SaveGame = z.object({
   // key: achievement id; `seen` = celebration shown
   achievements: z.record(z.string(), z.object({ earnedAt: z.string().datetime(), seen: z.boolean() })),
   seenLevel: z.number().int().min(1), // highest level already celebrated
+  // key: reaction id; discovered in the free lab or a lab exercise, never removed (v2)
+  discovered: z.record(z.string(), z.object({ at: z.string().datetime() })),
 })
 
 export function freshSave() {
@@ -39,15 +44,17 @@ export function freshSave() {
     badges: {},
     achievements: {},
     seenLevel: 1,
+    discovered: {},
   }
 }
 
 /**
  * Brings an older save to the current shape, then validates it (throws on
- * anything else, e.g. a Lernwelten save). There are no older versions yet.
+ * anything else, e.g. a Lernwelten save). v1 → v2: adds `discovered: {}`.
  * Unknown achievement ids (content changed) are dropped on every load.
  */
 export function migrateSave(data) {
+  if (data?.app === SAVE_APP && data.version === 1) data = { ...data, version: 2, discovered: {} }
   if (data?.achievements && typeof data.achievements === 'object') {
     data = { ...data, achievements: Object.fromEntries(Object.entries(data.achievements).filter(([id]) => achievementById(id))) }
   }
@@ -65,9 +72,20 @@ export function areaDoneIn(completed) {
 // Current content as plain data for `gameStats`.
 const contentTree = () => areas.map((a) => ({ id: a.id, lessons: a.lessons }))
 
-/** Achievement stats of a save (`completed`, `badges`, `xp`). */
+/** Lab data of the save's completed lessons: `{ substances, tools }`. */
+export const labOfSave = (save) => completedLab(save.completed ?? {}, lessonLab)
+
+/** Discovered element symbols of a save (derived). */
+export function elementsOf(save) {
+  return discoveredElements({ lessonSubstances: labOfSave(save).substances, discovered: save.discovered ?? {}, reactions, formulaOf })
+}
+
+/** Achievement stats of a save (`completed`, `badges`, `xp`, `discovered`). */
 export function statsOf(save) {
-  return gameStats({ completed: save.completed ?? {}, badges: save.badges ?? {}, xp: save.xp ?? 0, areas: contentTree() })
+  return gameStats({
+    completed: save.completed ?? {}, badges: save.badges ?? {}, xp: save.xp ?? 0, areas: contentTree(),
+    discovered: save.discovered ?? {}, reactions, chains, elements: elementsOf(save).length,
+  })
 }
 
 function load() {
@@ -123,6 +141,18 @@ export const useGameStore = defineStore('game', {
     isAreaUnlocked() {
       return (area) => isAreaUnlocked(area, { level: this.level, isAreaDone: this.isAreaDone })
     },
+    /** Free lab (M3): open once „Laborführerschein“ is done. */
+    freeLabUnlocked() {
+      return isFreeLabUnlocked(this.isAreaDone)
+    },
+    labShelf() {
+      return labShelf({ lessonSubstances: labOfSave(this).substances, discovered: this.discovered, reactions })
+    },
+    labTools() {
+      return labTools(labOfSave(this).tools, LAB_TOOLS)
+    },
+    discoveredElements: (s) => elementsOf(s),
+    isDiscovered: (s) => (id) => !!s.discovered[id],
     /** Age fit is advisory only: true/false/null (unknown age). */
     fitsAge() {
       return (audience) => {
@@ -152,6 +182,20 @@ export const useGameStore = defineStore('game', {
         this.achievements[id] = { earnedAt: new Date().toISOString(), seen: false }
       }
       return xp
+    },
+    /**
+     * Records a reaction as discovered (idempotent) and checks achievements.
+     * Returns `{ isNew, newSubstances }` (products that were not on the shelf before).
+     */
+    discover(id) {
+      if (this.discovered[id]) return { isNew: false, newSubstances: [] }
+      const before = new Set(this.labShelf)
+      this.discovered[id] = { at: new Date().toISOString() }
+      const newSubstances = this.labShelf.filter((s) => !before.has(s))
+      for (const a of newAchievements(achievementDefs, this.stats, this.achievements)) {
+        this.achievements[a] = { earnedAt: new Date().toISOString(), seen: false }
+      }
+      return { isNew: true, newSubstances }
     },
     markBadgeSeen(id) {
       if (this.badges[id]) this.badges[id].seen = true

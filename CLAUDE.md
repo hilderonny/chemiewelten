@@ -37,5 +37,5 @@ Read **`docs/architecture.md` first** (exists from M1), then the code. Assumptio
 Milestones are planned in `plans/Mx-<name>.md` (template `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. End of a milestone: tests + validate + build green, docs and `README.md` updated, status below updated. Mockups: `plans/mockups.png`.
 
 ## Status / milestones
-M1 Scaffold ✔ (code taken over from Lernwelten, now independent) · M1b Art (biome `lab`, nav icons, map marker, badge symbol) ✔ · M2 Chemistry data, lab exercises + coach ✔ · M3 Free lab, reaction book, periodic table (planned) · M4 First areas (planned).
+M1 Scaffold ✔ (code taken over from Lernwelten, now independent) · M1b Art (biome `lab`, nav icons, map marker, badge symbol) ✔ · M2 Chemistry data, lab exercises + coach ✔ · M3 Free lab, reaction book, periodic table ✔ · M3 Free lab, reaction book, periodic table (planned) · M4 First areas (planned).
 Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, real physics/chemistry simulation, AI calls in the app.

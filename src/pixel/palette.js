@@ -81,3 +81,10 @@ export const COLOR_NAMES = {
   n: 'dunkelbraun', N: 'braun', k: 'hellbraun', s: 'beige', S: 'hellbeige',
   a: 'hautfarben', A: 'hautfarben', e: 'braun', E: 'dunkelbraun',
 }
+
+/** Palette key of readable text on a background key: ink on light colours, paper on dark ones. */
+export function inkOn(key) {
+  const c = hex(key).slice(1)
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(c.slice(i, i + 2), 16))
+  return 0.299 * r + 0.587 * g + 0.114 * b > 150 ? '0' : '5'
+}

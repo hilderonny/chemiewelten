@@ -2,7 +2,8 @@
      substance, then the beaker – or drag it there), tools set the conditions.
      After every action the reaction rules (src/lib/chem.js `react`) decide what
      happens; products stay in the beaker. Emits `change` ({ reactions, option }
-     or null) and `tool` (coach events). Reused by the free lab (M3). -->
+     or null), `tool` (coach events) and `reacted` (reaction, for discoveries).
+     `free`: free lab mode (no goal; filter chips and search for a long shelf). -->
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { chemData, getSubstance } from '../../content/chem/index.js'
@@ -11,12 +12,34 @@ import { effectSentences } from '../../content/chem/effects.js'
 import PixelSprite from '../pixel/PixelSprite.vue'
 import LabStage from './LabStage.vue'
 
-const props = defineProps({ exercise: Object, locked: Boolean })
-const emit = defineEmits(['change', 'tool'])
+const props = defineProps({
+  exercise: Object, // { id, shelf, tools, goal? }
+  locked: Boolean,
+  free: Boolean,
+  initial: { type: Array, default: () => [] }, // substance ids put into the beaker at start
+})
+const emit = defineEmits(['change', 'tool', 'reacted'])
 
 const MAX_CONTENTS = 3
 const ex = computed(() => props.exercise)
-const shelf = computed(() => ex.value.shelf.map(getSubstance))
+const FILTERS = [
+  { id: 'all', label: 'Alle', kinds: null },
+  { id: 'metal', label: 'Metalle', kinds: ['metal'] },
+  { id: 'powder', label: 'Pulver', kinds: ['powder', 'lump'] },
+  { id: 'liquid', label: 'Flüssigkeiten', kinds: ['bottle'] },
+  { id: 'gas', label: 'Gase', kinds: ['gas'] },
+]
+const FILTER_FROM = 12 // filters and search once the shelf holds more entries
+const filter = ref('all')
+const search = ref('')
+const allShelf = computed(() => ex.value.shelf.map(getSubstance))
+const showFilters = computed(() => props.free && allShelf.value.length > FILTER_FROM)
+const shelf = computed(() => {
+  if (!showFilters.value) return allShelf.value
+  const kinds = FILTERS.find((f) => f.id === filter.value).kinds
+  const q = search.value.trim().toLowerCase()
+  return allShelf.value.filter((s) => (!kinds || kinds.includes(s.look.kind)) && (!q || s.name.toLowerCase().includes(q) || (s.formula ?? '').toLowerCase().includes(q)))
+})
 const has = (tool) => ex.value.tools.includes(tool)
 
 const contents = ref([]) // substance ids in the beaker
@@ -39,7 +62,8 @@ function reset() {
   catalyst.value = null; catalystMode.value = false; selected.value = null; happened.value = []
   option.value = null; last.value = null; effects.value = []
 }
-watch(ex, () => { reset(); emitResponse() })
+watch(() => ex.value.id, () => { reset(); emitResponse() })
+if (props.initial.length) contents.value = props.initial.slice(0, MAX_CONTENTS)
 
 const liquidOf = (ids) => {
   const l = [...ids].reverse().map(getSubstance).find((s) => s.state === 'liquid' || s.state === 'solution')
@@ -51,6 +75,7 @@ const heatLabel = computed(() => ({ null: 'aus', low: 'klein', high: 'groß' })[
 const anyTool = () => heat.value || stir.value || light.value || current.value || catalyst.value
 
 function emitResponse() {
+  if (!ex.value.goal) return
   if (ex.value.goal.question) emit('change', option.value == null ? null : { reactions: happened.value, option: option.value })
   else emit('change', happened.value.length ? { reactions: happened.value } : null)
 }
@@ -69,6 +94,7 @@ function run() {
     last.value = { reaction: r }
     play.value++
     emit('tool', 'reaction')
+    emit('reacted', r)
     emitResponse()
   } else {
     effects.value = []
@@ -144,7 +170,14 @@ const summary = computed(() => {
 
 <template>
   <div class="lab">
+    <div v-if="showFilters" class="shelf-filters">
+      <div class="row wrap" role="group" aria-label="Regal filtern">
+        <button v-for="f in FILTERS" :key="f.id" class="chip" :class="{ sel: filter === f.id }" :aria-pressed="filter === f.id" @click="filter = f.id">{{ f.label }}</button>
+      </div>
+      <input v-model="search" class="text-input" type="search" placeholder="Stoff suchen" aria-label="Stoff suchen" />
+    </div>
     <div class="shelf" data-tool="shelf" role="group" aria-label="Regal">
+      <p v-if="!shelf.length" class="hint">Kein Stoff passt zum Filter.</p>
       <button v-for="s in shelf" :key="s.id" class="shelf-item" :class="{ sel: selected === s.id, catalyst: catalyst === s.id }"
         :aria-pressed="selected === s.id" :disabled="locked"
         @pointerdown="dragStart(s.id, $event)" @click="tapShelf(s.id)">
@@ -176,7 +209,7 @@ const summary = computed(() => {
     </div>
     <p class="lab-result" :class="{ reacted: last?.reaction }" aria-live="polite">{{ summary }}</p>
 
-    <template v-if="ex.goal.question">
+    <template v-if="ex.goal?.question">
       <p class="prompt-sub">{{ ex.goal.question.options.length > 2 ? 'Was hast du beobachtet?' : 'Was stimmt?' }}</p>
       <button v-for="(o, i) in ex.goal.question.options" :key="i" class="option" :class="{ sel: option === i }" @click="choose(i)">{{ o }}</button>
     </template>

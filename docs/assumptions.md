@@ -20,3 +20,7 @@ Numbered; append new ones, never renumber.
 | 14 | The builder grid is 5×5 cells (48 px) with bonds only between orthogonal neighbours. | Fits 360 px at scale 3 with ≥ 44 px targets; enough for the school molecules of the data (≤ 9 atoms, no rings). |
 | 15 | One reaction per player action; products stay in the beaker and can react with the next action. | Chains stay visible step by step and nothing cascades unexpectedly. |
 | 16 | The sample lesson `labor/erste-experimente` uses all three interactive types with coach; M4 replaces the area content. | Plan M2 step 7. |
+| 17 | Chain ids are English (`copper`, `lime`, `salt`), achievement ids `chain-<id>`; three chains, each of three reactions. A reaction „Kalk löschen“ (CaO + H₂O) was added for the lime chain. | Plan names `chain-copper`; the other two chains fulfil „at least three chains“. |
+| 18 | Lesson substances for shelf and elements are lab shelves, build targets (`substance`, `accept`) and all substances of balance reactions; a build target given only as `formula` adds nothing. | „Substances used in exercises“; a formula target names no substance. |
+| 19 | „≥ 15 reactions reachable after `labor` + first subject area“ is checked in M4; the validator warns about discoverable elements no player can reach yet. | Only the sample lesson exists in M3. |
+| 20 | Element category colours are light palette keys (dark text on top); the category is also written in the legend, the list and the card. | Status never by colour alone. |

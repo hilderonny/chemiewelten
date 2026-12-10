@@ -8,7 +8,7 @@ import { ref, computed, watch, onMounted, nextTick } from 'vue'
 import { getElement, valenceOf } from '../../content/chem/index.js'
 import { freeValences } from '../../lib/chem.js'
 import { drawLine } from '../../pixel/raster.js'
-import { hex } from '../../pixel/palette.js'
+import { hex, inkOn as inkOnKey } from '../../pixel/palette.js'
 import PixelSprite from '../pixel/PixelSprite.vue'
 
 const props = defineProps({ exercise: Object, locked: Boolean })
@@ -33,11 +33,7 @@ const molecule = () => ({
 const free = computed(() => freeValences(molecule(), valenceOf))
 const neighbours = (x, y) => [[1, 0], [-1, 0], [0, 1], [0, -1]].map(([dx, dy]) => at(x + dx, y + dy)).filter((i) => i >= 0)
 const name = (sym) => getElement(sym).name
-const inkOn = (sym) => { // text colour readable on the atom body
-  const c = hex(getElement(sym).color).slice(1)
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(c.slice(i, i + 2), 16))
-  return 0.299 * r + 0.587 * g + 0.114 * b > 150 ? 'var(--c-0)' : 'var(--c-5)'
-}
+const inkOn = (sym) => `var(--c-${inkOnKey(getElement(sym).color)})` // text colour readable on the atom body
 
 function update() {
   emit('change', atoms.value.length ? molecule() : null)

@@ -6,7 +6,7 @@ import { toolsOf, INTERACTIVE_TYPES } from './schema.js'
 const dupes = (arr) => arr.filter((x, i) => arr.indexOf(x) !== i)
 
 /** Problems (errors) and warnings of the whole data set `{ elements, substances, reactions, noReaction }`. */
-export function checkChemData({ elements, substances, reactions, noReaction }) {
+export function checkChemData({ elements, substances, reactions, noReaction, chains = [] }) {
   const problems = []
   const warnings = []
   const sym = new Map(elements.map((e) => [e.symbol, e]))
@@ -73,7 +73,42 @@ export function checkChemData({ elements, substances, reactions, noReaction }) {
   if (!last || Object.keys(last.when).length) problems.push('no-reaction: last entry must be the catch-all (empty "when")')
   for (const n of noReaction) for (const id of n.when.anyOf ?? []) if (!subs.has(id)) problems.push(`no-reaction: unknown substance ${id}`)
 
+  // chains: existing reactions, each step uses a product of an earlier step
+  const rxs = new Map(reactions.map((r) => [r.id, r]))
+  for (const d of dupes(chains.map((c) => c.id))) problems.push(`chains: duplicate id ${d}`)
+  for (const c of chains) {
+    const made = new Set()
+    c.reactions.forEach((id, i) => {
+      const r = rxs.get(id)
+      if (!r) { problems.push(`chains: ${c.id}: unknown reaction ${id}`); return }
+      if (i > 0 && !r.reactants.some((x) => made.has(x))) problems.push(`chains: ${c.id}: ${id} uses no product of an earlier step`)
+      r.products.forEach((p) => made.add(p))
+    })
+  }
+
   return { problems, warnings }
+}
+
+/** Substance ids a lesson uses: lab shelves, build targets (substance, accept) and the substances of balance reactions. */
+export function lessonSubstances(lesson, reactions) {
+  const out = new Set()
+  const rxs = new Map(reactions.map((r) => [r.id, r]))
+  for (const s of lesson.steps) {
+    if (s.type === 'lab') s.shelf.forEach((id) => out.add(id))
+    if (s.type === 'build') [s.target.substance, ...(s.accept ?? [])].filter(Boolean).forEach((id) => out.add(id))
+    if (s.type === 'balance') { const r = rxs.get(s.reaction); if (r) [...r.reactants, ...r.products].forEach((id) => out.add(id)) }
+  }
+  return [...out]
+}
+
+/** Discoverable elements that occur in no substance a player can meet (lessons + everything the free lab can make from them). */
+export function unreachableElements(lessons, { elements, substances, reactions }) {
+  const start = new Set(lessons.flatMap(({ lesson }) => lessonSubstances(lesson, reactions)))
+  const { substances: reach } = reachable([...start], ['heat', 'stir', 'catalyst', 'light', 'current'], reactions)
+  const formulas = new Map(substances.map((s) => [s.id, s.formula]))
+  const seen = new Set()
+  for (const id of reach) { const f = formulas.get(id); if (f) Object.keys(parseFormula(f)).forEach((k) => seen.add(k)) }
+  return elements.filter((e) => e.discoverable && !seen.has(e.symbol)).map((e) => e.symbol)
 }
 
 /** Substances reachable from `start` (ids) using `tools`: start ∪ products of reactions possible with them (closure). */

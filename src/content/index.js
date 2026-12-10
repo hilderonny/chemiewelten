@@ -1,12 +1,15 @@
 // Loads the area index, areas and lessons from src/content/areas/<area>/.
 // Lessons are lazy-loaded (code splitting per lesson file).
-import { AreaIndex, Area, Lesson } from './schema.js'
+import { AreaIndex, Area, Lesson, LAB_TOOLS } from './schema.js'
+import { lessonSubstances } from './chem-checks.js'
+import { reactions } from './chem/index.js'
 import indexData from './areas.json'
 
 const areaFiles = import.meta.glob('./areas/*/area.json', { eager: true, import: 'default' })
 const lessonFiles = import.meta.glob('./areas/*/lessons/*.json', { import: 'default' })
 // Only the titles are bundled eagerly (for the map); the lessons stay lazy.
 const lessonTitles = import.meta.glob('./areas/*/lessons/*.json', { eager: true, import: 'title', query: '?title' })
+const lessonLabSteps = import.meta.glob('./areas/*/lessons/*.json', { eager: true, import: 'steps', query: '?lab' })
 
 const index = AreaIndex.parse(indexData)
 
@@ -59,4 +62,14 @@ export async function loadLesson(areaId, lessonId) {
 /** Display name of an area id. */
 export function areaLabel(id) {
   return getArea(id)?.title ?? id
+}
+
+/**
+ * Lab data of a lesson without loading it: `substances` it uses (lab shelves,
+ * build targets, balance reactions) and lab `tools` its coach steps introduce.
+ */
+export function lessonLab(areaId, lessonId) {
+  const steps = lessonLabSteps[lessonPath(areaId, lessonId)] ?? []
+  const targets = new Set(steps.flatMap((s) => (s.coach ?? []).map((c) => c.target)))
+  return { substances: lessonSubstances({ steps }, reactions), tools: LAB_TOOLS.filter((t) => targets.has(t)) }
 }

@@ -4,9 +4,9 @@ import { readdir, readFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { z } from 'zod'
-import { AreaIndex, Area, Lesson, Outline, Element, Substance, Reaction, NoReaction, INTERACTIVE_TYPES } from '../../src/content/schema.js'
+import { AreaIndex, Area, Lesson, Outline, Element, Substance, Reaction, NoReaction, Chain, INTERACTIVE_TYPES } from '../../src/content/schema.js'
 import { checkExercise, checkLesson, checkOutline, checkAreaGraph } from '../../src/content/checks.js'
-import { checkChemData, checkChemExercise, checkTutorials, unreachableSubstances } from '../../src/content/chem-checks.js'
+import { checkChemData, checkChemExercise, checkTutorials, unreachableSubstances, unreachableElements } from '../../src/content/chem-checks.js'
 
 export { checkExercise }
 export const CONTENT_DIR = new URL('../../src/content/', import.meta.url).pathname
@@ -19,7 +19,7 @@ const jsonIds = async (p) => existsSync(p)
   ? (await readdir(p)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
   : []
 
-const CHEM_FILES = { elements: ['elements.json', Element], substances: ['substances.json', Substance], reactions: ['reactions.json', Reaction], noReaction: ['no-reaction.json', NoReaction] }
+const CHEM_FILES = { elements: ['elements.json', Element], substances: ['substances.json', Substance], reactions: ['reactions.json', Reaction], noReaction: ['no-reaction.json', NoReaction], chains: ['chains.json', Chain] }
 
 /** Reads and schema-checks `<dir>/*.json` of the chemistry data. Returns `{ data, problems }`. */
 export async function loadChemData(dir = join(CONTENT_DIR, 'chem')) {
@@ -92,5 +92,7 @@ export async function checkContent(root = CONTENT_DIR) {
   for (const msg of checkTutorials(played)) add(root, msg)
   const unreachable = unreachableSubstances(played, chem.data)
   if (unreachable.length) warnings.push(`${unreachable.length} substances are on no lesson shelf and made by no reaction: ${unreachable.join(', ')}`)
+  const lost = unreachableElements(played, chem.data)
+  if (lost.length) warnings.push(`${lost.length} discoverable elements cannot be discovered yet (no lesson substance, not reachable in the free lab): ${lost.join(', ')}`)
   return { problems, warnings, areaIds }
 }

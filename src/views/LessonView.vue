@@ -141,7 +141,7 @@ onMounted(async () => { lesson.value = await loadLesson(props.areaId, props.less
 
     <section v-else-if="state === 'play' && current" ref="exerciseEl" class="card exercise-card" :class="{ shake: feedback && !feedback.correct }">
       <button v-if="interactive && !feedback" class="help-btn" :aria-label="current.coach?.length ? 'Anleitung nochmal zeigen' : 'Hilfe'" @click="helpButton">?</button>
-      <ExerciseView :key="`${current.id}-${attempt}`" :exercise="current" :locked="!!feedback" @change="response = $event" @tool="onTool" />
+      <ExerciseView :key="`${current.id}-${attempt}`" :exercise="current" :locked="!!feedback" @change="response = $event" @tool="onTool" @reacted="game.discover($event.id)" />
       <p v-if="showHelp" class="note help-note">{{ current.hint || HELP[current.type] }}</p>
       <CoachOverlay v-if="interactive && !feedback && coachIndex >= 0 && current.coach" :steps="current.coach" :index="coachIndex" :root="exerciseEl"
         @next="coachIndex++" @skip="coachIndex = -1" />
