@@ -1,0 +1,145 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Moleküle bauen",
+  "intro": "Du wiederholst alles aus dem Gebiet Moleküle bauen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Bindungsregel",
+      "text": "H und Cl haben eine Bindung, O hat zwei, N drei und C vier.\n\nKohlenstoff-Atome verbinden sich zu Ketten wie im Ethan.",
+      "tip": "H, Cl 1 · O 2 · N 3 · C 4"
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Ethan: C₂H₆.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "C2H6"
+      },
+      "explanation": "Zwei C verbunden, an jedem drei H."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Kohlenstoffdioxid: CO₂.",
+      "elements": [
+        "C",
+        "O"
+      ],
+      "target": {
+        "substance": "kohlenstoffdioxid"
+      },
+      "explanation": "O=C=O: zwei Doppelbindungen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Formel hat Ammoniak?",
+      "options": [
+        "NH₃",
+        "NH₄",
+        "N₂"
+      ],
+      "answer": 0,
+      "explanation": "Stickstoff hat drei Bindungen, also drei H."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Isomere und Mehrfachbindungen",
+      "text": "Isomere haben dieselben Atome, aber einen anderen Bau.\n\nHat ein Atom zu wenige Partner, bildet es Doppel- oder Dreifachbindungen: O=O, O=C=O, N≡N.",
+      "tip": "Wenige Partner → Mehrfachbindung."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue das Isomer von Ethanol, das ein Gas ist.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "formula": "C2H6O"
+      },
+      "explanation": "Dimethylether: Das O sitzt zwischen den beiden C.",
+      "accept": [
+        "dimethylether"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "build",
+      "prompt": "Baue ein Stickstoff-Molekül: N₂.",
+      "elements": [
+        "N"
+      ],
+      "target": {
+        "substance": "stickstoff"
+      },
+      "explanation": "N≡N: eine Dreifachbindung."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Moleküle haben eine Mehrfachbindung? Mehrere Antworten sind richtig.",
+      "options": [
+        "O₂",
+        "CO₂",
+        "N₂",
+        "CH₄",
+        "H₂O"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Methan und Wasser haben nur Einfachbindungen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zum Schluss",
+      "text": "Im freien Labor kannst du jetzt mit allen Stoffen aus diesem Gebiet weiter experimentieren.",
+      "tip": "Weiter geht es im freien Labor."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Lass aus zwei Gasen weißen Rauch entstehen.",
+      "shelf": [
+        "ammoniak",
+        "chlorwasserstoff",
+        "stickstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "salmiak-rauch"
+        ]
+      },
+      "explanation": "Ammoniak und Chlorwasserstoff bilden Salmiak."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Kohlenstoff hat ___ Bindungen, Stickstoff hat ___.",
+      "answers": [
+        "vier",
+        "drei"
+      ],
+      "distractors": [
+        "zwei",
+        "eine"
+      ],
+      "explanation": "C: vier, N: drei."
+    }
+  ]
+}

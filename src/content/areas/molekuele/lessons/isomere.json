@@ -1,0 +1,129 @@
+{
+  "id": "isomere",
+  "title": "Gleiche Formel, anderer Stoff",
+  "intro": "Du lernst, dass dieselben Atome verschiedene Stoffe bilden können.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Anders gebaut",
+      "text": "Aus zwei C, sechs H und einem O lässt sich noch ein zweites Molekül bauen: Das O sitzt zwischen den beiden C.\n\nDieser Stoff heißt Dimethylether. Er ist ein Gas und steckt als Treibgas in manchen Sprühdosen.",
+      "code": "  H   H\nH–C–O–C–H\n  H   H",
+      "tip": "Dimethylether: O zwischen zwei C."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Dimethylether nach der Strichformel.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "dimethylether"
+      },
+      "explanation": "Das O in der Mitte, links und rechts je ein C mit drei H."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ethanol und Dimethylether haben dieselbe Summenformel.",
+      "answer": true,
+      "explanation": "Beide bestehen aus zwei C, sechs H und einem O: C₂H₆O."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Isomere",
+      "text": "Stoffe mit gleicher Summenformel, aber anderem Bau heißen Isomere.\n\nSie sind wirklich verschiedene Stoffe: Ethanol ist bei Zimmertemperatur flüssig, Dimethylether ein Gas.",
+      "tip": "Isomere: gleiche Atome, anderer Bau."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was sind Isomere?",
+      "options": [
+        "Stoffe mit gleicher Summenformel, aber anderem Bau",
+        "Zwei Namen für denselben Stoff",
+        "Stoffe mit gleichem Bau, aber anderen Atomen"
+      ],
+      "answer": 0,
+      "explanation": "Gleiche Atome, anders verbunden – und schon ist es ein anderer Stoff."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue irgendein Molekül mit der Summenformel C₂H₆O.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "formula": "C2H6O"
+      },
+      "explanation": "Ethanol und Dimethylether haben beide diese Formel. Beide zählen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Isomere erkennen",
+      "text": "Hängt das O an einem C und an einem H, ist es die OH-Gruppe: ein Alkohol wie Ethanol.\n\nSitzt das O zwischen zwei C, ist es ein Ether wie Dimethylether.",
+      "tip": "OH am Ende: Alkohol. O zwischen zwei C: Ether."
+    },
+    {
+      "id": "e5",
+      "type": "build",
+      "prompt": "Baue das Isomer mit der Formel C₂H₆O, das ein Alkohol ist.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "formula": "C2H6O"
+      },
+      "explanation": "Der Alkohol ist Ethanol: Das O sitzt zwischen C und H.",
+      "accept": [
+        "ethanol"
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welcher Stoff ist es?",
+      "pairs": [
+        {
+          "left": "O sitzt zwischen zwei C",
+          "right": "Dimethylether"
+        },
+        {
+          "left": "O hängt an C und H",
+          "right": "Ethanol"
+        },
+        {
+          "left": "nur C und H",
+          "right": "Ethan"
+        }
+      ],
+      "explanation": "Der Platz des O-Atoms entscheidet."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was unterscheidet Ethanol und Dimethylether? Mehrere Antworten sind richtig.",
+      "options": [
+        "der Bau des Moleküls",
+        "der Zustand bei Zimmertemperatur",
+        "die Anzahl der Atome",
+        "die Sorten der Atome"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Atome und Formel sind gleich, Bau und Eigenschaften nicht."
+    }
+  ]
+}

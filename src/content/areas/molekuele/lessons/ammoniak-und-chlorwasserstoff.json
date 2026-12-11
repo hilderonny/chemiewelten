@@ -1,0 +1,122 @@
+{
+  "id": "ammoniak-und-chlorwasserstoff",
+  "title": "Ammoniak und Chlorwasserstoff",
+  "intro": "Du lernst Ammoniak und Chlorwasserstoff kennen und was passiert, wenn sie sich treffen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ammoniak",
+      "text": "Im Ammoniak NH₃ sitzt ein N-Atom in der Mitte. An seinen drei Bindungen hängt je ein H.\n\nAmmoniak ist ein stechend riechendes, giftiges Gas. Du benutzt es nur hier im Spiel.",
+      "tip": "Ammoniak: NH₃."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Ammoniak: NH₃.",
+      "elements": [
+        "N",
+        "H"
+      ],
+      "target": {
+        "substance": "ammoniak"
+      },
+      "explanation": "Das N in der Mitte, an seinen drei Bindungen je ein H."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie viele H-Atome hat ein Ammoniak-Molekül?",
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Stickstoff hat drei Bindungen, also drei H."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Chlor hat eine",
+      "text": "Ein Chlor-Atom Cl hat nur eine Bindung, genau wie H.\n\nZusammen bilden sie Chlorwasserstoff: H–Cl. Dieses giftige Gas löst sich sehr gut in Wasser. Die Lösung heißt Salzsäure.",
+      "code": "H–Cl",
+      "tip": "Cl hat 1 Bindung. HCl in Wasser = Salzsäure."
+    },
+    {
+      "id": "e3",
+      "type": "build",
+      "prompt": "Baue Chlorwasserstoff: H–Cl.",
+      "elements": [
+        "H",
+        "Cl"
+      ],
+      "target": {
+        "substance": "chlorwasserstoff"
+      },
+      "explanation": "H und Cl haben je eine Bindung und teilen sie."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Mach aus Chlorwasserstoff Salzsäure.",
+      "shelf": [
+        "chlorwasserstoff",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "chlorwasserstoff-loesen"
+        ]
+      },
+      "explanation": "Chlorwasserstoff löst sich in Wasser. Die Lösung ist Salzsäure."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Weißer Rauch",
+      "text": "Treffen Ammoniak und Chlorwasserstoff aufeinander, entsteht weißer Rauch. Er besteht aus winzigen Körnchen Salmiak, einem festen Salz.\n\nAus zwei Gasen wird ein Feststoff.",
+      "tip": "NH₃ + HCl → Salmiak (weißer Rauch)."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass die beiden Gase weißen Rauch bilden.",
+      "shelf": [
+        "ammoniak",
+        "chlorwasserstoff",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "salmiak-rauch"
+        ]
+      },
+      "explanation": "Ammoniak und Chlorwasserstoff bilden Salmiak als weißen Rauch."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Aus zwei Gasen kann ein fester Stoff entstehen.",
+      "answer": true,
+      "explanation": "Ammoniak und Chlorwasserstoff bilden festen Salmiak."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Chlor hat ___ Bindung, Stickstoff hat ___ Bindungen.",
+      "answers": [
+        "eine",
+        "drei"
+      ],
+      "distractors": [
+        "zwei",
+        "vier"
+      ],
+      "explanation": "Cl wie H: eine. N: drei."
+    }
+  ]
+}

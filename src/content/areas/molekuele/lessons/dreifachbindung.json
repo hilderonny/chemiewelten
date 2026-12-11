@@ -1,0 +1,135 @@
+{
+  "id": "dreifachbindung",
+  "title": "Die Dreifachbindung",
+  "intro": "Du lernst den Stickstoff und seine Dreifachbindung kennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Stickstoff hat drei",
+      "text": "Ein Stickstoff-Atom N hat drei Bindungen.\n\nIm Stickstoff-Molekül N₂ hat jedes N nur einen Partner. Also teilen sich die beiden N drei Bindungen: N≡N. Das ist eine Dreifachbindung.",
+      "code": "N≡N",
+      "tip": "N hat 3 Bindungen. N₂: N≡N."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Bindungen hat ein Stickstoff-Atom?",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Stickstoff hat drei Bindungen."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue ein Stickstoff-Molekül: N≡N.",
+      "elements": [
+        "N"
+      ],
+      "target": {
+        "substance": "stickstoff"
+      },
+      "explanation": "Zwei N-Atome teilen sich drei Bindungen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Sehr fest",
+      "text": "Die Dreifachbindung hält sehr fest zusammen. Darum reagiert Stickstoff kaum.\n\nDie Luft ist zu fast vier Fünfteln Stickstoff. Auch im Feuer bleibt er meist, was er ist.",
+      "tip": "Stickstoff reagiert kaum."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Erhitze Stickstoff mit Sauerstoff. Was passiert?",
+      "shelf": [
+        "stickstoff",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es brennt.",
+            "Es wird blau."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Die Dreifachbindung ist so fest, dass hier nichts reagiert."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Stickstoff reagiert sehr leicht, weil die Dreifachbindung schwach ist.",
+      "answer": false,
+      "explanation": "Umgekehrt: Die Dreifachbindung ist sehr fest. Darum reagiert Stickstoff kaum."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Dünger aus der Luft",
+      "text": "Mit großer Hitze und Eisen als Katalysator lässt sich Stickstoff doch knacken. Mit Wasserstoff entsteht Ammoniak, daraus macht man Dünger.\n\nWasserstoff ist gefährlich brennbar – nur hier im Spiel.",
+      "tip": "Stickstoff + Wasserstoff → Ammoniak."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Mach aus Stickstoff und Wasserstoff Ammoniak.",
+      "shelf": [
+        "stickstoff",
+        "wasserstoff",
+        "eisen"
+      ],
+      "tools": [
+        "heat",
+        "catalyst"
+      ],
+      "goal": {
+        "reaction": [
+          "ammoniak-synthese"
+        ]
+      },
+      "explanation": "Mit großer Hitze und Eisen als Katalysator entsteht Ammoniak."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Ammoniak-Herstellung aus.",
+      "reaction": "ammoniak-synthese",
+      "explanation": "N₂ + 3 H₂ → 2 NH₃: je 2 N und 6 H auf beiden Seiten."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Wie viele Bindungen hat das Atom?",
+      "pairs": [
+        {
+          "left": "H",
+          "right": "1"
+        },
+        {
+          "left": "O",
+          "right": "2"
+        },
+        {
+          "left": "N",
+          "right": "3"
+        },
+        {
+          "left": "C",
+          "right": "4"
+        }
+      ],
+      "explanation": "Das ist die Bindungsregel für alle Moleküle im Baukasten."
+    }
+  ]
+}

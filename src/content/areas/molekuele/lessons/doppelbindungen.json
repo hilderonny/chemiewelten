@@ -1,0 +1,126 @@
+{
+  "id": "doppelbindungen",
+  "title": "Doppelbindungen",
+  "intro": "Du lernst, wann Atome Doppelbindungen bilden.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zu wenige Partner",
+      "text": "Hat ein Atom weniger Partner als Bindungen, teilt es mit einem Partner zwei Bindungen: eine Doppelbindung.\n\nIm O₂ hat jedes O nur einen Partner, aber zwei Bindungen. Darum: O=O.",
+      "tip": "Wenige Partner → Doppelbindung."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue ein Sauerstoff-Molekül: O₂.",
+      "elements": [
+        "O"
+      ],
+      "target": {
+        "substance": "sauerstoff"
+      },
+      "explanation": "Zwei O-Atome, eine Doppelbindung: O=O."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kohlenstoffdioxid",
+      "text": "Im Kohlenstoffdioxid CO₂ hat das C-Atom nur zwei Partner, aber vier Bindungen. Also teilt es mit jedem O zwei: O=C=O.\n\nKohlenstoffdioxid atmest du aus. Es macht auch die Bläschen im Sprudel.",
+      "code": "O=C=O",
+      "tip": "CO₂: O=C=O."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Kohlenstoffdioxid: O=C=O.",
+      "elements": [
+        "C",
+        "O"
+      ],
+      "target": {
+        "substance": "kohlenstoffdioxid"
+      },
+      "explanation": "Das C in der Mitte, zu jedem O eine Doppelbindung."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie viele Doppelbindungen hat CO₂?",
+      "options": [
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Je eine Doppelbindung zu jedem der beiden O-Atome."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Im CO₂ hat das C-Atom vier Bindungen.",
+      "answer": true,
+      "explanation": "Zwei Doppelbindungen sind zusammen vier Bindungen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kohlenstoffdioxid nachweisen",
+      "text": "Leitest du Kohlenstoffdioxid in Kalkwasser, wird es milchig trüb. Es bildet sich fester Kalk.\n\nSo erkennst du das Gas. Das heißt Kalkwasserprobe.",
+      "tip": "Kalkwasser wird trüb: Kohlenstoffdioxid!"
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Weise Kohlenstoffdioxid nach.",
+      "shelf": [
+        "kalkwasser",
+        "kohlenstoffdioxid",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Kohlenstoffdioxid macht Kalkwasser trüb, weil Kalk ausfällt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "C=C",
+      "text": "Auch zwei C-Atome können eine Doppelbindung teilen. Dann hat jedes C nur noch zwei Bindungen für H.\n\nSo ist Ethen gebaut: C₂H₄. Es lässt Obst reifen.",
+      "code": "H     H\n  C=C\nH     H",
+      "tip": "Ethen: C₂H₄ mit C=C."
+    },
+    {
+      "id": "e6",
+      "type": "build",
+      "prompt": "Baue Ethen: C₂H₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "C2H4"
+      },
+      "explanation": "Zwei C mit einer Doppelbindung, an jedem C zwei H."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Das C-Atom im CO₂ hat nur ___ Partner. Darum braucht es zwei ___.",
+      "answers": [
+        "zwei",
+        "Doppelbindungen"
+      ],
+      "distractors": [
+        "vier",
+        "Einfachbindungen"
+      ],
+      "explanation": "Vier Bindungen auf zwei Partner verteilt: zwei Doppelbindungen."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "areaId": "molekuele",
+  "lessons": [
+    {
+      "id": "strichformeln",
+      "title": "Bindungen zählen",
+      "topic": "Recap of the valence rule (H 1, O 2, C 4) and structural formulas: every line is a bond (H–O–H, O=O); reading and building water and oxygen.",
+      "goals": [
+        "Du kannst eine Strichformel lesen und die Bindungen zählen.",
+        "Du kannst sagen, wie viele Bindungen H, O und C haben."
+      ]
+    },
+    {
+      "id": "kohlenstoff-ketten",
+      "title": "Kohlenstoff-Ketten",
+      "topic": "Carbon atoms bind to each other: from methane (CH₄) to ethane (C₂H₆); each C keeps four bonds.",
+      "goals": [
+        "Du kannst Methan und Ethan bauen.",
+        "Du kannst erklären, dass sich Kohlenstoff-Atome zu Ketten verbinden.",
+        "Du kannst aus einer Strichformel die Summenformel ablesen."
+      ]
+    },
+    {
+      "id": "ethanol",
+      "title": "Ethanol – ein Alkohol",
+      "topic": "Ethanol (C₂H₆O): an O atom between carbon and hydrogen; where alcohol is used (disinfection, fuel) and why it is dangerous to drink.",
+      "goals": [
+        "Du kannst Ethanol bauen.",
+        "Du kannst die OH-Gruppe im Ethanol zeigen.",
+        "Du kannst Verwendungen von Ethanol nennen."
+      ]
+    },
+    {
+      "id": "isomere",
+      "title": "Gleiche Formel, anderer Stoff",
+      "topic": "Isomers: dimethyl ether has the same formula C₂H₆O as ethanol but the O sits between the two C atoms – different structure, different properties.",
+      "goals": [
+        "Du kannst Dimethylether bauen.",
+        "Du kannst erklären, was Isomere sind.",
+        "Du kannst Ethanol und Dimethylether an der Strichformel unterscheiden."
+      ]
+    },
+    {
+      "id": "doppelbindungen",
+      "title": "Doppelbindungen",
+      "topic": "Double bonds: O₂ and carbon dioxide (O=C=O); a carbon atom with only two partners needs two double bonds.",
+      "goals": [
+        "Du kannst Kohlenstoffdioxid bauen.",
+        "Du kannst erklären, wann eine Doppelbindung nötig ist."
+      ]
+    },
+    {
+      "id": "dreifachbindung",
+      "title": "Die Dreifachbindung",
+      "topic": "Nitrogen has three bonds; in N₂ two nitrogen atoms share a triple bond, which is why nitrogen in the air hardly reacts.",
+      "goals": [
+        "Du kannst sagen, wie viele Bindungen Stickstoff hat.",
+        "Du kannst ein Stickstoff-Molekül mit Dreifachbindung bauen."
+      ]
+    },
+    {
+      "id": "ammoniak-und-chlorwasserstoff",
+      "title": "Ammoniak und Chlorwasserstoff",
+      "topic": "New atoms in the builder: N in ammonia (NH₃) and Cl (one bond) in hydrogen chloride (HCl); both gases are virtual only; in the lab they meet as white smoke.",
+      "goals": [
+        "Du kannst Ammoniak und Chlorwasserstoff bauen.",
+        "Du kannst sagen, wie viele Bindungen Chlor hat.",
+        "Du kannst beobachten, was entsteht, wenn beide Gase sich treffen."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Moleküle bauen",
+      "topic": "Mixed recap: valence, chains, ethanol and its isomer, double and triple bonds.",
+      "goals": [
+        "Du kannst Moleküle aus dem Gebiet ohne Hilfe bauen und erklären."
+      ]
+    }
+  ]
+}

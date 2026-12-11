@@ -1,0 +1,138 @@
+{
+  "id": "kohlenstoff-ketten",
+  "title": "Kohlenstoff-Ketten",
+  "intro": "Du lernst, wie sich Kohlenstoff-Atome zu Ketten verbinden.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Methan",
+      "text": "Methan kennst du schon: Ein C-Atom in der Mitte, an seinen vier Bindungen hängt je ein H. Methan ist Erdgas und brennt.\n\nIn der Strichformel sitzen die H oben, unten, links und rechts.",
+      "code": "  H\nH–C–H\n  H",
+      "tip": "Methan: CH₄."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Methan: CH₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "CH4"
+      },
+      "explanation": "Vier H-Atome docken an die vier Bindungen des C."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "C hält C",
+      "text": "Kohlenstoff-Atome können sich auch untereinander verbinden. Zwei C-Atome teilen sich eine Bindung.\n\nJedes C hat dann noch drei Bindungen frei, für drei H. So entsteht Ethan: C₂H₆.",
+      "code": "  H H\nH–C–C–H\n  H H",
+      "tip": "Kohlenstoff bildet Ketten."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Ethan: C₂H₆.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "ethan"
+      },
+      "explanation": "Zwei C-Atome in der Mitte, an jedem drei H."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie viele H-Atome hat ein Ethan-Molekül?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Jedes der zwei C-Atome trägt drei H: 2 · 3 = 6."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Summenformel",
+      "text": "Die Summenformel zählt nur die Atome: C₂H₆ heißt zwei C und sechs H.\n\nDie kleine Zahl steht rechts unten am Atom. Eine 1 schreibt man nicht: CH₄ hat ein C.",
+      "tip": "Summenformel = Atome zählen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welcher Stoff hat welche Summenformel?",
+      "pairs": [
+        {
+          "left": "CH₄",
+          "right": "Methan"
+        },
+        {
+          "left": "C₂H₆",
+          "right": "Ethan"
+        },
+        {
+          "left": "H₂O",
+          "right": "Wasser"
+        }
+      ],
+      "explanation": "Die Summenformel zählt, welche und wie viele Atome im Molekül stecken."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele Bindungen hat jedes C-Atom im Ethan insgesamt? Schreib die Zahl.",
+      "answers": [
+        "4",
+        "vier"
+      ],
+      "explanation": "Kohlenstoff hat immer vier Bindungen: eine zum anderen C, drei zu H."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Methan ist Erdgas. Bring es zum Brennen.",
+      "shelf": [
+        "methan",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "methan-verbrennt"
+        ]
+      },
+      "explanation": "Methan verbrennt mit Sauerstoff zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Längere Ketten",
+      "text": "Mit drei C-Atomen entsteht Propan: C₃H₈. Es steckt in Gasflaschen fürs Campen.\n\nDie beiden äußeren C tragen je drei H, das mittlere C zwei.",
+      "code": "  H H H\nH–C–C–C–H\n  H H H",
+      "tip": "Propan: C₃H₈."
+    },
+    {
+      "id": "e7",
+      "type": "build",
+      "prompt": "Baue Propan: C₃H₈.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "C3H8"
+      },
+      "explanation": "Drei C in einer Reihe, außen je drei H, in der Mitte zwei."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "strichformeln",
+  "title": "Bindungen zählen",
+  "intro": "Du lernst, Strichformeln zu lesen und Bindungen zu zählen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Striche sind Bindungen",
+      "text": "Chemiker zeichnen Moleküle als Strichformel. Jeder Strich ist eine Bindung.\n\nH–O–H ist Wasser: Das O-Atom hat zwei Striche, jedes H-Atom einen. Zwei Striche zwischen zwei Atomen sind eine Doppelbindung: O=O.",
+      "code": "H–O–H     O=O",
+      "tip": "Ein Strich = eine Bindung."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Bindungen zeigt die Strichformel H–O–H?",
+      "options": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Zwei Striche, also zwei Bindungen – beide am O-Atom."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Wasser nach der Strichformel H–O–H.",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "wasser"
+      },
+      "explanation": "Das O sitzt in der Mitte, an jeder seiner zwei Bindungen hängt ein H."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In O=O stehen zwei Striche für eine Doppelbindung.",
+      "answer": true,
+      "explanation": "Beide O-Atome teilen sich zwei Bindungen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Regel prüfen",
+      "text": "An jedem Atom zählst du die Striche. Es müssen genau so viele sein, wie das Atom Bindungen hat: H 1, O 2, C 4.\n\nH=O–H ist falsch: Das O hätte drei Bindungen, das erste H zwei.",
+      "tip": "Striche am Atom = seine Bindungszahl."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue ein Sauerstoff-Molekül: O=O.",
+      "elements": [
+        "O"
+      ],
+      "target": {
+        "substance": "sauerstoff"
+      },
+      "explanation": "Jedes O hat zwei Bindungen, beide teilen sie miteinander."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Strichformeln sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "H–O–H",
+        "O=O",
+        "H=O–H",
+        "H–H–H"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Bei H=O–H hätte O drei Bindungen, bei H–H–H das mittlere H zwei."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zwei O in der Mitte",
+      "text": "Wasserstoffperoxid ist eine Flüssigkeit, die bleicht und Keime tötet. Seine Strichformel: H–O–O–H.\n\nJedes O hat zwei Bindungen: eine zum anderen O, eine zu einem H. Wasserstoffperoxid ist ätzend – du benutzt es nur hier im Spiel.",
+      "code": "H–O–O–H",
+      "tip": "H₂O₂: H–O–O–H."
+    },
+    {
+      "id": "e6",
+      "type": "build",
+      "prompt": "Baue Wasserstoffperoxid: H–O–O–H.",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "wasserstoffperoxid"
+      },
+      "explanation": "Die zwei O-Atome sind verbunden, an jedem hängt außerdem ein H."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "In H–O–O–H hat jedes O-Atom ___ Bindungen, jedes H-Atom ___.",
+      "answers": [
+        "zwei",
+        "eine"
+      ],
+      "distractors": [
+        "drei",
+        "vier"
+      ],
+      "explanation": "Sauerstoff hat immer zwei Bindungen, Wasserstoff eine."
+    }
+  ]
+}

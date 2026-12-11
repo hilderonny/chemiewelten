@@ -1,0 +1,25 @@
+{
+  "id": "molekuele",
+  "title": "Moleküle bauen",
+  "description": "Atome verbinden: Ketten aus Kohlenstoff, Alkohol, Doppel- und Dreifachbindungen – und warum gleiche Formeln verschiedene Stoffe sein können.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "labor"
+    ]
+  },
+  "lessons": [
+    "strichformeln",
+    "kohlenstoff-ketten",
+    "ethanol",
+    "isomere",
+    "doppelbindungen",
+    "dreifachbindung",
+    "ammoniak-und-chlorwasserstoff",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-molekuele"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ethanol",
+  "title": "Ethanol – ein Alkohol",
+  "intro": "Du lernst, wie Ethanol gebaut ist und wofür man es braucht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Bauplan",
+      "text": "Ethanol ist wie Ethan gebaut, nur sitzt an einem Ende ein O-Atom zwischen C und H.\n\nDiese Gruppe –OH ist typisch für Alkohole. Die Summenformel von Ethanol ist C₂H₆O.",
+      "code": "  H H\nH–C–C–O–H\n  H H",
+      "tip": "Alkohole haben eine OH-Gruppe."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Ethanol nach der Strichformel.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "ethanol"
+      },
+      "explanation": "Zwei C in einer Reihe, am zweiten das O, am O ein H."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Atomgruppe ist typisch für einen Alkohol?",
+      "options": [
+        "–OH",
+        "–CH₃",
+        "O=O"
+      ],
+      "answer": 0,
+      "explanation": "Die OH-Gruppe macht Ethanol zum Alkohol."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wofür Ethanol?",
+      "text": "Ethanol tötet Keime. Darum steckt es in Desinfektionsmitteln. Als Brennspiritus ist es ein Brennstoff.\n\nEthanol ist auch der Alkohol in alkoholischen Getränken. Für Kinder ist er gefährlich.",
+      "tip": "Ethanol desinfiziert und brennt."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Ethanol ist für Kinder ungefährlich, weil er in Getränken vorkommt.",
+      "answer": false,
+      "explanation": "Alkohol schadet Kindern schon in kleinen Mengen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ethanol brennt",
+      "text": "Ethanol brennt mit fast unsichtbarer blauer Flamme. Dabei entstehen Kohlenstoffdioxid und Wasser.\n\nEthanol ist leicht entzündlich – den Versuch gibt es nur hier im Spiel.",
+      "tip": "Ethanol + Sauerstoff → Kohlenstoffdioxid + Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Bring Ethanol zum Brennen.",
+      "shelf": [
+        "ethanol",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethanol-verbrennt"
+        ]
+      },
+      "explanation": "Ethanol verbrennt mit Sauerstoff zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was entsteht, wenn Ethanol verbrennt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Wasser",
+        "Wasserstoff",
+        "Stickstoff"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Aus C wird Kohlenstoffdioxid, aus H wird Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was passt zusammen?",
+      "pairs": [
+        {
+          "left": "Ethanol",
+          "right": "ein Alkohol"
+        },
+        {
+          "left": "Methan",
+          "right": "Gas aus dem Gasherd"
+        },
+        {
+          "left": "Wasserstoffperoxid",
+          "right": "H–O–O–H"
+        }
+      ],
+      "explanation": "Jeder Stoff hat seinen eigenen Bauplan."
+    }
+  ]
+}
