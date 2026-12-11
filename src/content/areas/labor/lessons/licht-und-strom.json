@@ -1,0 +1,163 @@
+{
+  "id": "licht-und-strom",
+  "title": "Licht und Strom",
+  "intro": "Du lernst, wie auch Licht und Strom Reaktionen auslösen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Licht als Startsignal",
+      "text": "Silberchlorid ist ein weißes Pulver. Im Licht wird es grau, weil winziges Silber entsteht.\n\nSo funktionierten früher Fotos. Dabei wird auch giftiges Chlor frei – darum gibt es den Versuch nur hier im Spiel.",
+      "tip": "Licht kann eine Reaktion starten."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Bring Silberchlorid mit Licht dazu, grau zu werden.",
+      "shelf": [
+        "silberchlorid"
+      ],
+      "tools": [
+        "light"
+      ],
+      "goal": {
+        "reaction": [
+          "silberchlorid-licht"
+        ]
+      },
+      "explanation": "Licht zerlegt Silberchlorid in Silber und Chlor. Das Silber färbt es grau.",
+      "coach": [
+        {
+          "target": "light",
+          "text": "Hier schaltest du die Lampe ein.",
+          "until": "tap"
+        },
+        {
+          "target": "light",
+          "text": "Gib Silberchlorid ins Glas und schalte das Licht an.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe bekommt Silberchlorid im Licht?",
+      "options": [
+        "Grau",
+        "Rot",
+        "Blau"
+      ],
+      "answer": 0,
+      "explanation": "Winzige Silberkörnchen machen das weiße Pulver grau."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Strom zerlegt Wasser",
+      "text": "Fließt Strom durch Wasser, zerfällt es in zwei Gase: Wasserstoff und Sauerstoff.\n\nVom Wasserstoff entsteht doppelt so viel wie vom Sauerstoff.",
+      "tip": "Strom zerlegt Wasser in Wasserstoff und Sauerstoff."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Zerlege Wasser mit Strom.",
+      "shelf": [
+        "wasser"
+      ],
+      "tools": [
+        "current"
+      ],
+      "goal": {
+        "reaction": [
+          "wasser-elektrolyse"
+        ]
+      },
+      "explanation": "Der Strom zerlegt Wasser in Wasserstoff und Sauerstoff.",
+      "coach": [
+        {
+          "target": "current",
+          "text": "Hier schaltest du den Strom ein.",
+          "until": "tap"
+        },
+        {
+          "target": "current",
+          "text": "Gib Wasser ins Glas und schalte den Strom an.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was entsteht, wenn Strom Wasser zerlegt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wasserstoff",
+        "Sauerstoff",
+        "Kochsalz",
+        "Kohlenstoffdioxid"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Wasser besteht aus Wasserstoff und Sauerstoff. Genau diese beiden Gase entstehen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Und wieder zurück",
+      "text": "Wasserstoff ist brennbar. Mit Sauerstoff und etwas Wärme verbrennt er knallend zu Wasser. Das heißt Knallgasprobe.\n\nDas ist gefährlich und passiert nur hier im Spiel.",
+      "tip": "Wasserstoff + Sauerstoff → Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Zerlege Wasser mit Strom. Bring die beiden Gase dann mit etwas Hitze zum Knallen.",
+      "shelf": [
+        "wasser"
+      ],
+      "tools": [
+        "current",
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "knallgas"
+        ]
+      },
+      "explanation": "Aus Wasser werden zwei Gase – und mit Hitze daraus wieder Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Aus Wasserstoff und Sauerstoff kann wieder Wasser werden.",
+      "answer": true,
+      "explanation": "Bei der Knallgasprobe verbrennt Wasserstoff mit Sauerstoff zu Wasser."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welches Gerät löst welche Reaktion aus?",
+      "pairs": [
+        {
+          "left": "Lampe",
+          "right": "Silberchlorid wird grau."
+        },
+        {
+          "left": "Strom",
+          "right": "Wasser wird zerlegt."
+        },
+        {
+          "left": "Brenner",
+          "right": "Kupfer wird schwarz."
+        },
+        {
+          "left": "Katalysator",
+          "right": "Wasserstoffperoxid gibt Sauerstoff ab."
+        }
+      ],
+      "explanation": "Jedes Gerät liefert etwas anderes: Licht, Strom, Wärme oder Hilfe."
+    }
+  ]
+}

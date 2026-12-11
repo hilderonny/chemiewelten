@@ -41,10 +41,10 @@ describe('free lab rules', () => {
     expect(isFreeLabUnlocked(() => false)).toBe(false)
   })
   it('the lesson lab index knows substances and tools without loading the lesson', () => {
-    const lab = lessonLab('labor', 'erste-experimente')
+    const lab = lessonLab('labor', 'der-brenner')
     expect(lab.substances).toContain('kupfer')
-    expect(lab.substances).toContain('wasser') // balance reaction knallgas
     expect(lab.tools).toEqual(['heat'])
+    expect(lessonLab('labor', 'die-waage').substances).toContain('kupferoxid') // balance reaction
   })
 })
 

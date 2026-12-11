@@ -1,0 +1,151 @@
+{
+  "id": "der-katalysator",
+  "title": "Der Helfer: Katalysator",
+  "intro": "Du lernst, wie ein Katalysator eine Reaktion anstößt und warum er selbst übrig bleibt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Helfer",
+      "text": "Wasserstoffperoxid zerfällt von allein nur ganz langsam in Wasser und Sauerstoff.\n\nGibst du Braunstein dazu, geht es schnell. Der Braunstein bleibt danach übrig. So ein Helfer heißt Katalysator.",
+      "tip": "Ein Katalysator hilft und bleibt übrig."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass Wasserstoffperoxid mit Braunstein als Helfer Sauerstoff abgeben.",
+      "shelf": [
+        "wasserstoffperoxid",
+        "braunstein"
+      ],
+      "tools": [
+        "catalyst"
+      ],
+      "goal": {
+        "reaction": [
+          "wasserstoffperoxid-zerfall"
+        ]
+      },
+      "explanation": "Braunstein ist der Katalysator. Wasserstoffperoxid zerfällt in Wasser und Sauerstoff.",
+      "coach": [
+        {
+          "target": "catalyst",
+          "text": "Mit diesem Knopf gibst du einen Stoff als Katalysator dazu.",
+          "until": "tap"
+        },
+        {
+          "target": "catalyst",
+          "text": "Gib Wasserstoffperoxid ins Glas. Tippe dann „Katalysator“, danach Braunstein und das Glas.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Der Katalysator wird bei der Reaktion verbraucht.",
+      "answer": false,
+      "explanation": "Ein Katalysator bleibt übrig. Er hilft nur, dass die Reaktion schnell läuft."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Welches Gas?",
+      "text": "Das Gas aus dem Wasserstoffperoxid ist Sauerstoff.\n\nSauerstoff erkennst du so: Ein glühender Holzspan flammt darin hell auf.",
+      "tip": "Sauerstoff lässt Glut aufflammen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welches Gas entsteht aus Wasserstoffperoxid?",
+      "options": [
+        "Sauerstoff",
+        "Wasserstoff",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Wasserstoffperoxid zerfällt in Wasser und Sauerstoff."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Mach den Versuch noch einmal. Was siehst du?",
+      "shelf": [
+        "wasserstoffperoxid",
+        "braunstein",
+        "wasser"
+      ],
+      "tools": [
+        "catalyst"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Es sprudelt.",
+            "Es wird blau.",
+            "Es wird kalt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Die Bläschen sind Sauerstoff."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Katalysatoren im Alltag",
+      "text": "Im Auto steckt ein Katalysator mit Platin. Er macht giftige Abgase harmloser.\n\nPlatin hilft auch Wasserstoff und Sauerstoff, ohne Flamme zu Wasser zu werden. Wasserstoff ist gefährlich brennbar – den Versuch gibt es nur hier im Spiel.",
+      "tip": "Platin ist auch ein Katalysator."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass Wasserstoff und Sauerstoff mit Platin als Helfer zu Wasser werden.",
+      "shelf": [
+        "wasserstoff",
+        "sauerstoff",
+        "platin"
+      ],
+      "tools": [
+        "catalyst"
+      ],
+      "goal": {
+        "reaction": [
+          "knallgas-platin"
+        ]
+      },
+      "explanation": "Platin ist hier der Katalysator. Es bleibt übrig, und es entsteht Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was stimmt über Katalysatoren? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie lassen Reaktionen schneller laufen.",
+        "Sie bleiben selbst übrig.",
+        "Sie werden verbraucht.",
+        "Sie sind immer flüssig."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Katalysatoren helfen und bleiben übrig. Braunstein und Platin sind fest."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Braunstein ist ein ___. Nach der Reaktion ist er noch ___.",
+      "answers": [
+        "Katalysator",
+        "da"
+      ],
+      "distractors": [
+        "Brennstoff",
+        "weg"
+      ],
+      "explanation": "Ein Katalysator wird nicht verbraucht."
+    }
+  ]
+}

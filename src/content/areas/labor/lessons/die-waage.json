@@ -1,0 +1,122 @@
+{
+  "id": "die-waage",
+  "title": "Die Gleichungs-Waage",
+  "intro": "Du lernst, warum bei einer Reaktion keine Atome verloren gehen und wie du eine Gleichung ausgleichst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nichts geht verloren",
+      "text": "Bei einer Reaktion verschwinden keine Atome. Sie werden nur neu verbunden.\n\nWie bei Bausteinen: Du baust aus denselben Steinen ein neues Modell.",
+      "tip": "Atome gehen nie verloren."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Bei einer Reaktion gehen Atome verloren.",
+      "answer": false,
+      "explanation": "Alle Atome sind danach noch da, nur anders verbunden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eine Gleichung lesen",
+      "text": "Eine Reaktionsgleichung zeigt links die Ausgangsstoffe, rechts die neuen Stoffe.\n\nEine Zahl davor sagt, wie viele Moleküle es sind: 2 H₂O heißt zwei Wassermoleküle mit zusammen 4 H und 2 O. Links und rechts muss von jeder Atomsorte gleich viel stehen.",
+      "code": "2 H₂ + O₂ → 2 H₂O",
+      "tip": "Von jeder Atomsorte links und rechts gleich viele."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was bedeutet 2 H₂O?",
+      "options": [
+        "Zwei Wassermoleküle",
+        "Ein Wassermolekül mit zwei O",
+        "Zwei Sauerstoff-Atome"
+      ],
+      "answer": 0,
+      "explanation": "Die Zahl davor zählt die Moleküle."
+    },
+    {
+      "id": "e3",
+      "type": "balance",
+      "prompt": "Gleiche die Knallgas-Reaktion aus.",
+      "reaction": "knallgas",
+      "explanation": "2 H₂ + O₂ → 2 H₂O: links 4 H und 2 O, rechts auch.",
+      "coach": [
+        {
+          "target": "coef",
+          "text": "Mit + und − änderst du die Zahl vor einem Stoff. Die Tabelle zeigt, welche Atome noch nicht stimmen.",
+          "until": "coef-changed"
+        },
+        {
+          "target": "check",
+          "text": "Steht überall ein Häkchen, tippe auf „Prüfen“.",
+          "until": "tap"
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kupfer und Sauerstoff",
+      "text": "Ein Sauerstoff-Molekül O₂ bringt zwei O-Atome mit. Jedes Kupfer-Atom bekommt eines.\n\nDarum braucht es zwei Kupfer-Atome: 2 Cu + O₂ → 2 CuO. In 2 O₂ stecken übrigens 4 O-Atome.",
+      "tip": "Ein O₂ hat zwei O-Atome."
+    },
+    {
+      "id": "e4",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Kupfer mit Sauerstoff aus.",
+      "reaction": "kupfer-oxidiert",
+      "explanation": "2 Cu + O₂ → 2 CuO: links und rechts je 2 Cu und 2 O."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "In 3 O₂ stecken ___ Sauerstoff-Atome.",
+      "answers": [
+        "6"
+      ],
+      "distractors": [
+        "3",
+        "5"
+      ],
+      "explanation": "Jedes O₂ hat zwei O-Atome: 3 · 2 = 6."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wasser zerlegen",
+      "text": "Auch bei der Zerlegung von Wasser gilt: Alle Atome bleiben da.\n\nAus zwei Wassermolekülen werden zwei Wasserstoff-Moleküle und ein Sauerstoff-Molekül.",
+      "tip": "Rückwärts gilt dieselbe Regel."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Zerlegung von Wasser aus.",
+      "reaction": "wasser-elektrolyse",
+      "explanation": "2 H₂O → 2 H₂ + O₂: je 4 H und 2 O auf beiden Seiten."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Wie viele Atome stecken darin?",
+      "pairs": [
+        {
+          "left": "2 H₂",
+          "right": "4 H-Atome"
+        },
+        {
+          "left": "3 O₂",
+          "right": "6 O-Atome"
+        },
+        {
+          "left": "2 H₂O",
+          "right": "4 H- und 2 O-Atome"
+        }
+      ],
+      "explanation": "Zahl davor mal Zahl unten rechts ergibt die Atome."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "pruefung",
+  "title": "Die Führerschein-Prüfung",
+  "intro": "Du zeigst ohne Hilfe, dass du alle Geräte im Labor beherrschst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Deine Prüfung",
+      "text": "Jetzt zeigst du, was du kannst. Es gibt keine Anleitung mehr.\n\nWenn du nicht weiterweißt: Der Knopf „?“ zeigt dir eine kurze Hilfe. Das kostet nichts.",
+      "tip": "Mit „?“ bekommst du jederzeit Hilfe."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass es im Glas sprudeln.",
+      "shelf": [
+        "zink",
+        "salzsaeure",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zink-salzsaeure"
+        ]
+      },
+      "explanation": "Zink löst sich in Salzsäure. Dabei sprudelt Wasserstoff."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Verbinde Eisen und Schwefel zu einem neuen Stoff.",
+      "shelf": [
+        "eisen",
+        "schwefel",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "eisen-schwefel"
+        ]
+      },
+      "explanation": "In großer Hitze entsteht Eisensulfid."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wo machst du Versuche mit Wasserstoff?",
+      "options": [
+        "Nur im virtuellen Labor",
+        "Zu Hause in der Küche",
+        "Draußen ohne Erwachsene"
+      ],
+      "answer": 0,
+      "explanation": "Wasserstoff ist gefährlich brennbar."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Bauen und Ausgleichen",
+      "text": "Kohlenstoffdioxid entsteht, wenn Kohle verbrennt. Sein C-Atom hat zwei Doppelbindungen, an jeder hängt ein O: O=C=O.\n\nMethan verbrennt mit Sauerstoff zu Kohlenstoffdioxid und Wasser.",
+      "tip": "CO₂: O=C=O."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue Kohlenstoffdioxid: CO₂.",
+      "elements": [
+        "C",
+        "O"
+      ],
+      "target": {
+        "substance": "kohlenstoffdioxid"
+      },
+      "explanation": "Kohlenstoff hat vier Bindungen: zwei für jedes O."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Methan aus.",
+      "reaction": "methan-verbrennt",
+      "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O: je 1 C, 4 H und 4 O."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Stell Sauerstoff her – du hast zwei Möglichkeiten.",
+      "shelf": [
+        "wasser",
+        "wasserstoffperoxid",
+        "braunstein"
+      ],
+      "tools": [
+        "catalyst",
+        "current"
+      ],
+      "goal": {
+        "reaction": [
+          "wasserstoffperoxid-zerfall",
+          "wasser-elektrolyse"
+        ]
+      },
+      "explanation": "Sauerstoff kommt aus Wasserstoffperoxid mit Braunstein oder aus Wasser mit Strom."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Fast geschafft",
+      "text": "Du kennst jetzt Brenner, Glasstab, Katalysator, Lampe und Strom.\n\nNach dieser Prüfung öffnet sich das freie Labor. Dort probierst du alles aus, ganz ohne Aufgabe.",
+      "tip": "Danach wartet das freie Labor."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was macht welches Gerät?",
+      "pairs": [
+        {
+          "left": "Brenner",
+          "right": "gibt Wärme"
+        },
+        {
+          "left": "Glasstab",
+          "right": "rührt um"
+        },
+        {
+          "left": "Lampe",
+          "right": "gibt Licht"
+        },
+        {
+          "left": "Braunstein",
+          "right": "hilft als Katalysator"
+        }
+      ],
+      "explanation": "Jedes Gerät liefert eine andere Bedingung für Reaktionen."
+    },
+    {
+      "id": "e8",
+      "type": "lab",
+      "prompt": "Mach Wasser durch Lösen kalt.",
+      "shelf": [
+        "salmiak",
+        "calciumchlorid",
+        "wasser"
+      ],
+      "tools": [
+        "stir",
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "salmiak-loesen"
+        ]
+      },
+      "explanation": "Salmiak nimmt beim Lösen Wärme auf. Das Wasser wird kalt."
+    }
+  ]
+}

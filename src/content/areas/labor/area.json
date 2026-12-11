@@ -9,7 +9,14 @@
   "unlock": {},
   "lessons": [
     "sicher-im-labor",
-    "erste-experimente"
+    "die-laborbank",
+    "der-brenner",
+    "ruehren-und-loesen",
+    "der-katalysator",
+    "licht-und-strom",
+    "atome-verbinden",
+    "die-waage",
+    "pruefung"
   ],
   "badgeIcon": "area-labor"
 }

@@ -1,7 +1,7 @@
 {
   "id": "sicher-im-labor",
   "title": "Sicher im Labor",
-  "intro": "Bevor du experimentierst, lernst du die wichtigsten Laborregeln.",
+  "intro": "Du lernst, wie du im Labor sicher arbeitest und warum manche Versuche nur hier im Spiel stattfinden.",
   "steps": [
     {
       "id": "l1",
@@ -14,7 +14,11 @@
       "id": "e1",
       "type": "choice",
       "prompt": "Was setzt du im Labor als Erstes auf?",
-      "options": ["Eine Schutzbrille", "Eine Mütze", "Kopfhörer"],
+      "options": [
+        "Eine Schutzbrille",
+        "Eine Mütze",
+        "Kopfhörer"
+      ],
       "answer": 0,
       "explanation": "Die Schutzbrille schützt deine Augen vor Spritzern."
     },
@@ -23,38 +27,114 @@
       "type": "truefalse",
       "statement": "Lange Haare bindest du im Labor zusammen.",
       "answer": true,
-      "explanation": "Offene Haare können in die Flamme oder in Flüssigkeiten geraten."
+      "explanation": "Offene Haare können in eine Flamme oder in eine Flüssigkeit geraten."
     },
     {
       "id": "l2",
       "type": "learn",
-      "title": "Nichts probieren",
-      "text": "Im Labor wird nichts gegessen, getrunken oder probiert. Auch wenn etwas aussieht wie Wasser, kann es gefährlich sein.\n\nGerüche prüfst du nur vorsichtig: Du fächelst dir die Luft mit der Hand zu.",
-      "tip": "Im Labor wird nie gegessen, getrunken oder probiert."
+      "title": "Regeln am Platz",
+      "text": "Im Labor wird nicht gegessen und nicht getrunken. Du probierst nie einen Stoff, auch wenn er wie Zucker aussieht.\n\nAn einem Glas riechst du nicht direkt. Du fächelst dir den Geruch mit der Hand zu.",
+      "tip": "Im Labor wird nichts probiert."
     },
     {
       "id": "e3",
       "type": "multi",
-      "prompt": "Was ist im Labor verboten?",
-      "options": ["Essen", "Trinken", "Eine Schutzbrille tragen", "Stoffe probieren"],
-      "answers": [0, 1, 3],
-      "explanation": "Essen, Trinken und Probieren sind im Labor tabu, die Schutzbrille ist Pflicht."
+      "prompt": "Welche Regeln gelten im Labor? Mehrere Antworten sind richtig.",
+      "options": [
+        "Du isst und trinkst nicht.",
+        "Du probierst nie einen Stoff.",
+        "Du riechst direkt am Glas.",
+        "Du mischst fremde Stoffe einfach mal."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Essen, Trinken und Probieren sind tabu. Gerüche fächelst du dir vorsichtig zu."
     },
     {
       "id": "e4",
       "type": "gap",
-      "prompt": "Ergänze den Satz.",
-      "text": "Gerüche prüfst du, indem du dir die Luft mit der ___ zufächelst.",
-      "answers": ["Hand"],
-      "distractors": ["Nase", "Zunge"],
-      "explanation": "So kommt nur wenig vom Stoff an deine Nase."
+      "prompt": "Ergänze die Regel.",
+      "text": "Im Labor wird nicht ___ und nicht ___.",
+      "answers": [
+        "gegessen",
+        "getrunken"
+      ],
+      "distractors": [
+        "gelesen",
+        "gesprochen"
+      ],
+      "explanation": "Stoffe aus dem Labor könnten an deine Hände und so in dein Essen gelangen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Warum nur virtuell?",
+      "text": "Manche Stoffe sind ätzend, giftig oder brennen heftig. Hier im Spiel kannst du sie gefahrlos ausprobieren.\n\nIm Spiel steht bei solchen Stoffen ein Hinweis. Echte Versuche machst du nur zusammen mit Erwachsenen.",
+      "tip": "Was im Spiel knallt oder ätzt, machst du nie zu Hause nach."
     },
     {
       "id": "e5",
-      "type": "order",
-      "prompt": "Bring die Schritte vor einem Experiment in die richtige Reihenfolge.",
-      "items": ["Schutzbrille und Kittel anziehen", "Anleitung lesen", "Experiment durchführen", "Arbeitsplatz aufräumen"],
-      "explanation": "Erst schützen und lesen, dann experimentieren und zum Schluss aufräumen."
+      "type": "truefalse",
+      "statement": "Was im Spiel gefahrlos klappt, kannst du zu Hause allein nachmachen.",
+      "answer": false,
+      "explanation": "Im Spiel kann nichts passieren. Echte Stoffe können ätzen, giften oder brennen. Nur zusammen mit Erwachsenen ausprobieren."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Natrium reagiert heftig mit Wasser. Wo probierst du das aus?",
+      "options": [
+        "Nur im virtuellen Labor",
+        "In der Küche",
+        "Im Badezimmer"
+      ],
+      "answer": 0,
+      "explanation": "Natrium ist gefährlich. Darum gibt es diesen Versuch nur hier im Spiel."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Helfer im Labor",
+      "text": "Im Labor gibt es eine Augendusche. Sie spült Spritzer mit viel Wasser aus den Augen.\n\nDer Abzug ist ein Schrank mit Glasscheibe. Er saugt giftige Dämpfe ab.\n\nPassiert etwas, sagst du sofort einem Erwachsenen Bescheid.",
+      "tip": "Bei einem Unfall: sofort Bescheid sagen."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was macht welcher Helfer?",
+      "pairs": [
+        {
+          "left": "Schutzbrille",
+          "right": "schützt die Augen"
+        },
+        {
+          "left": "Kittel",
+          "right": "schützt Haut und Kleidung"
+        },
+        {
+          "left": "Augendusche",
+          "right": "spült Spritzer aus dem Auge"
+        },
+        {
+          "left": "Abzug",
+          "right": "saugt Dämpfe ab"
+        }
+      ],
+      "explanation": "Jeder Helfer schützt vor einer anderen Gefahr."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Spritzer trifft dein Auge. Was tust du?",
+      "options": [
+        "Mit viel Wasser spülen und sofort Bescheid sagen",
+        "Das Auge kräftig reiben",
+        "Weiterarbeiten und abwarten"
+      ],
+      "answer": 0,
+      "explanation": "Wasser verdünnt den Stoff. Ein Erwachsener hilft dir weiter."
     }
   ]
 }

@@ -1,0 +1,183 @@
+{
+  "id": "die-laborbank",
+  "title": "Die Laborbank",
+  "intro": "Du lernst, wie du an der Laborbank Stoffe mischst und woran du eine Reaktion erkennst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ist eine Reaktion?",
+      "text": "Bei einer chemischen Reaktion entstehen aus Stoffen neue Stoffe.\n\nDas merkst du zum Beispiel so: Es sprudelt, weil ein Gas entsteht. Es wird warm oder kalt. Oder die Farbe ändert sich.",
+      "tip": "Reaktion = neue Stoffe entstehen."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Gib Natron und Essig ins Glas.",
+      "shelf": [
+        "natron",
+        "essig",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "natron-essig"
+        ]
+      },
+      "explanation": "Natron und Essig reagieren. Dabei entsteht das Gas Kohlenstoffdioxid und es schäumt.",
+      "coach": [
+        {
+          "target": "shelf",
+          "text": "Im Regal stehen deine Stoffe. Unter dem Namen steht ihre Formel.",
+          "until": "tap"
+        },
+        {
+          "target": "beaker",
+          "text": "Tippe Natron an und dann das Glas – oder zieh es hinein.",
+          "until": "added"
+        },
+        {
+          "target": "check",
+          "text": "Gib noch Essig dazu. Wenn es reagiert hat, tippe auf „Prüfen“.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was hast du bei Natron und Essig beobachtet?",
+      "options": [
+        "Es schäumt und sprudelt.",
+        "Es wird blau.",
+        "Nichts passiert."
+      ],
+      "answer": 0,
+      "explanation": "Die Bläschen sind Kohlenstoffdioxid, ein neuer Stoff."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Säure trifft Lauge",
+      "text": "Salzsäure ist eine Säure. Natronlauge ist eine Lauge. Beide sind ätzend.\n\nGibst du sie zusammen, heben sie sich gegenseitig auf. Es entsteht Salzwasser, und das Glas wird warm.",
+      "tip": "Säure + Lauge → Salzwasser, es wird warm."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Gib Salzsäure und Natronlauge zusammen.",
+      "shelf": [
+        "salzsaeure",
+        "natronlauge",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Das Glas wird warm.",
+            "Es wird blau.",
+            "Es sprudelt stark."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Säure und Lauge heben sich auf. Dabei wird Wärme frei."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Bei einer chemischen Reaktion entstehen neue Stoffe.",
+      "answer": true,
+      "explanation": "Genau daran erkennst du eine Reaktion: Danach sind andere Stoffe da als vorher."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Farbe als Zeichen",
+      "text": "Rotkohlsaft ist violett. In einer Säure wird er rot, in einer Lauge grün.\n\nAuch Essig ist eine Säure. So zeigt dir Rotkohlsaft, ob etwas sauer ist.",
+      "tip": "Rotkohlsaft: Säure rot, Lauge grün."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Färbe den Rotkohlsaft rot.",
+      "shelf": [
+        "rotkohlsaft",
+        "essig",
+        "natronlauge"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-saeure"
+        ]
+      },
+      "explanation": "Essig ist eine Säure. Darum färbt er Rotkohlsaft rot. Natronlauge hätte ihn grün gefärbt."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was zeigt dir welche Beobachtung?",
+      "pairs": [
+        {
+          "left": "Es sprudelt.",
+          "right": "Ein Gas entsteht."
+        },
+        {
+          "left": "Das Glas wird warm.",
+          "right": "Wärme wird frei."
+        },
+        {
+          "left": "Rotkohlsaft wird rot.",
+          "right": "Eine Säure ist im Glas."
+        }
+      ],
+      "explanation": "Bläschen, Wärme und Farbe sind typische Zeichen einer Reaktion."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nicht immer passiert etwas",
+      "text": "Nicht jede Mischung reagiert. Dann steht unter dem Glas „Nichts passiert“.\n\nAuch das ist ein Ergebnis. Forscher schreiben es genauso auf.",
+      "tip": "Auch „Nichts passiert“ ist ein Ergebnis."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Gib Kupfer und Essig zusammen.",
+      "shelf": [
+        "kupfer",
+        "essig"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt.",
+            "Es wird grün."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kupfer und Essig reagieren hier nicht miteinander."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Bei einer Reaktion entstehen ___ Stoffe. Ein Zeichen dafür sind ___.",
+      "answers": [
+        "neue",
+        "Bläschen"
+      ],
+      "distractors": [
+        "keine",
+        "Steine"
+      ],
+      "explanation": "Neue Stoffe sind das Merkmal jeder Reaktion; Bläschen zeigen ein neues Gas."
+    }
+  ]
+}

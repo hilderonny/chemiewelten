@@ -1,0 +1,160 @@
+{
+  "id": "atome-verbinden",
+  "title": "Atome verbinden",
+  "intro": "Du lernst, wie Atome sich zu Molekülen verbinden.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Bausteine der Stoffe",
+      "text": "Alle Stoffe bestehen aus winzigen Atomen. Atome sind wie Bausteine: Verbunden ergeben sie Moleküle.\n\nJede Atomsorte hat eine feste Zahl an Bindungen: Wasserstoff H hat 1, Sauerstoff O hat 2, Kohlenstoff C hat 4. Im Spiel zeigen wir Atome als Kugeln – das ist ein Modell.",
+      "tip": "H hat 1 Bindung, O hat 2, C hat 4."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Bindungen hat ein Sauerstoff-Atom?",
+      "options": [
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Sauerstoff hat zwei Bindungen. Er kann also zwei Partner halten."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue ein Wasserstoff-Molekül: H₂.",
+      "elements": [
+        "H"
+      ],
+      "target": {
+        "substance": "wasserstoff"
+      },
+      "explanation": "Zwei H-Atome teilen sich eine Bindung: H–H.",
+      "coach": [
+        {
+          "target": "tray",
+          "text": "Hier liegen die Atome. Die Zahl darunter zeigt, wie viele Bindungen ein Atom hat.",
+          "until": "tap"
+        },
+        {
+          "target": "stage",
+          "text": "Tippe H an und dann ein freies Feld. Du kannst das Atom auch hinziehen.",
+          "until": "atom-placed"
+        },
+        {
+          "target": "bond",
+          "text": "Leg ein zweites H daneben. Nachbarn docken von selbst an. Mit „Bindung“ änderst du später Bindungen.",
+          "until": "tap"
+        },
+        {
+          "target": "check",
+          "text": "Ist keine gelbe Zahl mehr zu sehen, ist das Molekül fertig. Tippe auf „Prüfen“.",
+          "until": "tap"
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Wasserstoff hat ___ Bindung, Sauerstoff hat ___ Bindungen.",
+      "answers": [
+        "eine",
+        "zwei"
+      ],
+      "distractors": [
+        "drei",
+        "vier"
+      ],
+      "explanation": "Die Zahl der Bindungen gehört fest zur Atomsorte."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wasser",
+      "text": "Im Wassermolekül sitzt ein Sauerstoff-Atom in der Mitte. An seinen zwei Bindungen hängt je ein Wasserstoff-Atom.\n\nDarum heißt die Formel H₂O: zwei H, ein O.",
+      "tip": "H₂O: zwei H am O."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue ein Wassermolekül: H₂O.",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "wasser"
+      },
+      "explanation": "Sauerstoff hat zwei Bindungen, an jede dockt ein H: H–O–H."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Im Wassermolekül hängen beide H-Atome am O-Atom.",
+      "answer": true,
+      "explanation": "Das O-Atom ist mit seinen zwei Bindungen die Mitte."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Doppelbindung",
+      "text": "Zwei Sauerstoff-Atome können sich zwei Bindungen teilen. Das ist eine Doppelbindung: O=O. So ist das Sauerstoff-Molekül O₂ gebaut.\n\nMit dem Knopf „Bindung“ tippst du zwei Nachbarn an. Jedes Antippen macht aus einer Einfach- eine Doppelbindung.",
+      "tip": "O₂ hat eine Doppelbindung: O=O."
+    },
+    {
+      "id": "e6",
+      "type": "build",
+      "prompt": "Baue ein Sauerstoff-Molekül: O₂.",
+      "elements": [
+        "O"
+      ],
+      "target": {
+        "substance": "sauerstoff"
+      },
+      "explanation": "Jedes O hat zwei Bindungen. Beide teilen sie miteinander: O=O.",
+      "coach": [
+        {
+          "target": "bond",
+          "text": "Leg zwei O nebeneinander. Tippe dann „Bindung“ und danach beide O-Atome.",
+          "until": "bond-changed"
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Bindung hat das Sauerstoff-Molekül O₂?",
+      "options": [
+        "Eine Doppelbindung",
+        "Eine Einfachbindung",
+        "Gar keine"
+      ],
+      "answer": 0,
+      "explanation": "Beide O-Atome teilen zwei Bindungen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kohlenstoff mit vier",
+      "text": "Kohlenstoff hat vier Bindungen. Im Methan sitzt ein C in der Mitte, rundherum vier H.\n\nMethan ist das Gas aus dem Gasherd. Formel: CH₄.",
+      "tip": "CH₄: vier H um ein C."
+    },
+    {
+      "id": "e8",
+      "type": "build",
+      "prompt": "Baue ein Methan-Molekül: CH₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "CH4"
+      },
+      "explanation": "An jede der vier Bindungen des C dockt ein H-Atom."
+    }
+  ]
+}

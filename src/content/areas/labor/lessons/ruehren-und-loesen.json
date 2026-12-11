@@ -1,0 +1,176 @@
+{
+  "id": "ruehren-und-loesen",
+  "title": "Rühren und Lösen",
+  "intro": "Du lernst, wie sich Stoffe in Wasser lösen und dass Lösen warm oder kalt machen kann.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Salz löst sich",
+      "text": "Gibst du Kochsalz in Wasser und rührst um, ist es bald nicht mehr zu sehen.\n\nWeg ist es trotzdem nicht: Das Wasser schmeckt salzig. Das Salz hat sich nur ganz fein im Wasser verteilt.",
+      "tip": "Gelöstes ist noch da, nur unsichtbar."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Löse Kochsalz in Wasser.",
+      "shelf": [
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "kochsalz-loesen"
+        ]
+      },
+      "explanation": "Beim Rühren verteilt sich das Salz im Wasser. Es entsteht Kochsalzlösung.",
+      "coach": [
+        {
+          "target": "stir",
+          "text": "Mit dem Glasstab rührst du um.",
+          "until": "tap"
+        },
+        {
+          "target": "stir",
+          "text": "Gib Kochsalz und Wasser ins Glas und rühre um.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Gelöstes Salz ist verschwunden.",
+      "answer": false,
+      "explanation": "Das Salz ist noch da. Du schmeckst es, siehst es aber nicht mehr."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zuckerwasser",
+      "text": "Auch Zucker löst sich beim Rühren in Wasser. Das Wasser bleibt klar, schmeckt aber süß.\n\nEin Stoff, der in Wasser gelöst ist, bildet mit dem Wasser eine Lösung.",
+      "tip": "Stoff + Wasser gelöst = Lösung."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Mach Zuckerwasser.",
+      "shelf": [
+        "zucker",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "zucker-loesen"
+        ]
+      },
+      "explanation": "Zucker verteilt sich beim Rühren im Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum siehst du gelösten Zucker nicht mehr?",
+      "options": [
+        "Er ist ganz fein im Wasser verteilt.",
+        "Er ist verbrannt.",
+        "Er ist zu Gas geworden."
+      ],
+      "answer": 0,
+      "explanation": "Der Zucker ist noch da, nur so fein verteilt, dass du ihn nicht siehst."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kalt oder warm",
+      "text": "Manche Stoffe machen Wasser beim Lösen kalt. Salmiak ist so ein Stoff. Er steckt in Kühlpacks.\n\nCalciumchlorid macht es umgekehrt: Das Wasser wird warm.",
+      "tip": "Salmiak macht kalt, Calciumchlorid warm."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Löse Salmiak in Wasser. Was zeigt das Thermometer?",
+      "shelf": [
+        "salmiak",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Es wird kalt.",
+            "Es wird warm.",
+            "Nichts ändert sich."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Salmiak nimmt beim Lösen Wärme aus dem Wasser. Darum wird es kalt."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Mach Wasser durch Lösen warm.",
+      "shelf": [
+        "salmiak",
+        "calciumchlorid",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "calciumchlorid-loesen"
+        ]
+      },
+      "explanation": "Calciumchlorid gibt beim Lösen Wärme ab."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wo du Lösungen findest",
+      "text": "Lösungen gibt es überall: Meerwasser, Tee mit Zucker, Limonade.\n\nIm Regal erkennst du Lösungen an der Flasche und am Namen, zum Beispiel Kochsalzlösung.",
+      "tip": "Meerwasser ist eine Salzlösung."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was passiert beim Lösen?",
+      "pairs": [
+        {
+          "left": "Kochsalz in Wasser",
+          "right": "schmeckt salzig"
+        },
+        {
+          "left": "Zucker in Wasser",
+          "right": "schmeckt süß"
+        },
+        {
+          "left": "Salmiak in Wasser",
+          "right": "wird kalt"
+        }
+      ],
+      "explanation": "Gelöste Stoffe verraten sich am Geschmack oder an der Temperatur. Im Labor wird trotzdem nie probiert."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie nennt man Wasser, in dem ein Stoff gelöst ist?",
+      "answers": [
+        "Lösung",
+        "eine Lösung",
+        "Loesung"
+      ],
+      "explanation": "Ein Stoff gelöst in Wasser ergibt eine Lösung."
+    }
+  ]
+}

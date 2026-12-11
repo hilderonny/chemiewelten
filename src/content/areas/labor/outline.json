@@ -4,19 +4,88 @@
     {
       "id": "sicher-im-labor",
       "title": "Sicher im Labor",
-      "topic": "Demo lesson of the scaffold (M1): basic lab safety rules, replaced by the real area in M4.",
+      "topic": "Lab safety rules, protective gear and why dangerous experiments happen only in the virtual lab (no tools yet).",
       "goals": [
-        "Du kannst die wichtigsten Regeln für sicheres Arbeiten im Labor nennen."
+        "Du kannst die wichtigsten Regeln für sicheres Arbeiten im Labor nennen.",
+        "Du kannst erklären, warum manche Versuche nur im virtuellen Labor stattfinden.",
+        "Du weißt, dass echte Versuche nur zusammen mit Erwachsenen gemacht werden."
       ]
     },
     {
-      "id": "erste-experimente",
-      "title": "Erste Experimente",
-      "topic": "Sample lesson of M2: the three lab tools (molecule builder, lab bench, equation balance) with coach steps; replaced by the real area in M4.",
+      "id": "die-laborbank",
+      "title": "Die Laborbank",
+      "topic": "Introduces the lab bench (shelf, beaker, check): mixing two substances and watching what happens (backing soda and vinegar, acid and base).",
       "goals": [
-        "Du kannst ein Molekül aus Atomen bauen.",
-        "Du kannst an der Laborbank Stoffe mischen und erhitzen.",
-        "Du kannst eine Reaktionsgleichung ausgleichen."
+        "Du kannst Stoffe aus dem Regal ins Becherglas geben.",
+        "Du kannst beschreiben, was du bei einer Reaktion beobachtest (sprudeln, warm werden, Farbe).",
+        "Du kannst erklären, dass bei einer chemischen Reaktion neue Stoffe entstehen."
+      ]
+    },
+    {
+      "id": "der-brenner",
+      "title": "Der Brenner",
+      "topic": "Introduces the burner (heat): some reactions need warmth or great heat (copper turns black, baking soda releases gas).",
+      "goals": [
+        "Du kannst mit dem Brenner wenig oder viel Hitze geben.",
+        "Du kannst erklären, dass manche Reaktionen erst mit Wärme starten.",
+        "Du kannst eine Reaktion mit Hitze an der Laborbank auslösen."
+      ]
+    },
+    {
+      "id": "ruehren-und-loesen",
+      "title": "Rühren und Lösen",
+      "topic": "Introduces stirring (stir): salt and sugar dissolve in water, a dissolving salt can make water cold.",
+      "goals": [
+        "Du kannst einen Stoff durch Rühren in Wasser lösen.",
+        "Du kannst erklären, dass ein gelöster Stoff noch da ist, auch wenn du ihn nicht siehst.",
+        "Du kannst beobachten, dass Lösen warm oder kalt machen kann."
+      ]
+    },
+    {
+      "id": "der-katalysator",
+      "title": "Der Helfer: Katalysator",
+      "topic": "Introduces the catalyst tool: brown stone (manganese dioxide) makes hydrogen peroxide release oxygen and stays unchanged.",
+      "goals": [
+        "Du kannst einen Katalysator zugeben.",
+        "Du kannst erklären, dass ein Katalysator eine Reaktion anstößt und selbst übrig bleibt."
+      ]
+    },
+    {
+      "id": "licht-und-strom",
+      "title": "Licht und Strom",
+      "topic": "Introduces the lamp (light) and electric current (current): light darkens silver chloride, current splits water.",
+      "goals": [
+        "Du kannst Licht und Strom an der Laborbank einschalten.",
+        "Du kannst erklären, dass auch Licht und Strom Reaktionen auslösen können.",
+        "Du kannst beschreiben, was bei der Zerlegung von Wasser entsteht."
+      ]
+    },
+    {
+      "id": "atome-verbinden",
+      "title": "Atome verbinden",
+      "topic": "Introduces the molecule builder (tray, stage, bond, check): atoms with a fixed number of bonds, building hydrogen, water and oxygen (double bond).",
+      "goals": [
+        "Du kannst Atome im Baukasten ablegen und verbinden.",
+        "Du kannst sagen, wie viele Bindungen H, O und C haben.",
+        "Du kannst eine Doppelbindung bauen."
+      ]
+    },
+    {
+      "id": "die-waage",
+      "title": "Die Gleichungs-Waage",
+      "topic": "Introduces the equation balance (coef): atoms are not lost in a reaction, numbers in front of substances balance both sides.",
+      "goals": [
+        "Du kannst erklären, warum links und rechts gleich viele Atome stehen.",
+        "Du kannst die Zahlen vor den Stoffen so ändern, dass eine Gleichung stimmt."
+      ]
+    },
+    {
+      "id": "pruefung",
+      "title": "Die Führerschein-Prüfung",
+      "topic": "Mixed test of all controls without coach: lab bench with tools, molecule builder and balance; finishing it opens the free lab.",
+      "goals": [
+        "Du kannst alle Geräte der Laborbank ohne Hilfe benutzen.",
+        "Du kannst ein Molekül und eine Gleichung ohne Hilfe lösen."
       ]
     }
   ]

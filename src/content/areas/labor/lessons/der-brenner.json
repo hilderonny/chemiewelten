@@ -1,0 +1,175 @@
+{
+  "id": "der-brenner",
+  "title": "Der Brenner",
+  "intro": "Du lernst, wie du mit dem Brenner Wärme gibst und welche Reaktionen erst heiß starten.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wärme startet Reaktionen",
+      "text": "Manche Stoffe reagieren erst, wenn sie heiß werden. Dafür gibt es den Brenner.\n\nEr hat drei Stufen: aus, klein und groß. Kupfer und Sauerstoff brauchen große Hitze.",
+      "tip": "Manche Reaktionen starten erst mit Wärme."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Erhitze Kupfer mit Sauerstoff.",
+      "shelf": [
+        "kupfer",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupfer-oxidiert"
+        ]
+      },
+      "explanation": "In großer Hitze verbindet sich Kupfer mit Sauerstoff zu schwarzem Kupferoxid.",
+      "coach": [
+        {
+          "target": "heat",
+          "text": "Das ist der Brenner. Jedes Antippen dreht ihn weiter: aus, klein, groß.",
+          "until": "tap"
+        },
+        {
+          "target": "beaker",
+          "text": "Gib Kupfer und Sauerstoff ins Glas. Dreh den Brenner dann auf groß.",
+          "until": "reaction"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe hat Kupfer nach dem Erhitzen?",
+      "options": [
+        "Schwarz",
+        "Grün",
+        "Weiß"
+      ],
+      "answer": 0,
+      "explanation": "Auf dem Kupfer hat sich schwarzes Kupferoxid gebildet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Backpulver im Ofen",
+      "text": "Natron steckt im Backpulver. Wird es warm, gibt es Kohlenstoffdioxid ab.\n\nDie Gasbläschen lassen den Kuchen im Ofen aufgehen. Dafür reicht schon wenig Wärme.",
+      "tip": "Warmes Natron gibt ein Gas ab."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Mach Natron warm, bis ein Gas entsteht.",
+      "shelf": [
+        "natron",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "natron-erhitzen"
+        ]
+      },
+      "explanation": "Schon kleine Hitze reicht. Natron gibt dabei Kohlenstoffdioxid ab."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Große Hitze reicht auch für eine Reaktion, die nur wenig Wärme braucht.",
+      "answer": true,
+      "explanation": "Wer große Hitze gibt, gibt auch genug für eine kleine."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein neuer Stoff",
+      "text": "Das schwarze Kupferoxid ist kein Schmutz. Es ist ein neuer Stoff mit neuen Eigenschaften: Es glänzt nicht mehr und ist nicht mehr rot.\n\nOhne Wärme passiert bei Kupfer und Sauerstoff nichts.",
+      "tip": "Neuer Stoff = neue Eigenschaften."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Reaktionen brauchen Wärme? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kupfer wird schwarz.",
+        "Natron gibt ein Gas ab.",
+        "Natron und Essig schäumen.",
+        "Säure trifft Lauge."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Natron und Essig oder Säure und Lauge reagieren schon ohne Brenner."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Gib Kupfer und Sauerstoff zusammen, aber lass den Brenner aus. Was passiert?",
+      "shelf": [
+        "kupfer",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Kupfer wird schwarz.",
+            "Es sprudelt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Wärme startet diese Reaktion nicht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Glühende Kohle",
+      "text": "Holzkohle verbrennt mit Sauerstoff zu Kohlenstoffdioxid.\n\nSie braucht große Hitze. Dann glüht sie, statt mit hoher Flamme zu brennen – wie im Grill.",
+      "tip": "Holzkohle glüht in großer Hitze."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Bring die Holzkohle zum Glühen.",
+      "shelf": [
+        "kohle",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kohle-verbrennt"
+        ]
+      },
+      "explanation": "Holzkohle und Sauerstoff reagieren in großer Hitze zu Kohlenstoffdioxid."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Der Brenner hat die Stufen aus, ___ und ___.",
+      "answers": [
+        "klein",
+        "groß"
+      ],
+      "distractors": [
+        "mittel",
+        "heiß"
+      ],
+      "explanation": "Klein reicht für Natron, groß brauchen Kupfer und Holzkohle."
+    }
+  ]
+}
