@@ -1,0 +1,168 @@
+{
+  "id": "stoffe-erkennen",
+  "title": "Stoffe erkennen",
+  "intro": "Du lernst, Stoffe an ihren Eigenschaften zu erkennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ist ein Stoff?",
+      "text": "Alles um dich herum besteht aus Stoffen: Holz, Glas, Wasser, Zucker, Eisen.\n\nEin Gegenstand ist etwas anderes. Ein Löffel ist ein Gegenstand. Er kann aus dem Stoff Metall oder aus dem Stoff Holz sein.",
+      "tip": "Gegenstände bestehen aus Stoffen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Wort nennt einen Stoff?",
+      "options": [
+        "Glas",
+        "Flasche",
+        "Löffel",
+        "Tisch"
+      ],
+      "answer": 0,
+      "explanation": "Glas ist ein Stoff. Flasche, Löffel und Tisch sind Gegenstände."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Löffel kann aus verschiedenen Stoffen bestehen, zum Beispiel aus Metall oder Holz.",
+      "answer": true,
+      "explanation": "Derselbe Gegenstand kann aus unterschiedlichen Stoffen gemacht sein."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Steckbrief",
+      "text": "Jeder Stoff hat typische Eigenschaften: Farbe, Glanz, Härte, und ob ein Magnet ihn anzieht.\n\nEisen glänzt und wird vom Magneten angezogen. Kupfer glänzt rötlich, ein Magnet zieht es aber nicht an. Alle Eigenschaften zusammen sind der Steckbrief eines Stoffes.",
+      "tip": "Eigenschaften verraten, welcher Stoff es ist."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was steht im Steckbrief von Eisen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Es wird vom Magneten angezogen.",
+        "Es glänzt.",
+        "Es ist bei Zimmertemperatur flüssig.",
+        "Es ist durchsichtig."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Eisen ist ein glänzendes, festes Metall, das ein Magnet anzieht."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher Stoff wird vom Magneten angezogen?",
+      "options": [
+        "Eisen",
+        "Kupfer",
+        "Glas"
+      ],
+      "answer": 0,
+      "explanation": "Von diesen dreien zieht ein Magnet nur Eisen an."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Löst es sich?",
+      "text": "Auch das gehört in den Steckbrief: Löst sich der Stoff in Wasser?\n\nKochsalz löst sich, wenn du rührst. Sand löst sich nicht. Er bleibt als Körnchen liegen, egal wie lange du rührst.",
+      "tip": "Salz löst sich in Wasser, Sand nicht."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib Sand in Wasser und rühre um. Was passiert?",
+      "shelf": [
+        "sand",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Der Sand bleibt sichtbar liegen.",
+            "Der Sand löst sich auf.",
+            "Das Wasser wird warm."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Sand löst sich nicht in Wasser. Das ist eine seiner Eigenschaften."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Einer der beiden weißen Stoffe löst sich in Wasser. Löse ihn auf.",
+      "shelf": [
+        "sand",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "kochsalz-loesen"
+        ]
+      },
+      "explanation": "Kochsalz ist in Wasser löslich, Sand nicht."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welche Eigenschaft passt zu welchem Stoff?",
+      "pairs": [
+        {
+          "left": "Eisen",
+          "right": "wird vom Magneten angezogen"
+        },
+        {
+          "left": "Kochsalz",
+          "right": "löst sich in Wasser"
+        },
+        {
+          "left": "Sand",
+          "right": "löst sich nicht in Wasser"
+        }
+      ],
+      "explanation": "So unterscheidest du Stoffe, ohne sie zu probieren."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nie probieren",
+      "text": "Kochsalz, Zucker und andere weiße Pulver sehen fast gleich aus. Im Labor probierst du trotzdem nie, wie etwas schmeckt.\n\nDu prüfst andere Eigenschaften, zum Beispiel ob sich der Stoff löst.",
+      "tip": "Im Labor prüfst du nie mit dem Mund."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Ein weißes Pulver im Labor darfst du probieren, wenn es wie Zucker aussieht.",
+      "answer": false,
+      "explanation": "Viele Stoffe sehen harmlos aus und sind es nicht. Im Labor wird nie probiert."
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Ein ___ zieht Eisen an. Kochsalz ___ sich in Wasser.",
+      "answers": [
+        "Magnet",
+        "löst"
+      ],
+      "distractors": [
+        "Kupfer",
+        "schmilzt"
+      ],
+      "explanation": "Magnetismus und Löslichkeit sind zwei Eigenschaften aus dem Steckbrief."
+    }
+  ]
+}

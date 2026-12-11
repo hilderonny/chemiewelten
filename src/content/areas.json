@@ -1,4 +1,4 @@
 {
   "theme": { "primary": "t", "accent": "T", "biome": "lab", "icon": "⚗️" },
-  "areas": ["labor"]
+  "areas": ["labor", "stoffe"]
 }

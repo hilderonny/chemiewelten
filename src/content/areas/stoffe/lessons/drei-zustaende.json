@@ -1,0 +1,139 @@
+{
+  "id": "drei-zustaende",
+  "title": "Fest, flüssig, gasförmig",
+  "intro": "Du lernst die drei Zustände kennen, in denen ein Stoff vorkommt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Drei Zustände",
+      "text": "Wasser kennst du in drei Formen: als festes Eis, als flüssiges Wasser und als gasförmigen Wasserdampf.\n\nEs ist immer derselbe Stoff. Nur sein Zustand ist anders: fest, flüssig oder gasförmig.",
+      "tip": "Eis, Wasser und Dampf sind derselbe Stoff."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "In welchem Zustand ist das Wasser?",
+      "pairs": [
+        {
+          "left": "Eis",
+          "right": "fest"
+        },
+        {
+          "left": "Wasser aus dem Hahn",
+          "right": "flüssig"
+        },
+        {
+          "left": "Wasserdampf",
+          "right": "gasförmig"
+        }
+      ],
+      "explanation": "Derselbe Stoff in drei Zuständen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Eis und Wasser sind zwei verschiedene Stoffe.",
+      "answer": false,
+      "explanation": "Eis ist gefrorenes Wasser – derselbe Stoff in einem anderen Zustand."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schmelzen und Erstarren",
+      "text": "Wird Eis warm, wird es flüssig. Das heißt Schmelzen. Bei Wasser passiert das bei 0 °C.\n\nDer umgekehrte Weg von flüssig zu fest heißt Erstarren. Bei Wasser sagt man auch Gefrieren.",
+      "tip": "fest → flüssig: Schmelzen. flüssig → fest: Erstarren."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie heißt der Übergang von fest zu flüssig?",
+      "options": [
+        "Schmelzen",
+        "Verdampfen",
+        "Kondensieren"
+      ],
+      "answer": 0,
+      "explanation": "Schmilzt Eis, wird aus festem Wasser flüssiges."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Im Gefrierfach ___ Wasser zu Eis. In der Sonne ___ das Eis wieder.",
+      "answers": [
+        "erstarrt",
+        "schmilzt"
+      ],
+      "distractors": [
+        "verdampft",
+        "kondensiert"
+      ],
+      "explanation": "Kälte lässt Wasser erstarren, Wärme lässt Eis schmelzen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Verdampfen und Kondensieren",
+      "text": "Kocht Wasser im Topf, wird es zu Wasserdampf. Das heißt Verdampfen. Wasser kocht bei 100 °C.\n\nTrifft Dampf auf etwas Kaltes, wird er wieder flüssig: Am Badezimmerspiegel bilden sich Tropfen. Das heißt Kondensieren.",
+      "tip": "flüssig → gasförmig: Verdampfen. gasförmig → flüssig: Kondensieren."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Am kalten Spiegel bilden sich nach dem Duschen Tropfen. Wie heißt das?",
+      "options": [
+        "Kondensieren",
+        "Schmelzen",
+        "Erstarren"
+      ],
+      "answer": 0,
+      "explanation": "Wasserdampf wird am kalten Spiegel wieder flüssig."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Du erhitzt Eis immer weiter. Was entsteht nacheinander?",
+      "items": [
+        "Eis",
+        "flüssiges Wasser",
+        "Wasserdampf"
+      ],
+      "explanation": "Erst schmilzt das Eis, dann verdampft das Wasser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Auch andere Stoffe",
+      "text": "Jeder Stoff hat bei Zimmertemperatur einen Zustand. Eisen ist fest, Brom ist flüssig. Sauerstoff und Kohlenstoffdioxid sind Gase.\n\nAuch Eisen schmilzt – aber erst bei sehr großer Hitze.",
+      "tip": "Sauerstoff und Kohlenstoffdioxid sind Gase."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Stoffe sind bei Zimmertemperatur gasförmig? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sauerstoff",
+        "Kohlenstoffdioxid",
+        "Eisen",
+        "Wasser"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Eisen ist fest, Wasser flüssig. Sauerstoff und Kohlenstoffdioxid sind Gase."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt der Übergang von flüssig zu gasförmig?",
+      "answers": [
+        "Verdampfen",
+        "Verdunsten",
+        "Sieden"
+      ],
+      "explanation": "Wird Wasser zu Dampf, verdampft es."
+    }
+  ]
+}

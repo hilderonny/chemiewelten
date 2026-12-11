@@ -1,0 +1,140 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Stoffe und Teilchen",
+  "intro": "Du wiederholst alles aus dem Gebiet Stoffe und Teilchen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zustände und Teilchen",
+      "text": "Stoffe sind fest, flüssig oder gasförmig. Ihre Teilchen sind geordnet, gleiten aneinander vorbei oder fliegen weit auseinander.\n\nWärme macht die Teilchen schneller. Dann schmilzt oder verdampft ein Stoff.",
+      "tip": "Wärme macht Teilchen schneller."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie heißt der Übergang von gasförmig zu flüssig?",
+      "options": [
+        "Kondensieren",
+        "Verdampfen",
+        "Schmelzen"
+      ],
+      "answer": 0,
+      "explanation": "Wasserdampf kondensiert am kalten Spiegel."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Ordne von langsamen zu schnellen Teilchen.",
+      "items": [
+        "fest",
+        "flüssig",
+        "gasförmig"
+      ],
+      "explanation": "Je wärmer und freier, desto schneller die Teilchen."
+    },
+    {
+      "id": "e3",
+      "type": "build",
+      "prompt": "Baue ein Sauerstoffteilchen aus der Luft: O₂.",
+      "elements": [
+        "O"
+      ],
+      "target": {
+        "substance": "sauerstoff"
+      },
+      "explanation": "Zwei O-Atome mit einer Doppelbindung: O=O."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Lösen, Mischen, Trennen",
+      "text": "Beim Lösen verteilen sich die Teilchen eines Stoffes im Wasser. Ein Gemisch besteht aus mehreren Stoffen, auch Luft.\n\nGemische trennst du mit Sieb, Magnet, Filter oder durch Eindampfen.",
+      "tip": "Gemische lassen sich wieder trennen."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Mach eine violette Lösung.",
+      "shelf": [
+        "kaliumpermanganat",
+        "sand",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "permanganat-loesen"
+        ]
+      },
+      "explanation": "Kaliumpermanganat löst sich und färbt das Wasser violett."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Luft ist ein Reinstoff.",
+      "answer": false,
+      "explanation": "Luft ist ein Gemisch aus Stickstoff, Sauerstoff und weiteren Gasen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Wie trennst du das?",
+      "pairs": [
+        {
+          "left": "Schlammwasser",
+          "right": "Filtern"
+        },
+        {
+          "left": "Salzwasser",
+          "right": "Eindampfen"
+        },
+        {
+          "left": "Eisenspäne und Sand",
+          "right": "Magnet"
+        }
+      ],
+      "explanation": "Das Verfahren passt jeweils zum Unterschied der Stoffe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zum Schluss",
+      "text": "Alle Stoffe bestehen aus Teilchen. Ihre Eigenschaften helfen dir, sie zu erkennen und zu trennen.",
+      "tip": "Eigenschaften helfen beim Erkennen und Trennen."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Stoffe bestehen aus winzigen ___. Beim Lösen verteilen sie sich zwischen den ___.",
+      "answers": [
+        "Teilchen",
+        "Wasserteilchen"
+      ],
+      "distractors": [
+        "Steinen",
+        "Luftblasen"
+      ],
+      "explanation": "Das Teilchenmodell erklärt Lösen, Schmelzen und Verdampfen."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Eis, Wasser und Dampf sind derselbe Stoff.",
+        "Sand ist in Wasser unlöslich.",
+        "Ein Filter hält gelöstes Salz zurück.",
+        "Wärme macht Teilchen langsamer."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Gelöstes Salz läuft durch den Filter, und Wärme macht Teilchen schneller."
+    }
+  ]
+}

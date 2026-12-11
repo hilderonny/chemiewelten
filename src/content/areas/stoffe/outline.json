@@ -1,0 +1,72 @@
+{
+  "areaId": "stoffe",
+  "lessons": [
+    {
+      "id": "stoffe-erkennen",
+      "title": "Stoffe erkennen",
+      "topic": "Substances have typical properties (colour, hardness, magnetism, solubility in water) that form a profile (Steckbrief); lab: salt dissolves, sand does not.",
+      "goals": [
+        "Du kannst Eigenschaften von Stoffen nennen.",
+        "Du kannst Stoffe an ihren Eigenschaften unterscheiden.",
+        "Du weißt, dass man im Labor nie am Geschmack prüft."
+      ]
+    },
+    {
+      "id": "drei-zustaende",
+      "title": "Fest, flüssig, gasförmig",
+      "topic": "The three states of matter with water as example (ice, water, steam) and the names of the changes (melting, evaporating, condensing, freezing).",
+      "goals": [
+        "Du kannst die drei Zustände eines Stoffes nennen.",
+        "Du kannst die Übergänge Schmelzen, Verdampfen, Kondensieren und Erstarren zuordnen.",
+        "Du kannst erklären, dass Eis, Wasser und Dampf derselbe Stoff sind."
+      ]
+    },
+    {
+      "id": "das-teilchenmodell",
+      "title": "Das Teilchenmodell",
+      "topic": "All substances consist of tiny particles; in solids they sit tightly in order, in liquids they slide past each other, in gases they fly far apart; heat makes them faster (analogy: children in the schoolyard).",
+      "goals": [
+        "Du kannst beschreiben, wie die Teilchen in festen, flüssigen und gasförmigen Stoffen angeordnet sind.",
+        "Du kannst erklären, warum Wärme einen Stoff schmelzen oder verdampfen lässt.",
+        "Du kannst ein Wasserteilchen im Baukasten bauen."
+      ]
+    },
+    {
+      "id": "loesen-und-verteilen",
+      "title": "Lösen und Verteilen",
+      "topic": "Dissolving explained with particles: salt and sugar particles spread between water particles, potassium permanganate colours water by itself (diffusion), sand does not dissolve.",
+      "goals": [
+        "Du kannst mit dem Teilchenmodell erklären, was beim Lösen passiert.",
+        "Du kannst lösliche und unlösliche Stoffe unterscheiden.",
+        "Du kannst erklären, warum sich Farbe in Wasser von selbst verteilt."
+      ]
+    },
+    {
+      "id": "gemische",
+      "title": "Gemische und Reinstoffe",
+      "topic": "Pure substances vs. mixtures; kinds of mixtures from everyday life (muesli, salt water, muddy water, air).",
+      "goals": [
+        "Du kannst Reinstoffe und Gemische unterscheiden.",
+        "Du kannst Beispiele für Gemische aus dem Alltag nennen.",
+        "Du kannst erklären, dass Salzwasser ein Gemisch ist."
+      ]
+    },
+    {
+      "id": "stoffe-trennen",
+      "title": "Stoffe trennen",
+      "topic": "Separating mixtures by a property: sieving (size), magnet (iron), filtering (insoluble solids), evaporating (dissolved salt); the order of steps to get clean salt from salt and sand.",
+      "goals": [
+        "Du kannst Trennverfahren nennen und der passenden Eigenschaft zuordnen.",
+        "Du kannst die Schritte zum Trennen von Salz und Sand in die richtige Reihenfolge bringen."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Stoffe und Teilchen",
+      "topic": "Mixed recap of the area: properties, states, particle model, dissolving, mixtures and separating.",
+      "goals": [
+        "Du kannst das Gelernte aus dem Gebiet verbinden und anwenden."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "stoffe",
+  "title": "Stoffe und Teilchen",
+  "description": "Fest, flüssig, gasförmig: Woraus Stoffe bestehen, wie sie sich lösen, mischen und wieder trennen lassen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "unlock": {
+    "after": [
+      "labor"
+    ]
+  },
+  "lessons": [
+    "stoffe-erkennen",
+    "drei-zustaende",
+    "das-teilchenmodell",
+    "loesen-und-verteilen",
+    "gemische",
+    "stoffe-trennen",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-stoffe"
+}

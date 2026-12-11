@@ -1,0 +1,164 @@
+{
+  "id": "gemische",
+  "title": "Gemische und Reinstoffe",
+  "intro": "Du lernst, Reinstoffe und Gemische zu unterscheiden.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Reinstoffe",
+      "text": "Ein Reinstoff besteht nur aus einem einzigen Stoff. Zucker, Kupfer und ganz reines Wasser sind Reinstoffe.\n\nAlle Teilchen eines Reinstoffs sind gleich.",
+      "tip": "Reinstoff = nur ein Stoff."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches ist ein Reinstoff?",
+      "options": [
+        "Zucker",
+        "Müsli",
+        "Limonade"
+      ],
+      "answer": 0,
+      "explanation": "Zucker ist nur ein Stoff. Müsli und Limonade bestehen aus mehreren."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gemische",
+      "text": "In einem Gemisch stecken mehrere Stoffe. Im Müsli siehst du sie: Flocken, Nüsse, Rosinen.\n\nIm Salzwasser siehst du das Salz nicht. Trotzdem ist es ein Gemisch – eine Lösung. Schlammwasser ist auch ein Gemisch: Sand schwebt im Wasser.",
+      "tip": "Auch eine klare Lösung ist ein Gemisch."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche davon sind Gemische? Mehrere Antworten sind richtig.",
+      "options": [
+        "Müsli",
+        "Salzwasser",
+        "Schlammwasser",
+        "Kupfer",
+        "Zucker"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Müsli, Salzwasser und Schlammwasser bestehen aus mehreren Stoffen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Salzwasser ist ein Reinstoff, weil es klar aussieht.",
+      "answer": false,
+      "explanation": "Im Salzwasser steckt gelöstes Salz. Es ist ein Gemisch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Luft ist ein Gemisch",
+      "text": "Luft besteht aus mehreren Gasen. Fast vier Fünftel sind Stickstoff, etwa ein Fünftel ist Sauerstoff. Dazu kommen ein wenig Kohlenstoffdioxid und Edelgase.\n\nDie Gase reagieren nicht miteinander. Jedes bleibt, was es ist.",
+      "tip": "Luft: vor allem Stickstoff und Sauerstoff."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welches Gas macht den größten Teil der Luft aus?",
+      "options": [
+        "Stickstoff",
+        "Sauerstoff",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Fast vier Fünftel der Luft sind Stickstoff."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib Stickstoff und Sauerstoff zusammen, wie in der Luft. Was passiert?",
+      "shelf": [
+        "stickstoff",
+        "sauerstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt.",
+            "Es wird warm."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "In der Luft sind die Gase nur gemischt. Sie reagieren nicht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mischen oder reagieren?",
+      "text": "Beim Mischen bleiben die Stoffe, was sie sind. Du kannst sie wieder trennen.\n\nBei einer Reaktion entstehen neue Stoffe – wie bei Natron und Essig.",
+      "tip": "Gemisch: Stoffe bleiben. Reaktion: neue Stoffe."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Welche Mischung ergibt einen neuen Stoff? Probiere es aus.",
+      "shelf": [
+        "natron",
+        "essig",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Natron mit Essig",
+            "Kochsalz mit Wasser"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Natron und Essig reagieren zu neuen Stoffen. Salz und Wasser bilden nur ein Gemisch."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was ist es?",
+      "pairs": [
+        {
+          "left": "Müsli",
+          "right": "Gemisch, die Teile sind sichtbar"
+        },
+        {
+          "left": "Salzwasser",
+          "right": "Gemisch, eine Lösung"
+        },
+        {
+          "left": "Zucker",
+          "right": "Reinstoff"
+        }
+      ],
+      "explanation": "Ob du die Teile siehst oder nicht: Mehrere Stoffe ergeben ein Gemisch."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "In einem Gemisch bleiben die Stoffe, was sie ___. Bei einer Reaktion entstehen ___ Stoffe.",
+      "answers": [
+        "sind",
+        "neue"
+      ],
+      "distractors": [
+        "werden",
+        "alte"
+      ],
+      "explanation": "Mischen ändert die Stoffe nicht, Reagieren schon."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "stoffe-trennen",
+  "title": "Stoffe trennen",
+  "intro": "Du lernst, wie man Gemische wieder in ihre Stoffe trennt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Trennen mit Eigenschaften",
+      "text": "Jedes Trennverfahren nutzt eine Eigenschaft. Ein Sieb trennt nach der Größe: Kies bleibt liegen, feiner Sand fällt durch. Das klappt nur, wenn die Körner verschieden groß sind.\n\nEin Magnet zieht Eisen aus einem Gemisch heraus.",
+      "tip": "Trennen nutzt die Eigenschaften der Stoffe."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie holst du Eisenspäne aus Sand?",
+      "options": [
+        "Mit einem Magneten",
+        "Mit einem Sieb",
+        "Mit Wasser"
+      ],
+      "answer": 0,
+      "explanation": "Der Magnet zieht nur das Eisen an."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Filtern",
+      "text": "Schlammwasser gießt du durch ein Filterpapier. Das Wasser läuft durch, der Sand bleibt hängen.\n\nGelöstes Salz läuft aber mit durch! Seine Teilchen sind so klein, dass sie durch die Poren passen.",
+      "tip": "Ein Filter hält Unlösliches zurück, Gelöstes nicht."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Filter hält gelöstes Salz zurück.",
+      "answer": false,
+      "explanation": "Gelöste Salzteilchen sind winzig und laufen durch den Filter."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Du filterst Schlammwasser. Was bleibt im Filter hängen?",
+      "options": [
+        "Der Sand",
+        "Das Wasser",
+        "Gar nichts"
+      ],
+      "answer": 0,
+      "explanation": "Sand ist unlöslich und bleibt im Filterpapier."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Eindampfen",
+      "text": "Erhitzt du Salzwasser, verdampft das Wasser. Das Salz verdampft nicht und bleibt im Gefäß zurück.\n\nSo gewinnt man Meersalz: Meerwasser verdunstet in flachen Becken in der Sonne.",
+      "tip": "Eindampfen: Wasser geht, Salz bleibt."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Beim Eindampfen ___ das Wasser. Das ___ bleibt zurück.",
+      "answers": [
+        "verdampft",
+        "Salz"
+      ],
+      "distractors": [
+        "schmilzt",
+        "Sand"
+      ],
+      "explanation": "Wasser wird zu Dampf, das Salz bleibt im Gefäß."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Welche Eigenschaft nutzt das Verfahren?",
+      "pairs": [
+        {
+          "left": "Sieben",
+          "right": "die Körner sind verschieden groß"
+        },
+        {
+          "left": "Magnet",
+          "right": "Eisen wird angezogen"
+        },
+        {
+          "left": "Filtern",
+          "right": "Sand löst sich nicht"
+        },
+        {
+          "left": "Eindampfen",
+          "right": "Wasser verdampft, Salz nicht"
+        }
+      ],
+      "explanation": "Jedes Verfahren nutzt einen anderen Unterschied."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Salz aus Salz und Sand",
+      "text": "Salz und Sand sind gemischt. Sieben hilft nicht: Die Körner sind gleich groß.\n\nDu gibst Wasser dazu und rührst. Das Salz löst sich, der Sand nicht. Dann filterst du: Der Sand bleibt im Filter. Zum Schluss dampfst du das Salzwasser ein.",
+      "tip": "Lösen, Filtern, Eindampfen."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bring die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Wasser dazugeben",
+        "Umrühren, bis sich das Salz löst",
+        "Filtern: Der Sand bleibt im Filter.",
+        "Eindampfen: Das Salz bleibt übrig."
+      ],
+      "explanation": "Erst lösen, dann den Sand abfiltern, dann das Wasser verdampfen."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Mach den ersten Schritt: Löse das Salz aus dem Gemisch in Wasser.",
+      "shelf": [
+        "kochsalz",
+        "sand",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "kochsalz-loesen"
+        ]
+      },
+      "explanation": "Das Salz löst sich, der Sand nicht. Jetzt könntest du filtern."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Verfahren brauchst du, um Salz aus Salz und Sand zu holen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Filtern",
+        "Eindampfen",
+        "Magnet",
+        "Sieben"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Filtern holt den Sand heraus, Eindampfen das Salz aus dem Wasser."
+    }
+  ]
+}

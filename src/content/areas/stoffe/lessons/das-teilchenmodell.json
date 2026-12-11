@@ -1,0 +1,132 @@
+{
+  "id": "das-teilchenmodell",
+  "title": "Das Teilchenmodell",
+  "intro": "Du lernst, wie man sich Stoffe aus winzigen Teilchen vorstellt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Winzige Teilchen",
+      "text": "Alle Stoffe bestehen aus winzigen Teilchen. Sie sind so klein, dass du sie auch mit einer Lupe nicht siehst.\n\nEin Wasserteilchen ist das Molekül H₂O, das du schon gebaut hast. Wir stellen uns die Teilchen als Kugeln vor. Das ist ein Modell.",
+      "tip": "Alle Stoffe bestehen aus winzigen Teilchen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Teilchen eines Stoffes sind so klein, dass du sie nicht sehen kannst.",
+      "answer": true,
+      "explanation": "Teilchen sind viel kleiner als alles, was du mit einer Lupe sehen kannst."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue ein Wasserteilchen: H₂O.",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "wasser"
+      },
+      "explanation": "Ein Wasserteilchen ist ein Molekül aus einem O-Atom und zwei H-Atomen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Schulhof",
+      "text": "Stell dir die Teilchen als Kinder auf dem Schulhof vor.\n\nFest: Alle stehen dicht in Reihen und wackeln nur ein bisschen.\n\nFlüssig: Alle drängeln dicht aneinander vorbei.\n\nGasförmig: Alle rennen weit auseinander über den ganzen Hof.",
+      "tip": "fest: geordnet, flüssig: dicht durcheinander, gasförmig: weit verteilt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wie verhalten sich die Teilchen?",
+      "pairs": [
+        {
+          "left": "fest",
+          "right": "sitzen geordnet und wackeln nur"
+        },
+        {
+          "left": "flüssig",
+          "right": "gleiten dicht aneinander vorbei"
+        },
+        {
+          "left": "gasförmig",
+          "right": "fliegen weit auseinander"
+        }
+      ],
+      "explanation": "Je nach Zustand sind die Teilchen geordnet, beweglich oder weit verteilt."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "In welchem Zustand sind die Teilchen am weitesten voneinander entfernt?",
+      "options": [
+        "gasförmig",
+        "flüssig",
+        "fest"
+      ],
+      "answer": 0,
+      "explanation": "In einem Gas fliegen die Teilchen weit auseinander."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wärme macht schnell",
+      "text": "Wird ein Stoff warm, bewegen sich seine Teilchen schneller.\n\nIm Eis wackeln sie dann so stark, dass sie ihre Plätze verlassen: Das Eis schmilzt. Werden sie noch schneller, fliegen sie davon: Das Wasser verdampft.",
+      "tip": "Wärme = schnellere Teilchen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Wenn ein Stoff wärmer wird, bewegen sich seine Teilchen langsamer.",
+      "answer": false,
+      "explanation": "Wärme macht die Teilchen schneller."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Eis wird immer wärmer. Was passiert mit den Teilchen nacheinander?",
+      "items": [
+        "Sie wackeln auf ihren Plätzen.",
+        "Sie verlassen ihre Plätze und gleiten.",
+        "Sie fliegen davon."
+      ],
+      "explanation": "Erst schmilzt das Eis, dann verdampft das Wasser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gase verteilen sich",
+      "text": "Gasteilchen fliegen durch den ganzen Raum. Darum riechst du frischen Kuchen im ganzen Haus.\n\nDie Duftteilchen fliegen aus dem Ofen und verteilen sich in der Luft.",
+      "tip": "Gase verteilen sich im ganzen Raum."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum riechst du Kuchenduft im ganzen Haus?",
+      "options": [
+        "Duftteilchen fliegen durch die Luft.",
+        "Der Kuchen wird größer.",
+        "Die Luft wird warm und schwer."
+      ],
+      "answer": 0,
+      "explanation": "Die Duftteilchen sind gasförmig und verteilen sich überall."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Im festen Stoff sitzen die Teilchen ___ beieinander. In einem Gas sind sie ___ voneinander entfernt.",
+      "answers": [
+        "dicht",
+        "weit"
+      ],
+      "distractors": [
+        "nie",
+        "kaum"
+      ],
+      "explanation": "Fest heißt dicht und geordnet, gasförmig heißt weit verteilt."
+    }
+  ]
+}

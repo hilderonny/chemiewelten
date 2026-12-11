@@ -1,0 +1,159 @@
+{
+  "id": "loesen-und-verteilen",
+  "title": "Lösen und Verteilen",
+  "intro": "Du lernst, mit dem Teilchenmodell zu erklären, was beim Lösen passiert.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Lösen mit Teilchen",
+      "text": "Gibst du Salz in Wasser, lösen sich die Salzteilchen aus den Körnchen. Sie verteilen sich zwischen den Wasserteilchen.\n\nDarum siehst du das Salz nicht mehr – es ist aber noch da.",
+      "tip": "Beim Lösen verteilen sich die Teilchen im Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was passiert beim Lösen mit den Salzteilchen?",
+      "options": [
+        "Sie verteilen sich zwischen den Wasserteilchen.",
+        "Sie verschwinden.",
+        "Sie werden zu Wasser."
+      ],
+      "answer": 0,
+      "explanation": "Die Salzteilchen sind noch da, nur fein verteilt."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Löse den Stoff auf, der süß schmeckt.",
+      "shelf": [
+        "zucker",
+        "sand",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "zucker-loesen"
+        ]
+      },
+      "explanation": "Zucker löst sich in Wasser. Seine Teilchen verteilen sich."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Es verteilt sich von selbst",
+      "text": "Ein paar Körnchen Kaliumpermanganat färben ein ganzes Glas Wasser violett.\n\nDas passiert sogar ohne Rühren, weil sich die Teilchen ständig bewegen. Rühren macht es nur schneller.",
+      "tip": "Teilchen verteilen sich von selbst."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Färbe das Wasser violett.",
+      "shelf": [
+        "kaliumpermanganat",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "permanganat-loesen"
+        ]
+      },
+      "explanation": "Die Teilchen des Kaliumpermanganats verteilen sich und färben das Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ohne Rühren bleibt Farbe im Wasser immer an derselben Stelle.",
+      "answer": false,
+      "explanation": "Die Teilchen bewegen sich ständig. Darum verteilt sich die Farbe auch ohne Rühren."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nicht alles löst sich",
+      "text": "Sand löst sich nicht in Wasser. Seine Teilchen halten zu fest zusammen. Auch Metalle wie Eisen lösen sich nicht in Wasser.\n\nStoffe, die sich lösen, heißen löslich. Die anderen heißen unlöslich.",
+      "tip": "Sand und Eisen sind in Wasser unlöslich."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib Sand und Wasser zusammen und rühre. Was siehst du?",
+      "shelf": [
+        "sand",
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Der Sand bleibt sichtbar.",
+            "Der Sand verschwindet.",
+            "Das Wasser wird violett."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Sand ist in Wasser unlöslich."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Stoffe sind in Wasser löslich? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kochsalz",
+        "Zucker",
+        "Sand",
+        "Eisen"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Salz und Zucker lösen sich, Sand und Eisen nicht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Warm löst schneller",
+      "text": "In heißem Tee löst sich Zucker schneller als in kaltem.\n\nDie Teilchen bewegen sich in der Wärme schneller. So holen sie die Zuckerteilchen schneller aus dem Körnchen.",
+      "tip": "In Wärme löst sich ein Stoff schneller."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "In welchem Getränk löst sich Zucker am schnellsten?",
+      "options": [
+        "In heißem Tee",
+        "In kaltem Tee",
+        "In Eistee mit Eiswürfeln"
+      ],
+      "answer": 0,
+      "explanation": "Wärme macht die Teilchen schnell, das Lösen geht schneller."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Sand ist in Wasser ___. Zucker ist in Wasser ___.",
+      "answers": [
+        "unlöslich",
+        "löslich"
+      ],
+      "distractors": [
+        "flüssig",
+        "gasförmig"
+      ],
+      "explanation": "Zucker löst sich, Sand nicht."
+    }
+  ]
+}
