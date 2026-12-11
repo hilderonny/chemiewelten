@@ -40,6 +40,7 @@ export const GapExercise = z.object({
   text: z.string().describe('Text with one or more "___" placeholders'),
   answers: z.array(z.string()).min(1).describe('Correct word per placeholder, in order'),
   distractors: z.array(z.string()).describe('Wrong words added to the word bank'),
+  anyOrder: z.boolean().optional().describe('true: the answers are interchangeable (e.g. joined by „und“), any order counts'),
 })
 
 export const OrderExercise = z.object({

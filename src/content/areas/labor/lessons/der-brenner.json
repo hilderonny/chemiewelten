@@ -169,7 +169,8 @@
         "mittel",
         "heiß"
       ],
-      "explanation": "Klein reicht für Natron, groß brauchen Kupfer und Holzkohle."
+      "explanation": "Klein reicht für Natron, groß brauchen Kupfer und Holzkohle.",
+      "anyOrder": true
     }
   ]
 }

@@ -46,6 +46,17 @@ describe('grade', () => {
   }
 })
 
+describe('gap with anyOrder', () => {
+  const ex = { type: 'gap', text: 'nicht ___ und nicht ___', answers: ['gegessen', 'getrunken'], distractors: [], anyOrder: true }
+  it('accepts interchangeable answers in any order', () => {
+    expect(grade(ex, ['getrunken', 'Gegessen'])).toBe(true)
+    expect(grade(ex, ['gegessen', 'gegessen'])).toBe(false)
+  })
+  it('keeps the order without anyOrder', () => {
+    expect(grade({ ...ex, anyOrder: undefined }, ['getrunken', 'gegessen'])).toBe(false)
+  })
+})
+
 describe('interactive grading', () => {
   it('build: without accept every isomer with the formula counts', () => {
     const ex = { type: 'build', elements: ['C', 'H', 'O'], target: { formula: 'C2H6O' } }

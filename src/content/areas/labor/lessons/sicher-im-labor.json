@@ -65,7 +65,8 @@
         "gelesen",
         "gesprochen"
       ],
-      "explanation": "Stoffe aus dem Labor könnten an deine Hände und so in dein Essen gelangen."
+      "explanation": "Stoffe aus dem Labor könnten an deine Hände und so in dein Essen gelangen.",
+      "anyOrder": true
     },
     {
       "id": "l3",

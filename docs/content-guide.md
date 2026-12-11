@@ -49,7 +49,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 | `choice` | 3–4 options, exactly one correct, plausible distractors of similar length. No "alle oben genannten". |
 | `multi` | 4–5 options, 2–3 correct. Prompt makes clear that several answers are possible. |
 | `truefalse` | A single, unambiguous statement. No double negations. |
-| `gap` | Exactly one `___` per entry in `answers`. 2–3 distractors that fit grammatically but are wrong. |
+| `gap` | Exactly one `___` per entry in `answers`. 2–3 distractors that fit grammatically but are wrong. If several gaps are interchangeable (a list joined by „und“/„oder“), set `anyOrder: true`; otherwise every gap must have exactly one correct word. |
 | `order` | 3–6 items listed in the **correct** order (the app shuffles). The order must be objectively determined. |
 | `match` | 3–5 pairs, every right side unique. |
 | `input` | Answer is 1–3 words. List common spelling variants in `answers` (grading ignores case and extra spaces). |

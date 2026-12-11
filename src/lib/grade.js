@@ -13,7 +13,7 @@ export function grade(ex, r) {
     case 'choice': return r === ex.answer
     case 'multi': return [...r].sort().join() === [...ex.answers].sort().join()
     case 'truefalse': return r === ex.answer
-    case 'gap': return sameList(r, ex.answers)
+    case 'gap': return ex.anyOrder ? sameList([...r].map(norm).sort(), [...ex.answers].map(norm).sort()) : sameList(r, ex.answers)
     case 'order': return sameList(r, ex.items)
     case 'match': return sameList(r, ex.pairs.map((p) => p.right))
     case 'input': return ex.answers.some((a) => norm(a) === norm(r))
