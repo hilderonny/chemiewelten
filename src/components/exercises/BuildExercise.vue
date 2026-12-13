@@ -1,4 +1,4 @@
-<!-- Molecule builder: pick an atom in the tray (tap or drag), put it on a free
+<!-- Molecule builder: pick an atom in the tray (tap), then tap a free
      cell; neighbours with free bonds dock automatically. „Bindung“ mode: tap two
      neighbouring atoms to switch between single, double, triple and no bond.
      Outside bond mode a tap on an atom removes it. Emits `change` (molecule or
@@ -117,28 +117,6 @@ function clearAll() {
   update()
 }
 
-// Drag from the tray onto a cell (pointer); a plain tap stays a tap.
-let drag = null
-function dragStart(sym, e) {
-  if (props.locked) return
-  drag = { sym, x: e.clientX, y: e.clientY }
-  window.addEventListener('pointerup', dragEnd, { once: true })
-}
-function dragEnd(e) {
-  if (!drag) return
-  const moved = Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 10
-  const cell = moved && document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-cell]')
-  if (cell) {
-    const [x, y] = cell.dataset.cell.split(',').map(Number)
-    picked.value = drag.sym
-    place(x, y, drag.sym)
-    drag.suppressClick = true
-    setTimeout(() => { drag = null }, 0)
-    return
-  }
-  drag = null
-}
-function trayClick(sym) { if (!drag?.suppressClick) pick(sym) }
 
 function draw() {
   const c = canvas.value
@@ -172,8 +150,7 @@ function cellLabel(x, y) {
   <div class="builder">
     <div class="tray" data-tool="tray" role="group" aria-label="Atome">
       <button v-for="e in tray" :key="e.symbol" class="tray-atom" :class="{ sel: picked === e.symbol }"
-        :aria-pressed="picked === e.symbol" :aria-label="`${e.name} (${e.symbol}), ${e.valence} ${e.valence === 1 ? 'Bindung' : 'Bindungen'}`"
-        @pointerdown="dragStart(e.symbol, $event)" @click="trayClick(e.symbol)">
+        :aria-pressed="picked === e.symbol" :aria-label="`${e.name} (${e.symbol}), ${e.valence} ${e.valence === 1 ? 'Bindung' : 'Bindungen'}`" @click="pick(e.symbol)">
         <span class="atom-wrap"><PixelSprite :sprite="`atom-${e.symbol.toLowerCase()}`" :scale="3" /><span class="atom-sym" :style="{ color: inkOn(e.symbol) }">{{ e.symbol }}</span></span>
         <small>{{ e.valence }}×</small>
       </button>

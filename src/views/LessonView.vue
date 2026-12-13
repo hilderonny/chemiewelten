@@ -44,7 +44,7 @@ const exerciseEl = ref(null)
 
 // Coach (interactive exercises): index of the current step, -1 = off.
 const HELP = {
-  build: 'Wähle oben ein Atom und tippe auf ein freies Feld – oder zieh es hin. Mit „Bindung“ und zwei Nachbaratomen wechselst du zwischen Einfach-, Doppel- und Dreifachbindung. Die gelbe Zahl zeigt freie Bindungen.',
+  build: 'Wähle oben ein Atom und tippe dann auf ein freies Feld. Mit „Bindung“ und zwei Nachbaratomen wechselst du zwischen Einfach-, Doppel- und Dreifachbindung. Die gelbe Zahl zeigt freie Bindungen.',
   lab: 'Tippe im Regal einen Stoff an, dann ist er im Glas. Nochmal antippen nimmt ihn wieder heraus. Schalte Brenner und andere Geräte ein und beobachte, was passiert. „Leeren“ kostet nichts.',
   balance: 'Ändere mit − und + die Zahlen vor den Stoffen, bis links und rechts von jeder Atomsorte gleich viele stehen.',
 }

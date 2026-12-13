@@ -41,7 +41,7 @@
         },
         {
           "target": "stage",
-          "text": "Tippe H an und dann ein freies Feld. Du kannst das Atom auch hinziehen.",
+          "text": "Tippe H an und dann ein freies Feld.",
           "until": "atom-placed"
         },
         {
