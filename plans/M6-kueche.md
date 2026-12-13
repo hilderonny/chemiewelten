@@ -15,7 +15,7 @@ As in M5; baseline green.
 |---|---|
 | Area | id `kueche`, „Küchenchemie“, 10–12, `unlock.after: ["saeuren-laugen"]`, after `nachweise` in `areas.json` (or 6th if M5 is not done yet). |
 | Lessons (6–8) | Red cabbage as kitchen indicator (recap) · baking powder and baking soda (why dough rises) · lemonade powder: citric acid + baking soda · starch in potatoes and bread (iodine test, virtual) · sugar: dissolving, crystals, caramel when heated · salt: crystals from salt water · cleaning: vinegar against lime, soap · recap. |
-| Data | New: sodium citrate solution and the reaction lemon juice + baking soda; caramel (sugar + high heat, kind `decomposition`, mixture without equation is not allowed – give caramel no formula only if the schema allows it, otherwise model it as „Zucker zersetzt sich“ with carbon + water, balanced). Every addition passes the validator. |
+| Data | New: sodium citrate solution and the reaction lemon juice + baking soda → sodium citrate + water + carbon dioxide (balanced); sugar charring with high heat: C₁₂H₂₂O₁₁ → 12 C + 11 H₂O (kind `decomposition`, product charcoal; the learn card explains caramel as the brown stage before). Every addition passes the validator. |
 | Home experiments | Only harmless household materials; each one on a learn card with the adult line; never anything heated without adults, nothing with cleaners. |
 | Mix | ≥ 40 % interactive. |
 | Art | Badge symbol via `/pixel-art` (e.g. a whisk or a lemon). |
