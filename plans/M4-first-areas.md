@@ -24,4 +24,4 @@
 ## 3. Acceptance
 - [x] Tests, validate, build green
 - [x] All four areas playable start to finish at 360 px; a new player gets through `labor` without outside help
-- [ ] Owner review done per area
+- [x] Owner review done per area
