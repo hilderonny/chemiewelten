@@ -26,4 +26,5 @@ Die Inhalte von Chemiewelten schreiben Claude-Code-Sessions mit Projekt-Skills. 
 - Altersangaben sind Empfehlungen, keine Sperren.
 - Gefährliche Reaktionen gibt es nur im virtuellen Labor, mit Erklärung warum.
 - Interaktive Aufgaben: Molekül bauen (`build`), Laborbank (`lab`) und Gleichungs-Waage (`balance`). Jedes Bedienelement wird beim ersten Mal mit einem Coach-Schritt erklärt; solche Aufgaben kosten keine Herzen. Die Prüfung meldet, wenn ein Bedienelement vor seiner Erklärung vorkommt.
+- `npm run e2e -- --area <gebiet>` spielt alle Lektionen eines Gebiets im Browser mit den richtigen Antworten durch und zeigt, wo etwas nicht lösbar ist.
 - Jeder Stoff und jede Reaktion in einer Lektion muss in den Chemie-Daten stehen. Gleichungen prüft `npm run validate` automatisch.

@@ -33,6 +33,7 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 ## 4. Register and check
 - Add the new lesson ids to `lessons` in the area's `area.json` in outline order (only lessons whose file exists). The validator rejects wrong order, listed lessons without file and lesson files without outline entry.
 - `npm run validate` and `npm test` must be green. Fix and repeat.
+- `npm run e2e -- --area <area>` must pass: it plays every lesson in the browser with the intended answers (catches unsolvable lab goals, molecules that do not fit the grid, coach steps that never end).
 
 ## 5. Report
 For each lesson: title, number of learn cards, number and types of exercises, the analogies used, anything uncertain. Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?area=<area>` (dev server only).

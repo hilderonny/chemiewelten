@@ -13,6 +13,7 @@ npm run dev        # dev server
 npm run build      # production build → dist/
 npm test           # vitest run
 npm run validate   # schema + cross-reference + chemistry check of all content
+npm run e2e        # plays every lesson in Chromium at 360 px (-- --area <id> [--lesson <id>])
 ```
 Review page `#/review?area=<id>` and style guide `#/styleguide` (dev server only). Deployment: push to `main` → GitHub Pages.
 

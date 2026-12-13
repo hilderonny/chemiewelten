@@ -15,7 +15,7 @@ As in M5; baseline green.
 |---|---|
 | Area | id `organik`, „Kohlenstoff-Welt“, 12–14, `unlock.after: ["molekuele", "verbrennung"]`, last in `areas.json`. |
 | Lessons (7–8) | Alkane series methane–propane, names and formula pattern · bent chains on the grid · methanol vs. ethanol (methanol is poisonous, virtual only) · ethene and ethyne (C=C, C≡C) · acetic acid: the COOH group · fuels compared (methane, propane, ethanol) · isomers again · recap. |
-| Builder limits | Grid stays 5×5, molecules ≤ 12 atoms (schema). Butane (14 atoms) is out of scope; name the limit in an assumption. |
+| Builder limits | Grid stays 5×5, molecules ≤ 12 atoms (schema). Butane is out of scope: on a square grid every C with four bonds uses all four sides, so a C₄ chain only fits straight (H–C–C–C–C–H = 6 cells, grid has 5), and branched isobutane fits no square grid at all (neighbouring CH₃ groups would need the same cell). A 6-column grid plus a 14-atom limit would allow butane; that is a separate decision. |
 | Data | New substances with molecules: methanol, propane (gas, burns), ethyne; reactions propane burning, methanol burning; acetic acid already exists. |
 | Mix | ≥ 60 % interactive (mostly `build`). |
 | Art | Badge symbol via `/pixel-art` (e.g. a carbon chain). |

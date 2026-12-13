@@ -34,6 +34,7 @@ npm install
 npm run dev        # Entwicklungsserver
 npm test           # Tests
 npm run validate   # Inhalte prüfen
+npm run e2e        # alle Lektionen im Browser durchspielen (einmalig vorher: npx playwright install chromium)
 npm run build      # Produktions-Build nach dist/
 ```
 
