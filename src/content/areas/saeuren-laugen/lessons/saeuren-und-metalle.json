@@ -1,0 +1,142 @@
+{
+  "id": "saeuren-und-metalle",
+  "title": "Säuren und Metalle",
+  "intro": "Du lernst, was Säuren mit Metallen machen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Metalle lösen sich",
+      "text": "Gibst du Zink in Salzsäure, sprudelt es. Das Zink löst sich auf, und es entsteht Wasserstoff.\n\nIm Glas bleibt eine Salzlösung zurück: Zinkchlorid-Lösung. Wasserstoff ist brennbar – nur hier im Spiel.",
+      "tip": "Säure + Metall → Salz + Wasserstoff."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Löse Zink in Salzsäure.",
+      "shelf": [
+        "zink",
+        "salzsaeure",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zink-salzsaeure"
+        ]
+      },
+      "explanation": "Zink löst sich, dabei sprudelt Wasserstoff."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Gas sprudelt, wenn Säure ein Metall löst?",
+      "options": [
+        "Wasserstoff",
+        "Sauerstoff",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Das Metall drängt den Wasserstoff aus der Säure."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Unedel und edel",
+      "text": "Magnesium löst sich sehr heftig, Eisen langsamer. Solche Metalle heißen unedel.\n\nKupfer und Gold lösen sich in Salzsäure nicht. Sie heißen edel. Darum glänzt Goldschmuck so lange.",
+      "tip": "Unedle Metalle lösen sich in Säure, edle nicht."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Löse das unedle Metall in Salzsäure.",
+      "shelf": [
+        "magnesium",
+        "kupfer",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "magnesium-salzsaeure"
+        ]
+      },
+      "explanation": "Magnesium ist unedel und löst sich heftig."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Gib Kupfer in Salzsäure. Was passiert?",
+      "shelf": [
+        "kupfer",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt heftig.",
+            "Es wird warm."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kupfer ist ein edles Metall und löst sich in Salzsäure nicht."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Metalle lösen sich in Salzsäure? Mehrere Antworten sind richtig.",
+      "options": [
+        "Zink",
+        "Magnesium",
+        "Kupfer",
+        "Gold"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zink und Magnesium sind unedel, Kupfer und Gold edel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Eisen und Aluminium",
+      "text": "Eisen löst sich in Schwefelsäure. Die Lösung wird hellgrün.\n\nAuch Aluminium löst sich in Säure. Darum sind Getränkedosen innen beschichtet, und Säuren bewahrt man nie in unedlen Metalldosen auf.",
+      "tip": "Säuren nie in Metalldosen aufbewahren."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Löse Eisen in Schwefelsäure.",
+      "shelf": [
+        "eisen",
+        "schwefelsaeure",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "eisen-schwefelsaeure"
+        ]
+      },
+      "explanation": "Eisen löst sich, es sprudelt Wasserstoff, die Lösung wird grün."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Aluminium mit Salzsäure aus.",
+      "reaction": "aluminium-salzsaeure",
+      "explanation": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂: je 2 Al, 6 H und 6 Cl."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Säuren bewahrt man nicht in Dosen aus unedlem Metall auf.",
+      "answer": true,
+      "explanation": "Die Säure würde die Dose auflösen."
+    }
+  ]
+}

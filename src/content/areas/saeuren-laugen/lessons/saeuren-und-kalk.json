@@ -1,0 +1,139 @@
+{
+  "id": "saeuren-und-kalk",
+  "title": "Säuren und Kalk",
+  "intro": "Du lernst, warum Säuren Kalk auflösen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kalk braust auf",
+      "text": "Gibst du Salzsäure auf Kalk, braust es. Die Säure löst den Kalk auf, und Kohlenstoffdioxid sprudelt heraus.\n\nSo funktionieren Entkalker für den Wasserkocher: Sie enthalten eine Säure.",
+      "tip": "Säure löst Kalk, CO₂ braust."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Löse Kalk mit Säure auf.",
+      "shelf": [
+        "kalk",
+        "salzsaeure",
+        "sand"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalk-salzsaeure"
+        ]
+      },
+      "explanation": "Salzsäure löst Kalk, dabei braust Kohlenstoffdioxid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Gas braust, wenn Säure Kalk löst?",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Wasserstoff",
+        "Sauerstoff"
+      ],
+      "answer": 0,
+      "explanation": "Im Kalk steckt Kohlenstoff, der als Kohlenstoffdioxid entweicht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Gas nachweisen",
+      "text": "Dass beim Entkalken Kohlenstoffdioxid entsteht, zeigt die Kalkwasserprobe: Das Gas macht Kalkwasser trüb.",
+      "tip": "Kalkwasser trüb: Kohlenstoffdioxid."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Weise das Gas vom Entkalken nach.",
+      "shelf": [
+        "kalkwasser",
+        "kohlenstoffdioxid",
+        "sauerstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Kohlenstoffdioxid macht Kalkwasser trüb."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ein Entkalker für den Wasserkocher enthält eine Säure.",
+      "answer": true,
+      "explanation": "Säure löst den Kalk auf."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Backpulver",
+      "text": "Natron im Backpulver reagiert mit Säure ebenso: Es sprudelt Kohlenstoffdioxid. Die Bläschen lassen den Teig aufgehen.\n\nEssig liefert die Säure.",
+      "tip": "Natron + Säure → Kohlenstoffdioxid."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass Natron mit einer Säure sprudeln.",
+      "shelf": [
+        "natron",
+        "essig",
+        "kalk"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "natron-essig"
+        ]
+      },
+      "explanation": "Natron und Essig bilden Kohlenstoffdioxid."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Kalk mit Salzsäure aus.",
+      "reaction": "kalk-salzsaeure",
+      "explanation": "CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Säure und Zähne",
+      "text": "Dein Zahnschmelz enthält Calcium, ähnlich wie Kalk. Säure aus Cola, Saft oder von Bakterien greift ihn an.\n\nDarum putzt du die Zähne und trinkst saure Getränke nicht ständig.",
+      "tip": "Säure greift den Zahnschmelz an."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum schaden viele saure Getränke den Zähnen?",
+      "options": [
+        "Säure greift den Zahnschmelz an.",
+        "Sie sind zu kalt.",
+        "Sie enthalten Sand."
+      ],
+      "answer": 0,
+      "explanation": "Zahnschmelz enthält Calcium, das sich in Säure löst."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Säure löst ___ auf. Dabei sprudelt ___.",
+      "answers": [
+        "Kalk",
+        "Kohlenstoffdioxid"
+      ],
+      "distractors": [
+        "Sand",
+        "Sauerstoff"
+      ],
+      "explanation": "Kalk und Säure ergeben Kohlenstoffdioxid."
+    }
+  ]
+}

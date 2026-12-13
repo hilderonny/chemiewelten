@@ -1,0 +1,147 @@
+{
+  "id": "neutralisation",
+  "title": "Neutralisation",
+  "intro": "Du lernst, was passiert, wenn eine Säure auf eine Lauge trifft.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Säure trifft Lauge",
+      "text": "Gibst du eine Säure und eine Lauge zusammen, heben sie sich gegenseitig auf. Das heißt Neutralisation.\n\nAus Salzsäure und Natronlauge entstehen Kochsalzlösung und Wasser. Dabei wird es warm.",
+      "tip": "Säure + Lauge → Salz + Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Neutralisiere Salzsäure mit Natronlauge.",
+      "shelf": [
+        "salzsaeure",
+        "natronlauge",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "salzsaeure-natronlauge"
+        ]
+      },
+      "explanation": "Salzsäure und Natronlauge bilden Kochsalzlösung und Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was entsteht aus Salzsäure und Natronlauge?",
+      "options": [
+        "Salzwasser",
+        "Wasserstoff",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Es entstehen Kochsalz, gelöst in Wasser, und Wasser."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Immer ein Salz",
+      "text": "Auch andere Säuren lassen sich neutralisieren. Schwefelsäure und Natronlauge ergeben Natriumsulfat, Essig und Natronlauge Natriumacetat.\n\nNatriumsulfat und Natriumacetat sind Salze, genau wie Kochsalz.",
+      "tip": "Säure + Lauge → ein Salz + Wasser."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Neutralisiere Schwefelsäure.",
+      "shelf": [
+        "schwefelsaeure",
+        "natronlauge",
+        "kochsalz"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "schwefelsaeure-natronlauge"
+        ]
+      },
+      "explanation": "Schwefelsäure und Natronlauge bilden Natriumsulfat und Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Säure und Lauge ergeben ein ___ und Wasser.",
+      "answers": [
+        "Salz"
+      ],
+      "distractors": [
+        "Gas",
+        "Metall"
+      ],
+      "explanation": "Bei jeder Neutralisation entsteht ein Salz."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Gleichung",
+      "text": "Schwefelsäure H₂SO₄ hat zwei H-Atome, Natronlauge NaOH nur ein Na. Darum braucht es zwei NaOH.\n\nH₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O.",
+      "code": "H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O",
+      "tip": "Zwei H in der Säure brauchen zwei NaOH."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Neutralisation von Schwefelsäure aus.",
+      "reaction": "schwefelsaeure-natronlauge",
+      "explanation": "H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Bei einer Neutralisation wird es warm.",
+      "answer": true,
+      "explanation": "Beim Neutralisieren wird Wärme frei."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Neutralisieren im Alltag",
+      "text": "Bei Sodbrennen ist zu viel Säure im Magen. Mittel dagegen enthalten schwache Laugen.\n\nBauern streuen Kalk auf zu saure Felder. Er macht den Boden weniger sauer.",
+      "tip": "Laugen gegen zu viel Säure."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Neutralisiere Essig.",
+      "shelf": [
+        "essig",
+        "natronlauge",
+        "rotkohlsaft"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "essig-natronlauge"
+        ]
+      },
+      "explanation": "Essig und Natronlauge bilden Natriumacetat und Wasser."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Welches Salz entsteht?",
+      "pairs": [
+        {
+          "left": "Salzsäure + Natronlauge",
+          "right": "Kochsalz"
+        },
+        {
+          "left": "Schwefelsäure + Natronlauge",
+          "right": "Natriumsulfat"
+        },
+        {
+          "left": "Essig + Natronlauge",
+          "right": "Natriumacetat"
+        }
+      ],
+      "explanation": "Das Salz besteht aus einem Teil der Lauge und einem Teil der Säure."
+    }
+  ]
+}

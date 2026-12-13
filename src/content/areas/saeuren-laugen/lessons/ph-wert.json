@@ -1,0 +1,151 @@
+{
+  "id": "ph-wert",
+  "title": "Der pH-Wert",
+  "intro": "Du lernst, wie der pH-Wert angibt, wie sauer oder basisch eine Lösung ist.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die pH-Skala",
+      "text": "Wie sauer oder basisch etwas ist, gibt der pH-Wert an. Die Skala reicht von 0 bis 14.\n\npH 7 ist neutral. Unter 7 ist es sauer, über 7 basisch. Je weiter weg von 7, desto stärker.",
+      "tip": "pH 7 neutral, unter 7 sauer, über 7 basisch."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet pH 7?",
+      "options": [
+        "neutral",
+        "stark sauer",
+        "stark basisch"
+      ],
+      "answer": 0,
+      "explanation": "Genau in der Mitte der Skala liegt neutral."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "pH-Werte im Alltag",
+      "text": "Salzsäure hat etwa pH 1, Zitronensaft pH 2, Essig pH 3. Reines Wasser hat pH 7.\n\nSeifenwasser hat etwa pH 10, Natronlauge und Rohrreiniger bis pH 14.",
+      "tip": "Zitrone pH 2, Wasser pH 7, Seife pH 10."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Ordne von stark sauer bis stark basisch.",
+      "items": [
+        "Salzsäure (pH 1)",
+        "Zitronensaft (pH 2)",
+        "reines Wasser (pH 7)",
+        "Seifenwasser (pH 10)",
+        "Natronlauge (pH 14)"
+      ],
+      "explanation": "Die Zahl steigt von sauer über neutral bis basisch."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welcher pH-Wert passt?",
+      "pairs": [
+        {
+          "left": "Zitronensaft",
+          "right": "pH 2"
+        },
+        {
+          "left": "reines Wasser",
+          "right": "pH 7"
+        },
+        {
+          "left": "Seifenwasser",
+          "right": "pH 10"
+        }
+      ],
+      "explanation": "Sauer liegt unter 7, basisch über 7."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Eine Lösung mit pH 12 ist stark sauer.",
+      "answer": false,
+      "explanation": "pH 12 liegt weit über 7: Die Lösung ist stark basisch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Universalindikator",
+      "text": "Der Universalindikator ist eine Mischung aus Farbstoffen. Er zeigt den pH-Wert genauer als Rotkohlsaft.\n\nSauer färbt ihn rot bis gelb, neutral grün, basisch blau bis violett. Man gibt ihn als Streifen in die Lösung.",
+      "tip": "Universalindikator: rot sauer, grün neutral, blau basisch."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Unter pH 7 ist eine Lösung ___, über pH 7 ist sie ___.",
+      "answers": [
+        "sauer",
+        "basisch"
+      ],
+      "distractors": [
+        "neutral",
+        "salzig"
+      ],
+      "explanation": "Die 7 ist die Grenze zwischen sauer und basisch."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Lösungen haben einen pH-Wert unter 7? Mehrere Antworten sind richtig.",
+      "options": [
+        "Zitronensaft",
+        "Essig",
+        "Seifenwasser",
+        "reines Wasser"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Saure Lösungen liegen unter 7."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mit Rotkohl schätzen",
+      "text": "Rotkohlsaft zeigt keine genaue Zahl. Aber du siehst, ob der pH-Wert unter oder über 7 liegt: rot heißt darunter, grün darüber.",
+      "tip": "Rot: unter 7. Grün: über 7."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Prüfe Essig mit Rotkohlsaft. Liegt sein pH-Wert über oder unter 7?",
+      "shelf": [
+        "rotkohlsaft",
+        "essig"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "unter 7",
+            "über 7",
+            "genau 7"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Essig färbt Rotkohlsaft rot – er ist sauer, also unter 7."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was hat einen pH-Wert über 7?",
+      "options": [
+        "Rohrreiniger",
+        "Zitronensaft",
+        "Essig"
+      ],
+      "answer": 0,
+      "explanation": "Rohrreiniger ist eine starke Lauge."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "anzeiger",
+  "title": "Anzeiger",
+  "intro": "Du lernst, wie ein Anzeiger zeigt, ob etwas sauer oder basisch ist.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Saft, der Farben zeigt",
+      "text": "Manche Stoffe ändern ihre Farbe, je nachdem ob eine Lösung sauer oder basisch ist. Sie heißen Anzeiger oder Indikatoren.\n\nRotkohlsaft ist so ein Anzeiger. Er ist violett. In einer Säure wird er rot, in einer Lauge grün.",
+      "tip": "Rotkohlsaft: Säure rot, Lauge grün."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Färbe Rotkohlsaft mit Essig.",
+      "shelf": [
+        "rotkohlsaft",
+        "essig",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-saeure"
+        ]
+      },
+      "explanation": "Essig ist sauer und färbt den Rotkohlsaft rot."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe zeigt Rotkohlsaft in einer Säure?",
+      "options": [
+        "rot",
+        "grün",
+        "violett"
+      ],
+      "answer": 0,
+      "explanation": "Säuren färben Rotkohlsaft rot."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Färbe Rotkohlsaft grün.",
+      "shelf": [
+        "rotkohlsaft",
+        "natronlauge",
+        "essig"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-lauge"
+        ]
+      },
+      "explanation": "Natronlauge ist basisch und färbt den Saft grün."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Proben testen",
+      "text": "Für jede Probe nimmst du frischen Rotkohlsaft. Tippe ihn im Regal einfach noch einmal an.\n\nWird er rot, ist die Probe sauer. Wird er grün, ist sie basisch.",
+      "tip": "Für jede Probe frischer Rotkohlsaft."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Prüfe Zitronensaft mit Rotkohlsaft. Ist er sauer oder basisch?",
+      "shelf": [
+        "rotkohlsaft",
+        "zitronensaft"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "sauer",
+            "basisch",
+            "neutral"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Zitronensaft färbt Rotkohlsaft rot – er ist sauer."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Ein Anzeiger zeigt mit seiner Farbe, ob eine Lösung sauer oder basisch ist.",
+      "answer": true,
+      "explanation": "Genau dafür benutzt man Anzeiger."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Prüfe Kalkwasser mit Rotkohlsaft. Ist es sauer oder basisch?",
+      "shelf": [
+        "rotkohlsaft",
+        "kalkwasser"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "basisch",
+            "sauer",
+            "neutral"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kalkwasser färbt Rotkohlsaft grün – es ist eine Lauge."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Anzeiger in der Natur",
+      "text": "Auch Schwarztee wird heller, wenn du Zitrone hineingibst. Hortensien blühen je nach Boden blau oder rosa.\n\nDie Farbe verrät, ob es sauer oder basisch ist.",
+      "tip": "Farben verraten sauer oder basisch."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Zeig mit Rotkohlsaft, dass Salzsäure eine Säure ist.",
+      "shelf": [
+        "rotkohlsaft",
+        "salzsaeure",
+        "natronlauge"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-salzsaeure"
+        ]
+      },
+      "explanation": "Salzsäure färbt Rotkohlsaft rot."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Was zeigt die Farbe von Rotkohlsaft?",
+      "pairs": [
+        {
+          "left": "rot",
+          "right": "sauer"
+        },
+        {
+          "left": "grün",
+          "right": "basisch"
+        },
+        {
+          "left": "violett",
+          "right": "neutral"
+        }
+      ],
+      "explanation": "Violett bleibt der Saft nur in neutralen Lösungen wie Wasser."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "laugen-entstehen",
+  "title": "Wie Laugen entstehen",
+  "intro": "Du lernst, wie aus Metallen und Wasser Laugen entstehen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Metall und Wasser",
+      "text": "Natrium ist ein weiches Metall. Auf Wasser flitzt es zischend herum. Es entstehen Wasserstoff und Natronlauge.\n\nNatrium ist sehr gefährlich – nur hier im Spiel. Metalle wie Natrium heißen Alkalimetalle, nach einem alten Wort für Lauge.",
+      "tip": "Natrium + Wasser → Natronlauge + Wasserstoff."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Gib Natrium auf Wasser.",
+      "shelf": [
+        "natrium",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "natrium-wasser"
+        ]
+      },
+      "explanation": "Natrium bildet mit Wasser Natronlauge und Wasserstoff."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was entsteht außer Wasserstoff, wenn Natrium mit Wasser reagiert?",
+      "options": [
+        "Natronlauge",
+        "Salzsäure",
+        "Kochsalz"
+      ],
+      "answer": 0,
+      "explanation": "Daher hat die Natronlauge ihren Namen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kalium und Lithium",
+      "text": "Kalium reagiert noch heftiger als Natrium: Der Wasserstoff brennt mit violetter Flamme. Lithium reagiert ruhiger.\n\nAuch sie bilden Laugen: Kalilauge und Lithiumhydroxid-Lösung.",
+      "tip": "Lithium ruhig, Natrium heftig, Kalium am heftigsten."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Lass ein Metall mit violetter Flamme auf Wasser brennen.",
+      "shelf": [
+        "kalium",
+        "lithium",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalium-wasser"
+        ]
+      },
+      "explanation": "Kalium reagiert so heftig, dass der Wasserstoff violett brennt."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne von ruhig bis heftig.",
+      "items": [
+        "Lithium",
+        "Natrium",
+        "Kalium"
+      ],
+      "explanation": "Kalium reagiert am heftigsten mit Wasser."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kalkwasser",
+      "text": "Calcium bildet mit Wasser Kalkwasser, auch eine Lauge. Kalkwasser entsteht ebenso, wenn man Branntkalk mit Wasser löscht. Dabei wird es sehr heiß.\n\nBranntkalk ist ätzend – nur hier im Spiel.",
+      "tip": "Branntkalk + Wasser → Kalkwasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lösche Branntkalk.",
+      "shelf": [
+        "branntkalk",
+        "wasser",
+        "kalk"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalk-loeschen"
+        ]
+      },
+      "explanation": "Branntkalk und Wasser bilden Kalkwasser, es wird heiß."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Calcium mit Wasser aus.",
+      "reaction": "calcium-wasser",
+      "explanation": "Ca + 2 H₂O → Ca(OH)₂ + H₂."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Prüfe mit Rotkohlsaft, ob Kalkwasser eine Lauge ist.",
+      "shelf": [
+        "rotkohlsaft",
+        "kalkwasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-kalkwasser"
+        ]
+      },
+      "explanation": "Kalkwasser färbt Rotkohlsaft grün – es ist basisch."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vorsicht, Lauge",
+      "text": "Laugen fühlen sich seifig an, weil sie die Haut angreifen. In die Augen gespritzt sind sie besonders gefährlich.\n\nRohrreiniger ist eine starke Lauge. Er gehört nur in Erwachsenenhände.",
+      "tip": "Seifig heißt nicht harmlos."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Laugen sind harmlos, weil sie sich wie Seife anfühlen.",
+      "answer": false,
+      "explanation": "Das seifige Gefühl kommt daher, dass die Lauge die Haut angreift."
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Natrium und Wasser bilden ___ und ___.",
+      "answers": [
+        "Natronlauge",
+        "Wasserstoff"
+      ],
+      "distractors": [
+        "Salzsäure",
+        "Sauerstoff"
+      ],
+      "explanation": "Es entstehen eine Lauge und ein brennbares Gas.",
+      "anyOrder": true
+    }
+  ]
+}

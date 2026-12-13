@@ -1,0 +1,25 @@
+{
+  "id": "saeuren-laugen",
+  "title": "Säuren und Laugen",
+  "description": "Sauer, neutral oder basisch? Mit Anzeigern prüfen, Säuren und Laugen neutralisieren und sehen, was Säuren mit Metallen und Kalk machen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "stoffe"
+    ]
+  },
+  "lessons": [
+    "sauer-und-basisch",
+    "anzeiger",
+    "ph-wert",
+    "neutralisation",
+    "saeuren-und-metalle",
+    "saeuren-und-kalk",
+    "laugen-entstehen",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-saeuren-laugen"
+}

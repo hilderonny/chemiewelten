@@ -1,0 +1,144 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Säuren und Laugen",
+  "intro": "Du wiederholst alles aus dem Gebiet Säuren und Laugen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Anzeiger und pH",
+      "text": "Rotkohlsaft wird in Säuren rot und in Laugen grün. Der pH-Wert sagt, wie sauer oder basisch etwas ist: unter 7 sauer, 7 neutral, über 7 basisch.",
+      "tip": "Rot sauer, grün basisch."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Prüfe Natronlauge mit Rotkohlsaft. Liegt ihr pH-Wert über 7?",
+      "shelf": [
+        "rotkohlsaft",
+        "natronlauge"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "ja",
+            "nein"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Natronlauge färbt Rotkohlsaft grün. Sie ist basisch, ihr pH-Wert liegt über 7."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Eine Lösung hat pH 3. Sie ist …",
+      "options": [
+        "sauer",
+        "neutral",
+        "basisch"
+      ],
+      "answer": 0,
+      "explanation": "Unter 7 ist sauer."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welcher pH-Bereich passt?",
+      "pairs": [
+        {
+          "left": "Säure",
+          "right": "unter 7"
+        },
+        {
+          "left": "reines Wasser",
+          "right": "genau 7"
+        },
+        {
+          "left": "Lauge",
+          "right": "über 7"
+        }
+      ],
+      "explanation": "Die 7 ist die Mitte der Skala."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Was Säuren tun",
+      "text": "Säuren und Laugen neutralisieren sich zu Salz und Wasser. Säuren lösen unedle Metalle unter Wasserstoff-Bildung und lösen Kalk unter Kohlenstoffdioxid-Bildung.",
+      "tip": "Säure: neutralisiert, löst Metalle und Kalk."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Neutralisiere die Säure.",
+      "shelf": [
+        "essig",
+        "natronlauge",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "essig-natronlauge"
+        ]
+      },
+      "explanation": "Essig und Natronlauge bilden Natriumacetat und Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass ein unedles Metall in Säure sprudeln.",
+      "shelf": [
+        "aluminium",
+        "kupfer",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "aluminium-salzsaeure"
+        ]
+      },
+      "explanation": "Aluminium ist unedel und löst sich in Salzsäure."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Natrium mit Wasser aus.",
+      "reaction": "natrium-wasser",
+      "explanation": "2 Na + 2 H₂O → 2 NaOH + H₂."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zum Schluss",
+      "text": "Im freien Labor kannst du jetzt weitere Stoffe mit Rotkohlsaft testen und neutralisieren.",
+      "tip": "Weiter geht es im freien Labor."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was können Säuren? Mehrere Antworten sind richtig.",
+      "options": [
+        "unedle Metalle auflösen",
+        "Kalk auflösen",
+        "Gold auflösen",
+        "Rotkohlsaft grün färben"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Gold ist edel, und Säuren färben Rotkohlsaft rot."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Säure und Lauge heben sich gegenseitig auf.",
+      "answer": true,
+      "explanation": "Das ist die Neutralisation."
+    }
+  ]
+}

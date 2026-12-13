@@ -1,0 +1,77 @@
+{
+  "areaId": "saeuren-laugen",
+  "lessons": [
+    {
+      "id": "sauer-und-basisch",
+      "title": "Sauer und basisch",
+      "topic": "Acids and bases in everyday life (lemon, vinegar, cola; soap, cleaners); both can be corrosive; never taste or touch in the lab.",
+      "goals": [
+        "Du kannst Säuren und Laugen aus dem Alltag nennen.",
+        "Du kannst erklären, warum Säuren und Laugen gefährlich sein können."
+      ]
+    },
+    {
+      "id": "anzeiger",
+      "title": "Anzeiger",
+      "topic": "Indicators show acids and bases by colour: red cabbage juice turns red in acids and green in bases; testing vinegar, lemon juice, hydrochloric acid, sodium hydroxide and lime water in the lab.",
+      "goals": [
+        "Du kannst mit Rotkohlsaft prüfen, ob ein Stoff sauer oder basisch ist.",
+        "Du kannst erklären, was ein Anzeiger ist."
+      ]
+    },
+    {
+      "id": "ph-wert",
+      "title": "Der pH-Wert",
+      "topic": "The pH scale from 0 to 14: below 7 acidic, 7 neutral, above 7 basic; examples from everyday life; the universal indicator shows the value by colour.",
+      "goals": [
+        "Du kannst den pH-Wert von sauren, neutralen und basischen Lösungen einordnen.",
+        "Du kannst Alltagsstoffe auf der pH-Skala zuordnen."
+      ]
+    },
+    {
+      "id": "neutralisation",
+      "title": "Neutralisation",
+      "topic": "Acid and base cancel each other out: salt water and warmth; hydrochloric acid, sulfuric acid and vinegar with sodium hydroxide; balancing the equations.",
+      "goals": [
+        "Du kannst erklären, was bei einer Neutralisation entsteht.",
+        "Du kannst eine Neutralisation im Labor durchführen.",
+        "Du kannst Neutralisationsgleichungen ausgleichen."
+      ]
+    },
+    {
+      "id": "saeuren-und-metalle",
+      "title": "Säuren und Metalle",
+      "topic": "Acids dissolve many metals and release hydrogen (zinc, magnesium, aluminium, iron); copper and gold resist; why acids are not stored in metal cans.",
+      "goals": [
+        "Du kannst beschreiben, was entsteht, wenn eine Säure ein Metall löst.",
+        "Du kannst unedle und edle Metalle unterscheiden."
+      ]
+    },
+    {
+      "id": "saeuren-und-kalk",
+      "title": "Säuren und Kalk",
+      "topic": "Acids dissolve lime and baking soda with fizzing carbon dioxide: descaling a kettle, baking powder, lime water test; acids harm tooth enamel.",
+      "goals": [
+        "Du kannst erklären, warum Säure Kalk auflöst.",
+        "Du kannst das Gas beim Entkalken nachweisen."
+      ]
+    },
+    {
+      "id": "laugen-entstehen",
+      "title": "Wie Laugen entstehen",
+      "topic": "Bases form when alkali metals or calcium react with water and when quicklime is slaked; bases feel soapy and are corrosive.",
+      "goals": [
+        "Du kannst erklären, wie aus Metallen und Wasser Laugen entstehen.",
+        "Du kannst Laugen und ihre Gefahren nennen."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Säuren und Laugen",
+      "topic": "Mixed recap: indicators, pH, neutralisation, acids with metals and lime, bases.",
+      "goals": [
+        "Du kannst das Gelernte über Säuren und Laugen verbinden und anwenden."
+      ]
+    }
+  ]
+}

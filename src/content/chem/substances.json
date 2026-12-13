@@ -86,6 +86,7 @@
 {"id": "permanganatloesung", "name": "Kaliumpermanganat-Lösung", "formula": "KMnO4", "state": "solution", "look": {"kind": "bottle", "color": "V"}},
 {"id": "cobaltchlorid", "name": "Cobaltchlorid-Papier", "formula": "CoCl2", "state": "solid", "look": {"kind": "powder", "color": "B"}},
 {"id": "cobaltchlorid-feucht", "name": "Cobaltchlorid-Papier (feucht)", "formula": "CoCl2", "state": "solid", "look": {"kind": "powder", "color": "p"}},
+{"id": "zitronensaft", "name": "Zitronensaft", "formula": "C6H8O7", "state": "solution", "look": {"kind": "bottle", "color": "Y"}},
 {"id": "rotkohlsaft", "name": "Rotkohlsaft", "state": "solution", "look": {"kind": "bottle", "color": "v"}},
 {"id": "rotkohl-sauer", "name": "Rotkohlsaft mit Säure", "state": "solution", "look": {"kind": "bottle", "color": "R"}},
 {"id": "rotkohl-basisch", "name": "Rotkohlsaft mit Lauge", "state": "solution", "look": {"kind": "bottle", "color": "G"}},

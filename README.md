@@ -13,7 +13,7 @@ Gelernt wird in **Gebieten** (z. B. „Laborführerschein“, „Moleküle bauen
 **Fair:** keine Käufe, keine Währung, keine Tageslimits, keine Wartezeiten, keine Serien. Herzen gelten nur in einer Lektion und füllen sich durchs Lernen wieder auf. Alles läuft lokal im Browser, ohne Konto und ohne Server.
 
 ## Stand
-Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export, dazu die eigene Pixel-Grafik (Labor-Karte, Forscherfigur, Navigations-Icons, Abzeichen „Laborführerschein“). Mit M2 kamen die Chemie-Daten (alle 118 Elemente, 92 Stoffe, 56 Reaktionen) und die drei interaktiven Aufgabentypen dazu: Molekül bauen, Laborbank und Gleichungs-Waage, jeweils mit Coach-Schritten, die die Bedienung erklären. Zum Ausprobieren gibt es die Beispiellektion „Erste Experimente“ im Laborführerschein. Mit M3 öffnet sich nach dem Laborführerschein das **freie Labor**: Stoffe aus den Lektionen frei kombinieren; was neu entsteht, kommt ins Regal und ins **Reaktionsbuch** (mit kostenlosen Tipps für noch Unentdecktes). Das **Periodensystem** zeigt alle 118 Elemente und füllt sich mit den Elementen aus deinen Stoffen. Für Entdeckungen gibt es Erfolge. Mit M4 sind die ersten vier Gebiete fertig (32 Lektionen):
+Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgaben, Herzen, Level, Abzeichen, Erfolge, Spielstand-Export, dazu die eigene Pixel-Grafik (Labor-Karte, Forscherfigur, Navigations-Icons, Abzeichen „Laborführerschein“). Mit M2 kamen die Chemie-Daten (alle 118 Elemente, 93 Stoffe, 59 Reaktionen) und die drei interaktiven Aufgabentypen dazu: Molekül bauen, Laborbank und Gleichungs-Waage, jeweils mit Coach-Schritten, die die Bedienung erklären. Zum Ausprobieren gibt es die Beispiellektion „Erste Experimente“ im Laborführerschein. Mit M3 öffnet sich nach dem Laborführerschein das **freie Labor**: Stoffe aus den Lektionen frei kombinieren; was neu entsteht, kommt ins Regal und ins **Reaktionsbuch** (mit kostenlosen Tipps für noch Unentdecktes). Das **Periodensystem** zeigt alle 118 Elemente und füllt sich mit den Elementen aus deinen Stoffen. Für Entdeckungen gibt es Erfolge. Mit M4 sind die ersten vier Gebiete fertig (32 Lektionen), danach kam „Säuren und Laugen“ dazu (insgesamt 40 Lektionen):
 
 | Gebiet | Alter | Öffnet nach | Inhalt |
 |---|---|---|---|
@@ -21,6 +21,7 @@ Das Grundgerüst steht (M1): Gebiete, Karte, Lektionen mit Lernkarten und Aufgab
 | Stoffe und Teilchen | 10–12 | Laborführerschein | Eigenschaften, Zustände, Teilchenmodell, Lösen, Gemische, Trennen |
 | Moleküle bauen | 10–14 | Laborführerschein | Strichformeln, Kohlenstoff-Ketten, Ethanol und Isomere, Doppel- und Dreifachbindungen |
 | Feuer und Verbrennung | 11–14 | Stoffe und Teilchen | Feuerdreieck, Sauerstoff, Brennstoffe, Oxide, Gleichungen ausgleichen, Löschen |
+| Säuren und Laugen | 11–14 | Stoffe und Teilchen | Anzeiger, pH-Wert, Neutralisation, Säuren mit Metallen und Kalk, wie Laugen entstehen |
 
 Die Meilensteine stehen in `plans/`, die Entwürfe in `plans/mockups.png`.
 

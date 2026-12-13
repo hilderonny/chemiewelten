@@ -1,0 +1,131 @@
+{
+  "id": "sauer-und-basisch",
+  "title": "Sauer und basisch",
+  "intro": "Du lernst Säuren und Laugen aus dem Alltag und aus dem Labor kennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Säuren",
+      "text": "Zitronensaft, Essig und Cola schmecken sauer. Sie enthalten Säuren. Lebensmittel darfst du probieren – Stoffe im Labor nie.\n\nIm Labor gibt es viel stärkere Säuren, zum Beispiel Salzsäure und Schwefelsäure. Sie sind ätzend.",
+      "tip": "Säuren schmecken sauer – im Labor wird nie probiert."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was enthält eine Säure? Mehrere Antworten sind richtig.",
+      "options": [
+        "Zitronensaft",
+        "Essig",
+        "reines Wasser",
+        "Zucker"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zitronensaft und Essig schmecken sauer, weil sie Säuren enthalten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Salzsäure darfst du probieren, weil Zitronensaft auch sauer ist.",
+      "answer": false,
+      "explanation": "Salzsäure ist ätzend. Im Labor wird nie probiert."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Laugen",
+      "text": "Laugen sind die Gegenspieler der Säuren. Seifenwasser und Rohrreiniger sind Laugen, im Labor zum Beispiel Natronlauge. Laugen fühlen sich seifig an und sind oft ätzend.\n\nSaure Lösungen nennt man sauer, Laugen basisch. Reines Wasser ist keins von beiden: neutral.",
+      "tip": "sauer – neutral – basisch"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wo steckt eine Lauge?",
+      "options": [
+        "im Rohrreiniger",
+        "im Zitronensaft",
+        "im Essig"
+      ],
+      "answer": 0,
+      "explanation": "Rohrreiniger ist eine starke Lauge."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Sauer, neutral oder basisch?",
+      "pairs": [
+        {
+          "left": "Zitronensaft",
+          "right": "sauer"
+        },
+        {
+          "left": "reines Wasser",
+          "right": "neutral"
+        },
+        {
+          "left": "Seifenwasser",
+          "right": "basisch"
+        }
+      ],
+      "explanation": "Säuren sind sauer, Laugen basisch, reines Wasser ist neutral."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ätzend",
+      "text": "Starke Säuren und Laugen greifen Haut, Augen und sogar Metalle an. Auf ihren Flaschen steht ein Warnzeichen für „ätzend“.\n\nDarum trägst du Schutzbrille und Handschuhe. Spritzt etwas auf die Haut, spülst du sofort mit viel Wasser und sagst Bescheid.",
+      "tip": "Ätzend: Schutzbrille, Handschuhe, viel Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib ein Stück Zink in Salzsäure. Was passiert?",
+      "shelf": [
+        "zink",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Es sprudelt, das Zink löst sich.",
+            "Nichts passiert.",
+            "Es wird blau."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Die Säure greift das Metall an. Dabei sprudelt Wasserstoff."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Säuren und Laugen können ___ sein. Darum trägst du eine ___.",
+      "answers": [
+        "ätzend",
+        "Schutzbrille"
+      ],
+      "distractors": [
+        "süß",
+        "Mütze"
+      ],
+      "explanation": "Ätzende Stoffe schaden Augen und Haut."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Lauge spritzt auf deine Hand. Was tust du?",
+      "options": [
+        "Mit viel Wasser abspülen und Bescheid sagen",
+        "Abwischen und weitermachen",
+        "Mit Essig einreiben"
+      ],
+      "answer": 0,
+      "explanation": "Viel Wasser verdünnt die Lauge. Ein Erwachsener hilft weiter."
+    }
+  ]
+}
