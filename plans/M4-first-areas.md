@@ -22,6 +22,6 @@
 3. README (areas list), `CLAUDE.md` status, `docs/architecture.md` Progress.
 
 ## 3. Acceptance
-- [ ] Tests, validate, build green
-- [ ] All four areas playable start to finish at 360 px; a new player gets through `labor` without outside help
+- [x] Tests, validate, build green
+- [x] All four areas playable start to finish at 360 px; a new player gets through `labor` without outside help
 - [ ] Owner review done per area

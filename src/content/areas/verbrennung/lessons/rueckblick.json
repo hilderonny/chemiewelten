@@ -1,0 +1,142 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Feuer und Verbrennung",
+  "intro": "Du wiederholst alles aus dem Gebiet Feuer und Verbrennung.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Feuer und Oxide",
+      "text": "Ein Feuer braucht Brennstoff, Sauerstoff und Wärme. Beim Verbrennen verbindet sich ein Stoff mit Sauerstoff zu einem Oxid.\n\nMetalloxide sind fest, Nichtmetalloxide oft Gase.",
+      "tip": "Verbrennen = Reaktion mit Sauerstoff."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Bring Schwefel zum Brennen.",
+      "shelf": [
+        "schwefel",
+        "sauerstoff",
+        "stickstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "schwefel-verbrennt"
+        ]
+      },
+      "explanation": "Schwefel brennt nur mit Sauerstoff, nicht mit Stickstoff."
+    },
+    {
+      "id": "e2",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Phosphor aus.",
+      "reaction": "phosphor-verbrennt",
+      "explanation": "4 P + 5 O₂ → P₄O₁₀: je 4 P und 10 O."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was nimmt eine Löschdecke dem Feuer weg?",
+      "options": [
+        "den Sauerstoff",
+        "den Brennstoff",
+        "die Wärme"
+      ],
+      "answer": 0,
+      "explanation": "Unter der Decke kommt kein Sauerstoff mehr an das Feuer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Brennstoffe und Nachweise",
+      "text": "Brennstoffe mit Kohlenstoff und Wasserstoff verbrennen zu Kohlenstoffdioxid und Wasser. Kalkwasser macht das Kohlenstoffdioxid sichtbar.",
+      "tip": "Kalkwasser trüb: Kohlenstoffdioxid."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Verbrenne Ethanol und weise das Kohlenstoffdioxid nach.",
+      "shelf": [
+        "ethanol",
+        "sauerstoff",
+        "kalkwasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Ethanol verbrennt zu Kohlenstoffdioxid, das Kalkwasser trüb macht."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Kupfer mit Sauerstoff aus.",
+      "reaction": "kupfer-oxidiert",
+      "explanation": "2 Cu + O₂ → 2 CuO."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Verbrenne Methan. Was entsteht?",
+      "shelf": [
+        "methan",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Kohlenstoffdioxid und Wasser",
+            "nur Wasser",
+            "Schwefeldioxid"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Aus C wird Kohlenstoffdioxid, aus H wird Wasser."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Sicherheit",
+      "text": "Fettbrand: Deckel drauf, nie Wasser. Bei einem Brand: raus, Tür zu, 112 anrufen.",
+      "tip": "Erst in Sicherheit bringen, dann 112."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Einen Fettbrand löscht man, indem man einen Deckel auf die Pfanne legt.",
+      "answer": true,
+      "explanation": "Der Deckel nimmt dem Feuer den Sauerstoff."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Was entsteht beim Verbrennen?",
+      "pairs": [
+        {
+          "left": "Magnesium",
+          "right": "weißes Pulver"
+        },
+        {
+          "left": "Schwefel",
+          "right": "stechendes Gas"
+        },
+        {
+          "left": "Methan",
+          "right": "Kohlenstoffdioxid und Wasser"
+        }
+      ],
+      "explanation": "Je nach Stoff entstehen feste Oxide, Gase oder Wasser."
+    }
+  ]
+}

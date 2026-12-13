@@ -1,0 +1,162 @@
+{
+  "id": "metalle-verbrennen",
+  "title": "Metalle verbrennen",
+  "intro": "Du lernst, dass auch Metalle verbrennen und dabei Oxide entstehen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Oxide",
+      "text": "Verbindet sich ein Stoff mit Sauerstoff, entsteht ein Oxid.\n\nMagnesium verbrennt mit grellweißem Licht zu weißem Magnesiumoxid. Das Licht ist so hell, dass es den Augen schadet – den Versuch gibt es nur hier im Spiel.",
+      "tip": "Stoff + Sauerstoff → Oxid."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Magnesium.",
+      "shelf": [
+        "magnesium",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "magnesium-verbrennt"
+        ]
+      },
+      "explanation": "Magnesium verbindet sich mit Sauerstoff zu Magnesiumoxid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie heißt der weiße Stoff, der beim Verbrennen von Magnesium entsteht?",
+      "options": [
+        "Magnesiumoxid",
+        "Magnesiumdampf",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Magnesium + Sauerstoff → Magnesiumoxid."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eisenwolle und Nagel",
+      "text": "Ein dicker Eisennagel brennt nicht. Feine Eisenwolle dagegen verbrennt sprühend zu schwarzem Eisenoxid.\n\nDer Grund: Die feinen Fäden haben eine riesige Oberfläche. Überall kommt Sauerstoff heran.",
+      "tip": "Fein verteilt brennt besser."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Bring Eisenwolle zum Brennen.",
+      "shelf": [
+        "eisen",
+        "sauerstoff",
+        "kupfer"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "eisenwolle-verbrennt"
+        ]
+      },
+      "explanation": "Eisenwolle verbrennt sprühend zu Eisenoxid."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ein dicker Eisennagel brennt genauso leicht wie Eisenwolle.",
+      "answer": false,
+      "explanation": "Der Nagel hat eine viel kleinere Oberfläche. An sein Inneres kommt kein Sauerstoff."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kupfer wird schwarz",
+      "text": "Kupfer brennt nicht mit Flamme. In großer Hitze bildet sich aber schwarzes Kupferoxid auf seiner Oberfläche.\n\nAuch das ist eine Reaktion mit Sauerstoff.",
+      "tip": "Auch Kupferoxid ist ein Oxid."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass Kupfer schwarz werden.",
+      "shelf": [
+        "kupfer",
+        "sauerstoff",
+        "magnesium"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupfer-oxidiert"
+        ]
+      },
+      "explanation": "Kupfer und Sauerstoff bilden in großer Hitze Kupferoxid."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welches Oxid entsteht?",
+      "pairs": [
+        {
+          "left": "Magnesium",
+          "right": "Magnesiumoxid"
+        },
+        {
+          "left": "Kupfer",
+          "right": "Kupferoxid"
+        },
+        {
+          "left": "Eisen",
+          "right": "Eisenoxid"
+        }
+      ],
+      "explanation": "Metall + Sauerstoff ergibt das Oxid des Metalls."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Rost",
+      "text": "Eisen rostet, wenn Wasser und Sauerstoff lange auf es einwirken. Rost ist auch eine Verbindung mit Sauerstoff – nur sehr langsam, ganz ohne Flamme.\n\nIm Labor geht es schneller.",
+      "tip": "Rosten ist eine langsame Reaktion mit Sauerstoff."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Lass Eisen rosten.",
+      "shelf": [
+        "eisen",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "eisen-rostet"
+        ]
+      },
+      "explanation": "Eisen, Sauerstoff und Wasser bilden Rost."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Verbindet sich ein Stoff mit Sauerstoff, entsteht ein ___. Eisenwolle hat eine große ___.",
+      "answers": [
+        "Oxid",
+        "Oberfläche"
+      ],
+      "distractors": [
+        "Salz",
+        "Farbe"
+      ],
+      "explanation": "Oxide entstehen mit Sauerstoff, und viel Oberfläche lässt viel Sauerstoff heran."
+    }
+  ]
+}

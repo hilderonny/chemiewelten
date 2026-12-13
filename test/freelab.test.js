@@ -9,8 +9,8 @@ import { chemData, elements, reactions, chains, formulaOf } from '../src/content
 import { REACTION_KINDS, LAB_TOOLS } from '../src/content/schema.js'
 import { achievements } from '../src/content/achievements.js'
 import { migrateSave, freshSave, useGameStore, SAVE_VERSION } from '../src/stores/game.js'
-import { lessonLab } from '../src/content/index.js'
-import { checkChemData } from '../src/content/chem-checks.js'
+import { lessonLab, getArea, areas } from '../src/content/index.js'
+import { checkChemData, reachable } from '../src/content/chem-checks.js'
 
 const r = (id, kind, reactants, products) => ({ id, kind, reactants, products })
 const rx = [r('a', 'burning', ['x'], ['y']), r('b', 'redox', ['y'], ['z', 'x']), r('c', 'redox', ['q'], ['w'])]
@@ -120,5 +120,21 @@ describe('periodic table data', () => {
   it('every discoverable element occurs in a substance', () => {
     const syms = new Set(chemData.substances.flatMap((s) => (s.formula ? s.formula.match(/[A-Z][a-z]?/g) : [])))
     for (const e of elements.filter((x) => x.discoverable)) expect(syms.has(e.symbol), e.symbol).toBe(true)
+  })
+})
+
+describe('free lab after the areas (M4 content)', () => {
+  const after = (areaIds) => {
+    const completed = {}
+    for (const a of areaIds) for (const l of getArea(a).lessons) completed[`${a}/${l}`] = { stars: 3 }
+    const lab = completedLab(completed, lessonLab)
+    return reachable(lab.substances, lab.tools, reactions)
+  }
+  it('offers at least 15 reactions after labor and one subject area', () => {
+    for (const second of ['stoffe', 'molekuele']) expect(after(['labor', second]).reactions.size).toBeGreaterThanOrEqual(15)
+  })
+  it('makes every chain discoverable once all areas are done', () => {
+    const r = after(areas.map((a) => a.id))
+    for (const c of chains) for (const id of c.reactions) expect(r.reactions.has(id), `${c.id}: ${id}`).toBe(true)
   })
 })

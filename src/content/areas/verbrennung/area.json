@@ -1,0 +1,25 @@
+{
+  "id": "verbrennung",
+  "title": "Feuer und Verbrennung",
+  "description": "Was ein Feuer braucht, was beim Verbrennen entsteht und wie man Feuer löscht – mit Reaktionsgleichungen zum Ausgleichen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "stoffe"
+    ]
+  },
+  "lessons": [
+    "das-feuerdreieck",
+    "sauerstoff",
+    "brennstoffe",
+    "metalle-verbrennen",
+    "nichtmetalle-verbrennen",
+    "gleichungen",
+    "feuer-loeschen",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-verbrennung"
+}

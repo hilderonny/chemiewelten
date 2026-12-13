@@ -1,0 +1,136 @@
+{
+  "id": "sauerstoff",
+  "title": "Sauerstoff nährt das Feuer",
+  "intro": "Du lernst, warum Feuer in Sauerstoff besonders hell brennt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sauerstoff in der Luft",
+      "text": "Etwa ein Fünftel der Luft ist Sauerstoff. Den größten Teil bildet Stickstoff.\n\nIn reinem Sauerstoff brennen Stoffe viel heller und heftiger als in Luft.",
+      "tip": "Luft: etwa ein Fünftel Sauerstoff."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viel der Luft ist Sauerstoff?",
+      "options": [
+        "etwa ein Fünftel",
+        "etwa die Hälfte",
+        "fast alles"
+      ],
+      "answer": 0,
+      "explanation": "Etwa ein Fünftel ist Sauerstoff, fast vier Fünftel Stickstoff."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Glimmspanprobe",
+      "text": "Ein Holzspan glimmt nur noch, er brennt nicht. Hältst du ihn in reinen Sauerstoff, flammt er hell auf.\n\nSo weist man Sauerstoff nach. Das heißt Glimmspanprobe.",
+      "tip": "Glimmspan flammt auf: Sauerstoff!"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein glimmender Holzspan flammt in reinem Sauerstoff hell auf.",
+      "answer": true,
+      "explanation": "Mehr Sauerstoff lässt die Glut wieder brennen."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Stell Sauerstoff her.",
+      "shelf": [
+        "wasserstoffperoxid",
+        "braunstein"
+      ],
+      "tools": [
+        "catalyst"
+      ],
+      "goal": {
+        "reaction": [
+          "wasserstoffperoxid-zerfall"
+        ]
+      },
+      "explanation": "Braunstein lässt Wasserstoffperoxid in Wasser und Sauerstoff zerfallen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kohle im Sauerstoff",
+      "text": "Mit dem Sauerstoff aus dem Wasserstoffperoxid kannst du Holzkohle verbrennen.\n\nZuerst stellst du den Sauerstoff her, dann gibst du die Kohle dazu und machst große Hitze.",
+      "tip": "Erst Sauerstoff machen, dann verbrennen."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Stell Sauerstoff her und bring damit Holzkohle zum Glühen.",
+      "shelf": [
+        "wasserstoffperoxid",
+        "braunstein",
+        "kohle"
+      ],
+      "tools": [
+        "catalyst",
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kohle-verbrennt"
+        ]
+      },
+      "explanation": "Der Sauerstoff aus dem Wasserstoffperoxid nährt das Feuer der Holzkohle."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Luft besteht zu etwa einem ___ aus Sauerstoff. Den größten Teil bildet ___.",
+      "answers": [
+        "Fünftel",
+        "Stickstoff"
+      ],
+      "distractors": [
+        "Drittel",
+        "Wasserstoff"
+      ],
+      "explanation": "Sauerstoff ein Fünftel, Stickstoff fast vier Fünftel."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Auch du verbrennst",
+      "text": "Auch dein Körper braucht Sauerstoff. Er verbrennt damit langsam die Nahrung – ganz ohne Flamme.\n\nDabei entsteht Kohlenstoffdioxid. Darum atmest du mehr Kohlenstoffdioxid aus, als du einatmest.",
+      "tip": "Ausatemluft enthält mehr Kohlenstoffdioxid."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Gas atmest du mehr aus, als du einatmest?",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Sauerstoff",
+        "Stickstoff"
+      ],
+      "answer": 0,
+      "explanation": "Dein Körper verbrennt Nahrung mit Sauerstoff zu Kohlenstoffdioxid."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Weise das Gas nach, das du ausatmest.",
+      "shelf": [
+        "kalkwasser",
+        "kohlenstoffdioxid",
+        "sauerstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Kohlenstoffdioxid macht Kalkwasser trüb."
+    }
+  ]
+}

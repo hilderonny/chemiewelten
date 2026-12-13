@@ -7,7 +7,7 @@
 | M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | ✔ | `plans/M1b-art.md` |
 | M2 Chemistry data, interactive exercises (`build`, `lab`, `balance`), coach tutorials | ✔ | `plans/M2-lab-exercises.md` |
 | M3 Free lab (combine to discover), reaction book, periodic table | ✔ | `plans/M3-sandbox-and-elements.md` |
-| M4 First areas (content) | planned | `plans/M4-first-areas.md` |
+| M4 First areas (content): `labor` (9 lessons), `stoffe` (7), `molekuele` (8), `verbrennung` (8) | ✔ | `plans/M4-first-areas.md` |
 
 ## Origin
 The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 2026) and is now independent: no shared package, no references back. Changes in one project are not carried over automatically.

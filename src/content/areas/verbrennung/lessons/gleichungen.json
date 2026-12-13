@@ -1,0 +1,114 @@
+{
+  "id": "gleichungen",
+  "title": "Verbrennungen ausgleichen",
+  "intro": "Du lernst, Verbrennungsgleichungen Schritt für Schritt auszugleichen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine feste Reihenfolge",
+      "text": "Bei Verbrennungen gleichst du in dieser Reihenfolge aus: erst die C-Atome, dann die H-Atome, zum Schluss die O-Atome.\n\nBei Methan: 1 C ergibt 1 CO₂. 4 H ergeben 2 H₂O. Rechts stehen jetzt 4 O, also braucht es links 2 O₂.",
+      "code": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "tip": "Erst C, dann H, dann O."
+    },
+    {
+      "id": "e1",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Methan aus.",
+      "reaction": "methan-verbrennt",
+      "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O: je 1 C, 4 H und 4 O."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge gleichst du eine Verbrennung aus?",
+      "items": [
+        "C-Atome ausgleichen",
+        "H-Atome ausgleichen",
+        "O-Atome ausgleichen",
+        "Alles noch einmal nachzählen"
+      ],
+      "explanation": "Sauerstoff kommt zuletzt, weil er auf beiden Seiten in mehreren Stoffen steckt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Metalle",
+      "text": "Ein O₂ bringt zwei O-Atome mit. Jedes Magnesium-Atom braucht aber nur eines.\n\nDarum verbrennen zwei Magnesium-Atome mit einem O₂ zu zwei MgO: 2 Mg + O₂ → 2 MgO.",
+      "tip": "Ein O₂ reicht für zwei Mg."
+    },
+    {
+      "id": "e3",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Magnesium aus.",
+      "reaction": "magnesium-verbrennt",
+      "explanation": "2 Mg + O₂ → 2 MgO."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum steht vor MgO eine 2?",
+      "options": [
+        "Ein O₂ bringt zwei O-Atome mit.",
+        "Magnesium ist schwer.",
+        "MgO ist ein Gas."
+      ],
+      "answer": 0,
+      "explanation": "Zwei O-Atome reichen für zwei MgO."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mehr Atome",
+      "text": "Eisenwolle bildet Fe₃O₄: Drei Fe-Atome brauchen vier O-Atome, also zwei O₂.\n\nBei Ethanol zählt auch das O im Brennstoff mit: C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O. Rechts stehen 7 O, links 1 + 6.",
+      "tip": "Auch das O im Brennstoff zählt."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Eisenwolle aus.",
+      "reaction": "eisenwolle-verbrennt",
+      "explanation": "3 Fe + 2 O₂ → Fe₃O₄."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Ethanol aus.",
+      "reaction": "ethanol-verbrennt",
+      "explanation": "C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O: links 1 + 6 = 7 O, rechts 4 + 3 = 7 O."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie viele O-Atome stehen in 2 CO₂ + 3 H₂O?",
+      "options": [
+        "7",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "2 CO₂ haben 4 O, 3 H₂O haben 3 O: zusammen 7."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wenn es nicht aufgeht",
+      "text": "Bei Ethan entstehen 2 CO₂ und 3 H₂O, rechts also 7 O. Mit O₂ bekommst du aber immer eine gerade Zahl.\n\nDann verdoppelst du alles: 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.",
+      "tip": "Geht O nicht auf: alles verdoppeln."
+    },
+    {
+      "id": "e8",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Ethan aus.",
+      "reaction": "ethan-verbrennt",
+      "explanation": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O: je 4 C, 12 H und 14 O."
+    },
+    {
+      "id": "e9",
+      "type": "truefalse",
+      "statement": "Geht die Zahl der O-Atome nicht auf, kannst du alle Zahlen verdoppeln.",
+      "answer": true,
+      "explanation": "Verdoppeln ändert nichts am Verhältnis, macht die O-Zahl aber gerade."
+    }
+  ]
+}

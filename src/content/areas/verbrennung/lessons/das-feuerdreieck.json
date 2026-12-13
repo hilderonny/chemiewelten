@@ -1,0 +1,156 @@
+{
+  "id": "das-feuerdreieck",
+  "title": "Das Feuerdreieck",
+  "intro": "Du lernst, welche drei Dinge ein Feuer zum Brennen braucht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Drei Seiten",
+      "text": "Ein Feuer braucht drei Dinge: einen Brennstoff, Sauerstoff und Wärme. Man zeichnet sie als Dreieck, das Feuerdreieck.\n\nBrennstoffe sind zum Beispiel Holz, Kohle oder Erdgas. Den Sauerstoff liefert die Luft, die Wärme ein Streichholz.",
+      "tip": "Feuer = Brennstoff + Sauerstoff + Wärme."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was braucht ein Feuer? Mehrere Antworten sind richtig.",
+      "options": [
+        "Brennstoff",
+        "Sauerstoff",
+        "Wärme",
+        "Wasser",
+        "Stickstoff"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Das sind die drei Seiten des Feuerdreiecks."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Bring Methan zum Brennen.",
+      "shelf": [
+        "methan",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "methan-verbrennt"
+        ]
+      },
+      "explanation": "Brennstoff, Sauerstoff und Wärme sind da – also brennt es."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fehlt eine Seite",
+      "text": "Fehlt eine Seite des Dreiecks, brennt nichts. Ohne Sauerstoff kein Feuer, ohne Wärme auch nicht.\n\nStickstoff aus der Luft hilft dem Feuer nicht. Methan ist leicht entzündlich – den Versuch gibt es nur hier im Spiel.",
+      "tip": "Ohne eine Seite brennt nichts."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Erhitze Methan mit Stickstoff statt Sauerstoff. Was passiert?",
+      "shelf": [
+        "methan",
+        "stickstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es brennt.",
+            "Es knallt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Sauerstoff fehlt eine Seite des Feuerdreiecks."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ein Feuer brennt auch ohne Sauerstoff, wenn es nur heiß genug ist.",
+      "answer": false,
+      "explanation": "Ohne Sauerstoff brennt nichts, egal wie heiß es ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Zündtemperatur",
+      "text": "Jeder Brennstoff fängt erst bei einer bestimmten Hitze an zu brennen: der Zündtemperatur. Papier zündet schnell, Holzkohle braucht viel mehr Wärme.\n\nOhne Wärme passiert selbst mit Brennstoff und Sauerstoff nichts.",
+      "tip": "Erst ab der Zündtemperatur brennt es."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib Methan und Sauerstoff zusammen, aber lass den Brenner aus. Was passiert?",
+      "shelf": [
+        "methan",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es brennt von selbst.",
+            "Es wird kalt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Wärme wird die Zündtemperatur nicht erreicht."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Holzkohle hat eine hohe Zündtemperatur. Bring sie trotzdem zum Glühen.",
+      "shelf": [
+        "kohle",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kohle-verbrennt"
+        ]
+      },
+      "explanation": "Mit großer Hitze erreicht die Holzkohle ihre Zündtemperatur."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was liefert welche Seite des Feuerdreiecks?",
+      "pairs": [
+        {
+          "left": "Brennstoff",
+          "right": "Methan oder Holz"
+        },
+        {
+          "left": "Sauerstoff",
+          "right": "die Luft"
+        },
+        {
+          "left": "Wärme",
+          "right": "ein Streichholz"
+        }
+      ],
+      "explanation": "Alle drei zusammen ergeben ein Feuer."
+    }
+  ]
+}

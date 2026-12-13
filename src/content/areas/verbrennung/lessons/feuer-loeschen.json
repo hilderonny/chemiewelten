@@ -1,0 +1,167 @@
+{
+  "id": "feuer-loeschen",
+  "title": "Feuer löschen",
+  "intro": "Du lernst, wie man Feuer löscht und was du im Brandfall tust.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Seite wegnehmen",
+      "text": "Löschen heißt: eine Seite des Feuerdreiecks wegnehmen.\n\nWasser kühlt das Feuer unter die Zündtemperatur. Eine Löschdecke nimmt ihm den Sauerstoff. Drehst du den Gashahn zu, fehlt der Brennstoff.",
+      "tip": "Löschen = eine Seite wegnehmen."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was nimmt welches Löschmittel weg?",
+      "pairs": [
+        {
+          "left": "Wasser",
+          "right": "die Wärme"
+        },
+        {
+          "left": "Löschdecke",
+          "right": "den Sauerstoff"
+        },
+        {
+          "left": "Gashahn zudrehen",
+          "right": "den Brennstoff"
+        }
+      ],
+      "explanation": "Jedes Löschmittel nimmt eine andere Seite des Dreiecks weg."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kohlenstoffdioxid erstickt",
+      "text": "Kohlenstoffdioxid nährt kein Feuer. Es ist schwerer als Luft und drängt den Sauerstoff weg.\n\nDarum steckt es in manchen Feuerlöschern.",
+      "tip": "Kohlenstoffdioxid erstickt Flammen."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Erhitze Methan mit Kohlenstoffdioxid statt Sauerstoff. Brennt es?",
+      "shelf": [
+        "methan",
+        "kohlenstoffdioxid",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, es brennt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kohlenstoffdioxid liefert keinen Sauerstoff. Das Feuer kann nicht brennen."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Erhitze Holzkohle mit Kohlenstoffdioxid. Was passiert?",
+      "shelf": [
+        "kohle",
+        "kohlenstoffdioxid"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Die Kohle glüht.",
+            "Es knallt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Sauerstoff glüht auch die Kohle nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nie Wasser auf brennendes Fett",
+      "text": "Brennt Fett in der Pfanne, ist Wasser gefährlich. Es verdampft im heißen Fett schlagartig und schleudert brennendes Fett heraus.\n\nRichtig: Deckel drauf. So fehlt der Sauerstoff. Das macht ein Erwachsener.",
+      "tip": "Fettbrand: Deckel drauf, nie Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Fett in der Pfanne brennt. Was ist richtig?",
+      "options": [
+        "Einen Deckel drauflegen",
+        "Wasser draufgießen",
+        "Kräftig pusten"
+      ],
+      "answer": 0,
+      "explanation": "Der Deckel nimmt dem Feuer den Sauerstoff."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Brennendes Fett löscht man mit Wasser.",
+      "answer": false,
+      "explanation": "Wasser lässt das brennende Fett herausspritzen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wenn es brennt",
+      "text": "Brennt es, bringst du dich zuerst in Sicherheit: Raum verlassen, Tür schließen, andere warnen.\n\nDann rufst du die Feuerwehr unter 112 an. Sachen holst du nie zurück.",
+      "tip": "Raus, Tür zu, 112 anrufen."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was tust du, wenn es brennt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Den Raum verlassen und die Tür schließen",
+        "Die Feuerwehr unter 112 rufen",
+        "Schnell noch Sachen holen",
+        "Mich im Zimmer verstecken"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Deine Sicherheit geht vor. Die Feuerwehr kümmert sich um das Feuer."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welche Nummer wählst du in Deutschland, wenn es brennt?",
+      "answers": [
+        "112"
+      ],
+      "explanation": "Die 112 erreicht die Feuerwehr."
+    },
+    {
+      "id": "e8",
+      "type": "lab",
+      "prompt": "Erhitze Holzkohle in Stickstoff. Was passiert?",
+      "shelf": [
+        "kohle",
+        "stickstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Die Kohle glüht."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Stickstoff nährt kein Feuer. Ohne Sauerstoff fehlt eine Seite des Dreiecks."
+    }
+  ]
+}

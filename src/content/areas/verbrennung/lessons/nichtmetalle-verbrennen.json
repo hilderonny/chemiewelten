@@ -1,0 +1,160 @@
+{
+  "id": "nichtmetalle-verbrennen",
+  "title": "Nichtmetalle verbrennen",
+  "intro": "Du lernst, welche Oxide beim Verbrennen von Nichtmetallen entstehen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Schwefel brennt blau",
+      "text": "Schwefel ist ein gelbes Nichtmetall. Er brennt mit kleiner blauer Flamme.\n\nDabei entsteht Schwefeldioxid, ein stechend riechendes, giftiges Gas. Darum gibt es den Versuch nur hier im Spiel.",
+      "tip": "Schwefel + Sauerstoff → Schwefeldioxid."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Schwefel.",
+      "shelf": [
+        "schwefel",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "schwefel-verbrennt"
+        ]
+      },
+      "explanation": "Schwefel verbrennt zu Schwefeldioxid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Gas entsteht beim Verbrennen von Schwefel?",
+      "options": [
+        "Schwefeldioxid",
+        "Sauerstoff",
+        "Wasserdampf"
+      ],
+      "answer": 0,
+      "explanation": "Schwefel und Sauerstoff bilden Schwefeldioxid."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Phosphor raucht",
+      "text": "Roter Phosphor steckt in der Reibfläche der Streichholzschachtel. Er verbrennt mit heller Flamme und dichtem weißem Rauch aus Phosphoroxid.\n\nPhosphor ist leicht entzündlich – nur hier im Spiel.",
+      "tip": "Phosphor → weißer Rauch aus Phosphoroxid."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Verbrenne Phosphor.",
+      "shelf": [
+        "phosphor",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "phosphor-verbrennt"
+        ]
+      },
+      "explanation": "Phosphor verbrennt zu weißem Phosphoroxid."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Schwefeldioxid riecht stechend und ist giftig.",
+      "answer": true,
+      "explanation": "Darum verbrennt man Schwefel nur im Abzug – oder hier im Spiel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Saurer Regen",
+      "text": "Kohle und Erdöl enthalten oft etwas Schwefel. Beim Verbrennen entsteht Schwefeldioxid.\n\nMit Regenwasser bildet es eine Säure: sauren Regen. Er schadet Wäldern und Seen. Darum filtern Kraftwerke das Gas aus dem Abgas.",
+      "tip": "Schwefeldioxid macht den Regen sauer."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verbrenne ein Nichtmetall deiner Wahl.",
+      "shelf": [
+        "schwefel",
+        "phosphor",
+        "kohle",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "schwefel-verbrennt",
+          "phosphor-verbrennt",
+          "kohle-verbrennt"
+        ]
+      },
+      "explanation": "Schwefel, Phosphor und Kohlenstoff sind Nichtmetalle. Alle verbrennen zu Oxiden."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum filtert man Schwefeldioxid aus Abgasen?",
+      "options": [
+        "Es macht den Regen sauer.",
+        "Es riecht nach Blumen.",
+        "Es löscht das Feuer."
+      ],
+      "answer": 0,
+      "explanation": "Schwefeldioxid und Regen bilden sauren Regen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Metall- und Nichtmetalloxide",
+      "text": "Metalle bilden beim Verbrennen feste Oxide, zum Beispiel weißes Magnesiumoxid.\n\nNichtmetalle bilden oft Gase wie Kohlenstoffdioxid und Schwefeldioxid.",
+      "tip": "Nichtmetalloxide sind oft Gase."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welches Oxid entsteht?",
+      "pairs": [
+        {
+          "left": "Schwefel",
+          "right": "Schwefeldioxid"
+        },
+        {
+          "left": "Phosphor",
+          "right": "Phosphoroxid"
+        },
+        {
+          "left": "Kohlenstoff",
+          "right": "Kohlenstoffdioxid"
+        }
+      ],
+      "explanation": "Nichtmetall + Sauerstoff ergibt sein Oxid."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche dieser Oxide sind Gase? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Schwefeldioxid",
+        "Magnesiumoxid",
+        "Kupferoxid"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Die Metalloxide sind fest, die beiden Nichtmetalloxide gasförmig."
+    }
+  ]
+}

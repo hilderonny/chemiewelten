@@ -1,0 +1,79 @@
+{
+  "areaId": "verbrennung",
+  "lessons": [
+    {
+      "id": "das-feuerdreieck",
+      "title": "Das Feuerdreieck",
+      "topic": "A fire needs fuel, oxygen and heat (ignition temperature); without one side nothing burns – tried in the lab with methane.",
+      "goals": [
+        "Du kannst die drei Dinge nennen, die ein Feuer braucht.",
+        "Du kannst im Labor zeigen, dass ohne Sauerstoff oder Wärme nichts brennt."
+      ]
+    },
+    {
+      "id": "sauerstoff",
+      "title": "Sauerstoff nährt das Feuer",
+      "topic": "Air holds about one fifth oxygen; pure oxygen makes things burn brighter (glowing splint test); making oxygen and burning charcoal in it.",
+      "goals": [
+        "Du kannst den Sauerstoffanteil der Luft nennen.",
+        "Du kannst die Glimmspanprobe erklären.",
+        "Du kannst Sauerstoff herstellen und damit etwas verbrennen."
+      ]
+    },
+    {
+      "id": "brennstoffe",
+      "title": "Brennstoffe",
+      "topic": "Fuels with carbon and hydrogen (methane, ethane, ethanol, charcoal) burn to carbon dioxide and water; proving carbon dioxide with lime water.",
+      "goals": [
+        "Du kannst sagen, was beim Verbrennen von Methan und Ethanol entsteht.",
+        "Du kannst Kohlenstoffdioxid im Abgas nachweisen."
+      ]
+    },
+    {
+      "id": "metalle-verbrennen",
+      "title": "Metalle verbrennen",
+      "topic": "Metals burn or oxidise to metal oxides: magnesium blinding white, fine iron wool with sparks, copper turns black; fine material burns better (surface).",
+      "goals": [
+        "Du kannst erklären, was ein Oxid ist.",
+        "Du kannst Beispiele für Metalloxide nennen.",
+        "Du kannst erklären, warum Eisenwolle brennt, ein Nagel aber nicht."
+      ]
+    },
+    {
+      "id": "nichtmetalle-verbrennen",
+      "title": "Nichtmetalle verbrennen",
+      "topic": "Non-metals burn to gaseous or smoky oxides: sulfur to sulfur dioxide, phosphorus to phosphorus oxide, carbon to carbon dioxide; sulfur dioxide and acid rain.",
+      "goals": [
+        "Du kannst Nichtmetalloxide nennen.",
+        "Du kannst erklären, warum Schwefeldioxid der Umwelt schadet."
+      ]
+    },
+    {
+      "id": "gleichungen",
+      "title": "Verbrennungen ausgleichen",
+      "topic": "Balancing combustion equations step by step (carbon first, then hydrogen, then oxygen) with methane, magnesium, ethanol and ethane.",
+      "goals": [
+        "Du kannst Verbrennungsgleichungen ausgleichen.",
+        "Du kannst die Reihenfolge C, H, O beim Ausgleichen anwenden."
+      ]
+    },
+    {
+      "id": "feuer-loeschen",
+      "title": "Feuer löschen",
+      "topic": "Extinguishing removes one side of the fire triangle: water cools, a blanket or carbon dioxide takes away the oxygen, removing the fuel; never water on burning fat.",
+      "goals": [
+        "Du kannst erklären, wie Wasser, Decke und Kohlenstoffdioxid ein Feuer löschen.",
+        "Du weißt, warum man brennendes Fett nie mit Wasser löscht.",
+        "Du weißt, was im Brandfall zu tun ist."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Feuer und Verbrennung",
+      "topic": "Mixed recap: fire triangle, oxygen, fuels, oxides, balancing, extinguishing.",
+      "goals": [
+        "Du kannst das Gelernte über Feuer und Verbrennung verbinden und anwenden."
+      ]
+    }
+  ]
+}

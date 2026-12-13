@@ -1,0 +1,157 @@
+{
+  "id": "brennstoffe",
+  "title": "Brennstoffe",
+  "intro": "Du lernst, was beim Verbrennen von Brennstoffen entsteht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kohlenstoff und Wasserstoff",
+      "text": "Viele Brennstoffe bestehen vor allem aus Kohlenstoff und Wasserstoff, zum Beispiel Methan und Ethan.\n\nBeim Verbrennen wird aus dem Kohlenstoff Kohlenstoffdioxid, aus dem Wasserstoff Wasser.",
+      "tip": "Brennstoff mit C und H → CO₂ + Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Ethan.",
+      "shelf": [
+        "ethan",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethan-verbrennt"
+        ]
+      },
+      "explanation": "Ethan verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was entsteht beim Verbrennen von Methan? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Wasser",
+        "Sauerstoff",
+        "Wasserstoff"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "C wird zu CO₂, H wird zu Wasser."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Abgas prüfen",
+      "text": "Das Kohlenstoffdioxid im Abgas ist unsichtbar. Mit Kalkwasser machst du es sichtbar: Es wird trüb.\n\nZuerst verbrennst du den Brennstoff, dann gibst du Kalkwasser dazu.",
+      "tip": "Kalkwasser zeigt CO₂ im Abgas."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Verbrenne Methan und weise das Kohlenstoffdioxid im Abgas nach.",
+      "shelf": [
+        "methan",
+        "sauerstoff",
+        "kalkwasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Das Kohlenstoffdioxid aus dem Methan macht das Kalkwasser trüb."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Wird Kalkwasser trüb, ist Kohlenstoffdioxid im Glas.",
+      "answer": true,
+      "explanation": "Kohlenstoffdioxid und Kalkwasser bilden festen Kalk."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ethanol und Holzkohle",
+      "text": "Auch Ethanol verbrennt zu Kohlenstoffdioxid und Wasser.\n\nHolzkohle ist fast reiner Kohlenstoff. Sie enthält keinen Wasserstoff, darum entsteht beim Verbrennen nur Kohlenstoffdioxid.",
+      "tip": "Holzkohle → nur Kohlenstoffdioxid."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verbrenne Ethanol.",
+      "shelf": [
+        "ethanol",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethanol-verbrennt"
+        ]
+      },
+      "explanation": "Ethanol verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Verbrenne Holzkohle. Was entsteht?",
+      "shelf": [
+        "kohle",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "nur Kohlenstoffdioxid",
+            "Kohlenstoffdioxid und Wasser",
+            "nur Wasser"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Wasserstoff im Brennstoff entsteht kein Wasser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Erdgas, Erdöl, Kohle",
+      "text": "Erdgas, Erdöl und Kohle sind vor Millionen Jahren entstanden. Man nennt sie fossile Brennstoffe.\n\nBeim Verbrennen geben sie viel Kohlenstoffdioxid ab. Dieses Gas erwärmt die Erde.",
+      "tip": "Kohlenstoffdioxid erwärmt das Klima."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Wo kommt der Brennstoff vor?",
+      "pairs": [
+        {
+          "left": "Methan",
+          "right": "Erdgas im Gasherd"
+        },
+        {
+          "left": "Ethanol",
+          "right": "Brennspiritus"
+        },
+        {
+          "left": "Holzkohle",
+          "right": "Grill"
+        }
+      ],
+      "explanation": "Alle drei sind Brennstoffe mit Kohlenstoff."
+    }
+  ]
+}

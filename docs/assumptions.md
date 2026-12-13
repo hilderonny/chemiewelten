@@ -24,3 +24,8 @@ Numbered; append new ones, never renumber.
 | 18 | Lesson substances for shelf and elements are lab shelves, build targets (`substance`, `accept`) and all substances of balance reactions; a build target given only as `formula` adds nothing. | „Substances used in exercises“; a formula target names no substance. |
 | 19 | „≥ 15 reactions reachable after `labor` + first subject area“ is checked in M4; the validator warns about discoverable elements no player can reach yet. | Only the sample lesson exists in M3. |
 | 20 | Element category colours are light palette keys (dark text on top); the category is also written in the legend, the list and the card. | Status never by colour alone. |
+| 21 | `labor` has 9 lessons (plan: 5–8) and introduces light and current in one lesson. | Owner decision: every control in the first area, at most one new tool per lesson except the two simple switches. |
+| 22 | The M2 sample lesson `labor/erste-experimente` was removed; `sicher-im-labor` keeps its id. | Its content is part of the real lessons; no published saves exist. |
+| 23 | States of matter and separating methods are not reactions in the data (no reaction-book entries); they are taught with classic exercises. | They are physical changes; the reaction book stays chemistry only. |
+| 24 | Substances no lesson uses and no reaction makes (e.g. helium, gold, sand) stay a validator **warning** (assumption 10 continued). | They are reserved for later areas; the M3 target is covered by tests instead: ≥ 15 reactions after `labor` + one subject area, every chain reachable after all areas. |
+| 25 | Gap exercises may set `anyOrder: true` for interchangeable answers (owner feedback). | „nicht gegessen und nicht getrunken“ is right in both orders. |
