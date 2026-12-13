@@ -35,7 +35,7 @@
         },
         {
           "target": "catalyst",
-          "text": "Gib Wasserstoffperoxid ins Glas. Tippe dann „Katalysator“, danach Braunstein und das Glas.",
+          "text": "Gib Wasserstoffperoxid ins Glas. Tippe dann „Katalysator“ und danach Braunstein.",
           "until": "reaction"
         }
       ]

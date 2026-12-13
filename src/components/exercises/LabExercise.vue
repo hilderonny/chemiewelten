@@ -1,5 +1,6 @@
-<!-- Lab bench exercise: substances from the shelf go into the beaker (tap the
-     substance, then the beaker – or drag it there), tools set the conditions.
+<!-- Lab bench exercise: tapping a substance on the shelf puts it into the beaker,
+     tapping it again takes it out (no drag: it clashes with scrolling on phones).
+     Tools set the conditions.
      After every action the reaction rules (src/lib/chem.js `react`) decide what
      happens; products stay in the beaker. Emits `change` ({ reactions, option }
      or null), `tool` (coach events) and `reacted` (reaction, for discoveries).
@@ -49,7 +50,6 @@ const light = ref(false)
 const current = ref(false)
 const catalyst = ref(null) // substance id
 const catalystMode = ref(false)
-const selected = ref(null) // shelf id chosen first (tap-then-tap)
 const happened = ref([]) // reaction ids, in order
 const option = ref(null)
 const last = ref(null) // { reaction } | { none }
@@ -59,7 +59,7 @@ const previousLiquid = ref(null)
 
 function reset() {
   contents.value = []; heat.value = null; stir.value = false; light.value = false; current.value = false
-  catalyst.value = null; catalystMode.value = false; selected.value = null; happened.value = []
+  catalyst.value = null; catalystMode.value = false; happened.value = []
   option.value = null; last.value = null; effects.value = []
 }
 watch(() => ex.value.id, () => { reset(); emitResponse() })
@@ -102,26 +102,32 @@ function run() {
   }
 }
 
-function add(id) {
+// One tap: into the beaker (or as catalyst in catalyst mode); tapped again: out again.
+// A substance that has reacted is gone, so a new tap adds fresh substance.
+function tapShelf(id) {
   if (props.locked) return
-  selected.value = null
   if (catalystMode.value) {
-    catalyst.value = id
     catalystMode.value = false
+    if (catalyst.value === id) { catalyst.value = null; last.value = null; return }
+    catalyst.value = id
     emit('tool', 'catalyst-added')
+  } else if (catalyst.value === id) {
+    catalyst.value = null
+    last.value = null
+    return
+  } else if (contents.value.includes(id)) {
+    contents.value = contents.value.filter((x) => x !== id)
+    effects.value = []
+    last.value = null
+    return
   } else {
-    if (contents.value.includes(id)) { last.value = { none: `${getSubstance(id).name} ist schon im Glas.` }; return }
-    if (contents.value.length >= MAX_CONTENTS) { last.value = { none: `Höchstens ${MAX_CONTENTS} Stoffe passen ins Glas. Leere es zuerst.` }; return }
+    if (contents.value.length >= MAX_CONTENTS) { last.value = { none: `Höchstens ${MAX_CONTENTS} Stoffe passen ins Glas. Nimm einen heraus oder leere es.` }; return }
     contents.value = [...contents.value, id]
     emit('tool', 'added')
   }
   run()
 }
-function tapShelf(id) {
-  if (props.locked || drag?.suppressClick) return
-  selected.value = selected.value === id ? null : id
-}
-function tapBeaker() { if (selected.value) add(selected.value) }
+const shelfState = (id) => (catalyst.value === id ? 'Katalysator' : contents.value.includes(id) ? 'im Glas' : '')
 
 function cycleHeat() {
   if (props.locked) return
@@ -139,27 +145,8 @@ function empty() {
 }
 function choose(i) { if (!props.locked) { option.value = i; emitResponse() } }
 
-// Drag from the shelf onto the beaker (pointer); a plain tap stays a tap.
-let drag = null
-function dragStart(id, e) {
-  if (props.locked) return
-  drag = { id, x: e.clientX, y: e.clientY }
-  window.addEventListener('pointerup', dragEnd, { once: true })
-}
-function dragEnd(e) {
-  if (!drag) return
-  const moved = Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 10
-  if (moved && document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-tool="beaker"]')) {
-    add(drag.id)
-    drag.suppressClick = true
-    setTimeout(() => { drag = null }, 0)
-    return
-  }
-  drag = null
-}
-
 const names = (ids) => ids.map((id) => getSubstance(id).name).join(', ')
-const beakerLabel = computed(() => `Becherglas${contents.value.length ? ': ' + names(contents.value) : ', leer'}${selected.value ? `. ${getSubstance(selected.value).name} hineingeben` : ''}`)
+const beakerLabel = computed(() => `Becherglas${contents.value.length ? ': ' + names(contents.value) : ', leer'}`)
 const summary = computed(() => {
   if (!last.value) return ''
   if (last.value.none) return last.value.none
@@ -178,19 +165,19 @@ const summary = computed(() => {
     </div>
     <div class="shelf" data-tool="shelf" role="group" aria-label="Regal">
       <p v-if="!shelf.length" class="hint">Kein Stoff passt zum Filter.</p>
-      <button v-for="s in shelf" :key="s.id" class="shelf-item" :class="{ sel: selected === s.id, catalyst: catalyst === s.id }"
-        :aria-pressed="selected === s.id" :disabled="locked"
-        @pointerdown="dragStart(s.id, $event)" @click="tapShelf(s.id)">
+      <button v-for="s in shelf" :key="s.id" class="shelf-item" :class="{ sel: shelfState(s.id) === 'im Glas', catalyst: catalyst === s.id }"
+        :aria-pressed="!!shelfState(s.id)" :disabled="locked" @click="tapShelf(s.id)">
         <PixelSprite :sprite="s.look.kind" :swap="{ k: s.look.color }" :scale="2" />
-        <span class="shelf-name">{{ s.name }}<small v-if="s.formula"> {{ prettyFormula(s.formula) }}</small></span>
+        <span class="shelf-name">{{ s.name }}<small v-if="s.formula"> {{ prettyFormula(s.formula) }}</small>
+          <small v-if="shelfState(s.id)" class="shelf-state">✓ {{ shelfState(s.id) }}</small></span>
       </button>
     </div>
-    <p v-if="selected" class="hint">Jetzt auf das Glas tippen{{ catalystMode ? ' (als Katalysator)' : '' }}.</p>
+    <p v-if="catalystMode" class="hint">Tippe den Stoff an, der als Katalysator helfen soll.</p>
 
-    <button class="beaker-btn" data-tool="beaker" :aria-label="beakerLabel" :disabled="locked" @click="tapBeaker">
+    <div class="beaker-btn" data-tool="beaker" role="img" :aria-label="beakerLabel">
       <LabStage :liquid="liquid" :solid="solid" :heat="heat" :stir="stir" :light="light" :current="current"
         :catalyst="!!catalyst" :effects="effects" :play="play" :previous-liquid="previousLiquid" />
-    </button>
+    </div>
     <p class="lab-contents">
       Im Glas: {{ contents.length ? names(contents) : 'nichts' }}<template v-if="catalyst"> · Katalysator: {{ getSubstance(catalyst).name }}</template>
     </p>
