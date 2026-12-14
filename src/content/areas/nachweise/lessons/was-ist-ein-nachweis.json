@@ -1,0 +1,123 @@
+{
+  "id": "was-ist-ein-nachweis",
+  "title": "Was ist ein Nachweis?",
+  "intro": "Du lernst, wie Chemiker einen Stoff an einem typischen Zeichen erkennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Zeichen für einen Stoff",
+      "text": "Ein Nachweis ist ein Test, der einen Stoff an einem typischen Zeichen erkennt: an einer Farbe, einer Trübung oder einer Flamme.\n\nZwei Nachweise kennst du schon: Rotkohlsaft zeigt Säuren und Laugen, Kalkwasser zeigt Kohlenstoffdioxid.",
+      "tip": "Nachweis = Test mit typischem Zeichen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist ein Nachweis?",
+      "options": [
+        "Ein Test, der einen Stoff an einem typischen Zeichen erkennt",
+        "Ein Stoff, der immer brennt",
+        "Eine Waage für Gase"
+      ],
+      "answer": 0,
+      "explanation": "Ein Nachweis macht einen Stoff sichtbar, den man sonst nicht erkennt."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Weise Kohlenstoffdioxid nach.",
+      "shelf": [
+        "kalkwasser",
+        "kohlenstoffdioxid",
+        "sauerstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Kohlenstoffdioxid macht Kalkwasser trüb."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie genau ist ein Nachweis?",
+      "text": "Ein guter Nachweis zeigt nur einen bestimmten Stoff. Kalkwasser wird nur von Kohlenstoffdioxid trüb.\n\nRotkohlsaft ist ungenauer: Er zeigt nur, ob etwas sauer oder basisch ist – nicht, welche Säure es ist.",
+      "tip": "Rotkohl zeigt sauer oder basisch, nicht welche Säure."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Rotkohlsaft zeigt dir genau, welche Säure im Glas ist.",
+      "answer": false,
+      "explanation": "Rotkohlsaft wird von jeder Säure rot. Er sagt nur „sauer“."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Prüfe Essig mit Rotkohlsaft. Was zeigt dir der Saft?",
+      "shelf": [
+        "rotkohlsaft",
+        "essig"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "dass Essig sauer ist",
+            "dass Essig Kochsalz enthält",
+            "dass Essig ein Gas ist"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Rotkohlsaft wird rot: Essig ist sauer."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was du beobachtest",
+      "text": "Nachweise zeigen sich auf verschiedene Weise: Eine Farbe ändert sich, eine Lösung wird trüb, ein Span flammt auf oder es knallt.\n\nGeschmack gehört nie dazu – im Labor wird nicht probiert.",
+      "tip": "Farbe, Trübung, Aufflammen – nie Geschmack."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Was zeigt welches Zeichen?",
+      "pairs": [
+        {
+          "left": "Kalkwasser wird trüb.",
+          "right": "Kohlenstoffdioxid"
+        },
+        {
+          "left": "Rotkohlsaft wird rot.",
+          "right": "eine Säure"
+        },
+        {
+          "left": "Rotkohlsaft wird grün.",
+          "right": "eine Lauge"
+        }
+      ],
+      "explanation": "Jedes Zeichen gehört zu einem bestimmten Stoff oder einer Stoffgruppe."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Zeichen kann ein Nachweis zeigen? Mehrere Antworten sind richtig.",
+      "options": [
+        "eine Farbänderung",
+        "eine Trübung",
+        "ein Aufflammen",
+        "den Geschmack",
+        "das Gewicht"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nachweise zeigen sich durch Farbe, Trübung oder Flammen. Probiert wird nie."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "nachweise",
+  "title": "Nachweise und Fällungen",
+  "description": "Wie Chemiker Stoffe aufspüren: Gase nachweisen, Niederschläge fällen, Stärke und Wasser sichtbar machen – und Stoffe, die fast nie reagieren.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "saeuren-laugen"
+    ]
+  },
+  "lessons": [
+    "was-ist-ein-nachweis",
+    "gase-nachweisen",
+    "faellungen",
+    "sulfat-und-goldregen",
+    "staerke-und-iod",
+    "wasser-nachweisen",
+    "was-nicht-reagiert",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-nachweise"
+}

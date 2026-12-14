@@ -133,6 +133,14 @@ describe('free lab after the areas (M4 content)', () => {
   it('offers at least 15 reactions after labor and one subject area', () => {
     for (const second of ['stoffe', 'molekuele']) expect(after(['labor', second]).reactions.size).toBeGreaterThanOrEqual(15)
   })
+  it('makes every discoverable element discoverable once all areas are done', () => {
+    const r = after(areas.map((a) => a.id))
+    const completed = {}
+    for (const a of areas) for (const l of a.lessons) completed[`${a.id}/${l}`] = { stars: 3 }
+    const discovered = Object.fromEntries([...r.reactions].map((id) => [id, {}]))
+    const found = new Set(discoveredElements({ lessonSubstances: completedLab(completed, lessonLab).substances, discovered, reactions, formulaOf }))
+    for (const e of elements.filter((x) => x.discoverable)) expect(found.has(e.symbol), e.symbol).toBe(true)
+  })
   it('makes every chain discoverable once all areas are done', () => {
     const r = after(areas.map((a) => a.id))
     for (const c of chains) for (const id of c.reactions) expect(r.reactions.has(id), `${c.id}: ${id}`).toBe(true)

@@ -1,0 +1,174 @@
+{
+  "id": "was-nicht-reagiert",
+  "title": "Was fast nie reagiert",
+  "intro": "Du lernst Stoffe kennen, die fast nie reagieren, und warum das nützlich ist.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Edelgase",
+      "text": "Helium, Neon und Argon sind Edelgase. Sie reagieren fast nie mit anderen Stoffen.\n\nHelium ist leichter als Luft und brennt nicht – ideal für Ballons. Neon leuchtet in Leuchtreklamen, Argon füllt Glühbirnen.",
+      "tip": "Edelgase reagieren fast nie."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Erhitze Helium mit Sauerstoff. Was passiert?",
+      "shelf": [
+        "helium",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es brennt.",
+            "Es knallt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Helium ist ein Edelgas und reagiert nicht."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Wofür nutzt man welches Edelgas?",
+      "pairs": [
+        {
+          "left": "Helium",
+          "right": "Ballons"
+        },
+        {
+          "left": "Neon",
+          "right": "Leuchtreklame"
+        },
+        {
+          "left": "Argon",
+          "right": "Glühbirnen"
+        }
+      ],
+      "explanation": "Weil Edelgase nicht reagieren, sind sie hier sicher."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Warum so träge?",
+      "text": "Die Atome der Edelgase brauchen keine Partner. Sie gehen darum fast keine Bindungen ein.\n\nIm Baukasten gäbe es für sie keine einzige Bindung.",
+      "tip": "Edelgas-Atome brauchen keine Partner."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Gib Neon in Wasser. Was passiert?",
+      "shelf": [
+        "neon",
+        "argon",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt.",
+            "Es leuchtet."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Neon reagiert auch mit Wasser nicht."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Edelgase reagieren fast nie mit anderen Stoffen.",
+      "answer": true,
+      "explanation": "Darum heißen sie „edel“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Gold",
+      "text": "Gold ist ein edles Metall. Selbst Salzsäure löst es nicht, auch nicht in der Hitze.\n\nDarum glänzt Goldschmuck auch nach tausenden Jahren noch.",
+      "tip": "Gold reagiert fast nie."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Gib Gold in Salzsäure und erhitze. Was passiert?",
+      "shelf": [
+        "gold",
+        "salzsaeure"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt.",
+            "Gold wird schwarz."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Gold ist edel und widersteht der Säure."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum glänzt alter Goldschmuck noch?",
+      "options": [
+        "Gold reagiert fast nicht.",
+        "Gold wird jeden Tag poliert.",
+        "Gold ist ein Gas."
+      ],
+      "answer": 0,
+      "explanation": "Gold verbindet sich nicht mit Sauerstoff oder Wasser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Brom ist anders",
+      "text": "Halogene wie Chlor, Brom und Iod reagieren dagegen gern. Brom ist die einzige Flüssigkeit unter ihnen.\n\nIn Wasser löst es sich orangebraun. Brom ist giftig – nur hier im Spiel.",
+      "tip": "Halogene reagieren gern."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Löse Brom in Wasser.",
+      "shelf": [
+        "brom",
+        "wasser",
+        "argon"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "brom-loesen"
+        ]
+      },
+      "explanation": "Brom färbt Wasser orangebraun."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Helium, Neon und Argon heißen ___. Gold ist ein ___ Metall.",
+      "answers": [
+        "Edelgase",
+        "edles"
+      ],
+      "distractors": [
+        "Halogene",
+        "unedles"
+      ],
+      "explanation": "Edelgase und edle Metalle reagieren fast nie."
+    }
+  ]
+}

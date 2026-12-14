@@ -31,6 +31,6 @@ Extend `test/freelab.test.js`: after all areas, every discoverable element is di
 README area table, `CLAUDE.md` status, `docs/architecture.md` Progress, assumptions.
 
 ## 5. Acceptance
-- [ ] Tests, validate, build green
-- [ ] All lessons playable at 360 px
+- [x] Tests, validate, build green
+- [x] All lessons playable at 360 px
 - [ ] Owner review of outline and lessons

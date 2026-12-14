@@ -1,0 +1,134 @@
+{
+  "id": "staerke-und-iod",
+  "title": "Stärke und Iod",
+  "intro": "Du lernst, wie Iod Stärke sichtbar macht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Iod",
+      "text": "Iod ist ein violetter Feststoff. Es gehört wie Chlor zu den Halogenen und tötet Keime auf Wunden.\n\nTrifft Iod auf Stärke, wird sie tiefblau. So weist man Stärke nach.",
+      "tip": "Iod färbt Stärke tiefblau."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Weise Stärke nach.",
+      "shelf": [
+        "iod",
+        "staerke",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "iod-staerke"
+        ]
+      },
+      "explanation": "Iod färbt Stärke tiefblau."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe zeigt Stärke mit Iod?",
+      "options": [
+        "tiefblau",
+        "rosa",
+        "gelb"
+      ],
+      "answer": 0,
+      "explanation": "Der tiefblaue Farbstoff ist das Zeichen für Stärke."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Stärke in Lebensmitteln",
+      "text": "Stärke steckt in Kartoffeln, Brot, Nudeln und Reis. Pflanzen speichern darin ihre Energie.\n\nZucker ist keine Stärke – Iod färbt ihn nicht blau.",
+      "tip": "Kartoffeln und Brot enthalten Stärke."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Worin steckt Stärke? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kartoffeln",
+        "Brot",
+        "Zucker",
+        "Kochsalz"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Kartoffeln und Brot enthalten Stärke, Zucker und Salz nicht."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Prüfe Zucker mit Iod. Wird er blau?",
+      "shelf": [
+        "iod",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, tiefblau."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Zucker ist keine Stärke."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Iod und Zink",
+      "text": "Iod reagiert auch mit Metallen. Zink und Iod verbinden sich zu Zinkiodid, wenn ein Tropfen Wasser als Katalysator dazukommt.\n\nDas Wasser wird dabei nicht verbraucht.",
+      "tip": "Wasser kann ein Katalysator sein."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass Zink mit Iod reagieren.",
+      "shelf": [
+        "zink",
+        "iod",
+        "wasser"
+      ],
+      "tools": [
+        "catalyst"
+      ],
+      "goal": {
+        "reaction": [
+          "zink-iod"
+        ]
+      },
+      "explanation": "Mit Wasser als Katalysator bilden Zink und Iod Zinkiodid."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Bei Zink und Iod wird das Wasser verbraucht.",
+      "answer": false,
+      "explanation": "Das Wasser ist der Katalysator und bleibt übrig."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Iod färbt ___ tiefblau. Iod gehört zu den ___.",
+      "answers": [
+        "Stärke",
+        "Halogenen"
+      ],
+      "distractors": [
+        "Zucker",
+        "Edelgasen"
+      ],
+      "explanation": "Iod ist ein Halogen wie Chlor und zeigt Stärke an."
+    }
+  ]
+}

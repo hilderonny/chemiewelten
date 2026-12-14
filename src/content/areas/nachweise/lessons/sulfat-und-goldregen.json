@@ -1,0 +1,133 @@
+{
+  "id": "sulfat-und-goldregen",
+  "title": "Sulfat und Goldregen",
+  "intro": "Du lernst den Sulfat-Nachweis und den Goldregen kennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Sulfat-Nachweis",
+      "text": "Sulfat steckt in Schwefelsäure und in Natriumsulfat. Gibst du Bariumchlorid dazu, fällt weißes Bariumsulfat aus.\n\nBariumverbindungen sind giftig – den Nachweis gibt es nur hier im Spiel.",
+      "tip": "Bariumchlorid zeigt Sulfat."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Weise Sulfat in der Natriumsulfat-Lösung nach.",
+      "shelf": [
+        "bariumchlorid",
+        "natriumsulfat",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "bariumsulfat-faellung"
+        ]
+      },
+      "explanation": "Barium und Sulfat bilden weißes Bariumsulfat."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Weise Sulfat in Schwefelsäure nach.",
+      "shelf": [
+        "bariumchlorid",
+        "schwefelsaeure",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "bariumsulfat-schwefelsaeure"
+        ]
+      },
+      "explanation": "Schwefelsäure enthält Sulfat. Salzsäure nicht – sie bleibt klar."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Stoff weist Sulfat nach?",
+      "options": [
+        "Bariumchlorid",
+        "Silbernitrat",
+        "Rotkohlsaft"
+      ],
+      "answer": 0,
+      "explanation": "Bariumchlorid fällt Sulfat als weißes Bariumsulfat aus."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Goldregen",
+      "text": "Gibst du Bleinitrat zu Kaliumiodid, fällt leuchtend gelbes Bleiiodid aus. Abgekühlt glitzert es wie Goldflitter. So weist man Iodid nach.\n\nBleiverbindungen sind giftig – den Goldregen gibt es nur hier im Spiel.",
+      "tip": "Bleinitrat + Kaliumiodid → gelbes Bleiiodid."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Lass es Gold regnen.",
+      "shelf": [
+        "bleinitrat",
+        "kaliumiodid",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "goldregen"
+        ]
+      },
+      "explanation": "Bleinitrat und Kaliumiodid bilden gelbes Bleiiodid."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Den Goldregen kannst du zu Hause nachmachen.",
+      "answer": false,
+      "explanation": "Blei ist giftig. Den Versuch gibt es nur im virtuellen Labor."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Gleichungen der Fällungen",
+      "text": "Auch Fällungen kannst du ausgleichen. Bleinitrat bringt zwei Nitrat-Gruppen mit, Kaliumiodid nur eine. Darum braucht es zwei Kaliumiodid.\n\nZähle Gruppen in Klammern wie (NO₃)₂ einfach mit ihren Atomen.",
+      "code": "Pb(NO₃)₂ + 2 KI → PbI₂ + 2 KNO₃",
+      "tip": "Klammern zählen mit."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche den Goldregen aus.",
+      "reaction": "goldregen",
+      "explanation": "Pb(NO₃)₂ + 2 KI → PbI₂ + 2 KNO₃."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welcher Stoff weist was nach?",
+      "pairs": [
+        {
+          "left": "Chlorid",
+          "right": "Silbernitrat"
+        },
+        {
+          "left": "Sulfat",
+          "right": "Bariumchlorid"
+        },
+        {
+          "left": "Iodid",
+          "right": "Bleinitrat"
+        }
+      ],
+      "explanation": "Jeder Fällungs-Nachweis hat seinen Partner."
+    },
+    {
+      "id": "e8",
+      "type": "balance",
+      "prompt": "Gleiche den Sulfat-Nachweis in Schwefelsäure aus.",
+      "reaction": "bariumsulfat-schwefelsaeure",
+      "explanation": "BaCl₂ + H₂SO₄ → BaSO₄ + 2 HCl."
+    }
+  ]
+}

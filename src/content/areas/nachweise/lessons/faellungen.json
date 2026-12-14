@@ -1,0 +1,134 @@
+{
+  "id": "faellungen",
+  "title": "Fällungen",
+  "intro": "Du lernst, wie aus zwei klaren Lösungen ein Feststoff entsteht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Feststoff fällt aus",
+      "text": "Gibst du Silbernitrat-Lösung zu Kochsalzlösung, wird es milchig weiß. Ein Feststoff entsteht: Silberchlorid.\n\nDas heißt Fällung, der Feststoff heißt Niederschlag. Silbernitrat ätzt und färbt die Haut schwarz – nur hier im Spiel.",
+      "tip": "Fällung: Aus Lösungen entsteht ein Feststoff."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass aus Kochsalzlösung einen weißen Feststoff ausfallen.",
+      "shelf": [
+        "silbernitrat",
+        "salzwasser",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "silbernitrat-salzwasser"
+        ]
+      },
+      "explanation": "Silbernitrat und Kochsalzlösung bilden weißes Silberchlorid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was ist ein Niederschlag?",
+      "options": [
+        "Ein Feststoff, der aus einer Lösung ausfällt",
+        "Regen im Labor",
+        "Ein Gas, das aufsteigt"
+      ],
+      "answer": 0,
+      "explanation": "Der Niederschlag fällt als Flocken nach unten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Chlorid-Nachweis",
+      "text": "Silbernitrat zeigt Chlorid an. Chlorid steckt im Kochsalz und in der Salzsäure – beide ergeben weißes Silberchlorid.\n\nFluorid aus der Zahnpasta gibt mit Silbernitrat keinen Niederschlag. So unterscheidest du die beiden.",
+      "tip": "Silbernitrat zeigt Chlorid, nicht Fluorid."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Weise Chlorid in Salzsäure nach.",
+      "shelf": [
+        "silbernitrat",
+        "salzsaeure",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "silbernitrat-salzsaeure"
+        ]
+      },
+      "explanation": "Auch Salzsäure enthält Chlorid. Es fällt weißes Silberchlorid aus."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Gib Natriumfluorid aus der Zahnpasta zu Silbernitrat. Fällt etwas aus?",
+      "shelf": [
+        "silbernitrat",
+        "natriumfluorid"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, ein weißer Niederschlag."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Fluorid bildet mit Silbernitrat keinen Niederschlag."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Mit Silbernitrat kannst du Chlorid von Fluorid unterscheiden.",
+      "answer": true,
+      "explanation": "Nur Chlorid ergibt den weißen Niederschlag."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Silberchlorid im Licht",
+      "text": "Silberchlorid wird im Licht grau, weil winziges Silber entsteht. Dabei wird giftiges Chlor frei – nur hier im Spiel.\n\nErst fällst du Silberchlorid aus, dann schaltest du das Licht an.",
+      "tip": "Silberchlorid wird im Licht grau."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Fälle Silberchlorid aus und lass es im Licht grau werden.",
+      "shelf": [
+        "silbernitrat",
+        "salzwasser"
+      ],
+      "tools": [
+        "light"
+      ],
+      "goal": {
+        "reaction": [
+          "silberchlorid-licht"
+        ]
+      },
+      "explanation": "Licht zerlegt das Silberchlorid in Silber und Chlor."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Bei einer ___ entsteht aus zwei Lösungen ein ___.",
+      "answers": [
+        "Fällung",
+        "Feststoff"
+      ],
+      "distractors": [
+        "Verbrennung",
+        "Gas"
+      ],
+      "explanation": "Der Feststoff heißt Niederschlag."
+    }
+  ]
+}

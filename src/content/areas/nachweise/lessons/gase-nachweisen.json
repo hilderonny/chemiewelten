@@ -1,0 +1,142 @@
+{
+  "id": "gase-nachweisen",
+  "title": "Gase nachweisen",
+  "intro": "Du lernst, wie du Sauerstoff, Wasserstoff und Kohlenstoffdioxid unterscheidest.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sauerstoff",
+      "text": "Sauerstoff erkennst du mit der Glimmspanprobe: Ein glimmender Holzspan flammt darin hell auf.\n\nGenauso glüht Holzkohle in Sauerstoff hell, in Stickstoff dagegen gar nicht.",
+      "tip": "Sauerstoff: Glut flammt auf."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Bring Holzkohle im richtigen Gas zum Glühen.",
+      "shelf": [
+        "kohle",
+        "sauerstoff",
+        "stickstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kohle-verbrennt"
+        ]
+      },
+      "explanation": "Nur in Sauerstoff glüht die Holzkohle."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "In welchem Gas flammt ein glimmender Span auf?",
+      "options": [
+        "Sauerstoff",
+        "Stickstoff",
+        "Kohlenstoffdioxid"
+      ],
+      "answer": 0,
+      "explanation": "Sauerstoff nährt das Feuer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wasserstoff",
+      "text": "Wasserstoff erkennst du mit der Knallgasprobe: Mit Sauerstoff und einer Flamme verbrennt er knallend zu Wasser.\n\nWasserstoff ist gefährlich brennbar – die Probe gibt es nur hier im Spiel.",
+      "tip": "Wasserstoff: Es knallt."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Mach die Knallgasprobe.",
+      "shelf": [
+        "wasserstoff",
+        "sauerstoff",
+        "kohlenstoffdioxid"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "knallgas"
+        ]
+      },
+      "explanation": "Wasserstoff und Sauerstoff verbrennen knallend zu Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Knallt es bei der Knallgasprobe, war Wasserstoff im Glas.",
+      "answer": true,
+      "explanation": "Das Knallen ist das Zeichen für Wasserstoff."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kohlenstoffdioxid",
+      "text": "Kohlenstoffdioxid macht Kalkwasser trüb. Ein glimmender Span erlischt darin.\n\nSauerstoff dagegen lässt Kalkwasser klar.",
+      "tip": "Kohlenstoffdioxid: Kalkwasser wird trüb."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Weise Kohlenstoffdioxid nach.",
+      "shelf": [
+        "kalkwasser",
+        "kohlenstoffdioxid",
+        "wasserstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Kohlenstoffdioxid und Kalkwasser bilden festen Kalk."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welcher Nachweis gehört zu welchem Gas?",
+      "pairs": [
+        {
+          "left": "Sauerstoff",
+          "right": "Glimmspan flammt auf"
+        },
+        {
+          "left": "Wasserstoff",
+          "right": "Knallgasprobe"
+        },
+        {
+          "left": "Kohlenstoffdioxid",
+          "right": "Kalkwasser wird trüb"
+        }
+      ],
+      "explanation": "Jedes Gas hat seinen eigenen Nachweis."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Gib Sauerstoff zu Kalkwasser. Wird es trüb?",
+      "shelf": [
+        "kalkwasser",
+        "sauerstoff"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, es wird trüb."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Nur Kohlenstoffdioxid trübt Kalkwasser."
+    }
+  ]
+}

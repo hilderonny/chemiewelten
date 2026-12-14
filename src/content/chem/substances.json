@@ -81,6 +81,7 @@
 {"id": "kaliumnitrat", "name": "Kaliumnitrat-Lösung", "formula": "KNO3", "state": "solution", "look": {"kind": "bottle", "color": "c"}},
 {"id": "bariumchlorid", "name": "Bariumchlorid-Lösung", "formula": "BaCl2", "state": "solution", "look": {"kind": "bottle", "color": "c"}, "danger": "Bariumverbindungen sind giftig."},
 {"id": "bariumsulfat", "name": "Bariumsulfat", "formula": "BaSO4", "state": "solid", "look": {"kind": "powder", "color": "5"}},
+{"id": "bromwasser", "name": "Bromwasser", "state": "solution", "look": {"kind": "bottle", "color": "O"}, "danger": "Bromwasser ist giftig."},
 {"id": "braunstein", "name": "Braunstein", "formula": "MnO2", "state": "solid", "look": {"kind": "powder", "color": "n"}},
 {"id": "kaliumpermanganat", "name": "Kaliumpermanganat", "formula": "KMnO4", "state": "solid", "look": {"kind": "powder", "color": "v"}},
 {"id": "permanganatloesung", "name": "Kaliumpermanganat-Lösung", "formula": "KMnO4", "state": "solution", "look": {"kind": "bottle", "color": "V"}},

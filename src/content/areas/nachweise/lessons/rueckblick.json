@@ -1,0 +1,149 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Nachweise und Fällungen",
+  "intro": "Du wiederholst alles aus dem Gebiet Nachweise und Fällungen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gase",
+      "text": "Sauerstoff lässt Glut aufflammen, Wasserstoff knallt, Kohlenstoffdioxid trübt Kalkwasser.",
+      "tip": "Glut, Knall, Trübung."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Holzkohle und weise das Gas nach, das dabei entsteht.",
+      "shelf": [
+        "kohle",
+        "sauerstoff",
+        "kalkwasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Holzkohle verbrennt zu Kohlenstoffdioxid, das Kalkwasser trübt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie weist du Wasserstoff nach?",
+      "options": [
+        "mit der Knallgasprobe",
+        "mit Kalkwasser",
+        "mit Iod"
+      ],
+      "answer": 0,
+      "explanation": "Wasserstoff verbrennt knallend."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fällungen und Farben",
+      "text": "Silbernitrat fällt Chlorid, Bariumchlorid fällt Sulfat. Iod färbt Stärke blau, Cobaltchlorid wird mit Wasser rosa.",
+      "tip": "Jeder Stoff hat seinen Nachweis."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Weise nach, dass in der Kochsalzlösung Chlorid steckt.",
+      "shelf": [
+        "silbernitrat",
+        "salzwasser",
+        "natriumfluorid"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "silbernitrat-salzwasser"
+        ]
+      },
+      "explanation": "Chlorid und Silbernitrat bilden weißes Silberchlorid."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Weise Sulfat nach.",
+      "shelf": [
+        "bariumchlorid",
+        "natriumsulfat",
+        "salzwasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "bariumsulfat-faellung"
+        ]
+      },
+      "explanation": "Sulfat und Bariumchlorid bilden weißes Bariumsulfat."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Welches Zeichen gehört zu welchem Stoff?",
+      "pairs": [
+        {
+          "left": "Chlorid",
+          "right": "weißer Niederschlag mit Silbernitrat"
+        },
+        {
+          "left": "Stärke",
+          "right": "blau mit Iod"
+        },
+        {
+          "left": "Wasser",
+          "right": "rosa Cobaltchlorid-Papier"
+        }
+      ],
+      "explanation": "Farben und Niederschläge verraten die Stoffe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zum Schluss",
+      "text": "Edelgase und Gold reagieren fast nie. Im freien Labor kannst du jetzt alle Nachweise selbst ausprobieren.",
+      "tip": "Weiter geht es im freien Labor."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Prüfe, ob sich Gold in Salzsäure löst.",
+      "shelf": [
+        "gold",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, es sprudelt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Gold ist ein edles Metall."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Nachweise ergeben einen Niederschlag? Mehrere Antworten sind richtig.",
+      "options": [
+        "Chlorid mit Silbernitrat",
+        "Sulfat mit Bariumchlorid",
+        "Stärke mit Iod",
+        "Wasser mit Cobaltchlorid"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Stärke und Wasser zeigen sich durch Farbe, nicht durch einen Feststoff."
+    }
+  ]
+}

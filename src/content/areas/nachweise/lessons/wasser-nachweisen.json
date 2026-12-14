@@ -1,0 +1,138 @@
+{
+  "id": "wasser-nachweisen",
+  "title": "Wasser nachweisen",
+  "intro": "Du lernst, wie du Wasser sichtbar machst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Blau wird rosa",
+      "text": "Cobaltchlorid-Papier ist trocken blau. Sobald es Wasser abbekommt, wird es rosa.\n\nSo weist man Wasser nach. Cobaltverbindungen sind giftig – nur hier im Spiel.",
+      "tip": "Cobaltchlorid: blau → rosa mit Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Weise Wasser nach.",
+      "shelf": [
+        "cobaltchlorid",
+        "wasser",
+        "ethanol"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "cobaltchlorid-wasser"
+        ]
+      },
+      "explanation": "Wasser färbt Cobaltchlorid-Papier rosa."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe bekommt Cobaltchlorid-Papier mit Wasser?",
+      "options": [
+        "rosa",
+        "blau",
+        "schwarz"
+      ],
+      "answer": 0,
+      "explanation": "Trocken ist es blau, mit Wasser rosa."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wasser aus dem Feuer",
+      "text": "Wasserstoff verbrennt mit Sauerstoff zu Wasser. Mit Cobaltchlorid-Papier kannst du zeigen, dass wirklich Wasser entstanden ist.\n\nZuerst die Knallgasprobe, dann das Papier dazu.",
+      "tip": "Beim Verbrennen von Wasserstoff entsteht Wasser."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Verbrenne Wasserstoff und weise das entstandene Wasser nach.",
+      "shelf": [
+        "wasserstoff",
+        "sauerstoff",
+        "cobaltchlorid"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "cobaltchlorid-wasser"
+        ]
+      },
+      "explanation": "Das Wasser aus der Knallgasprobe färbt das Papier rosa."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Beim Verbrennen von Wasserstoff entsteht Wasser.",
+      "answer": true,
+      "explanation": "Wasserstoff + Sauerstoff → Wasser."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auch im Abgas",
+      "text": "Auch Methan bildet beim Verbrennen Wasser, dazu Kohlenstoffdioxid. Beides kannst du nachweisen.",
+      "tip": "Brennstoffe mit H bilden Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verbrenne Methan und weise das Wasser im Abgas nach.",
+      "shelf": [
+        "methan",
+        "sauerstoff",
+        "cobaltchlorid"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "cobaltchlorid-wasser"
+        ]
+      },
+      "explanation": "Aus dem Wasserstoff im Methan wird Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was weist was nach?",
+      "pairs": [
+        {
+          "left": "Cobaltchlorid-Papier",
+          "right": "Wasser"
+        },
+        {
+          "left": "Kalkwasser",
+          "right": "Kohlenstoffdioxid"
+        },
+        {
+          "left": "Iod",
+          "right": "Stärke"
+        }
+      ],
+      "explanation": "Jeder Nachweis hat seinen Stoff."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Bei welchen Verbrennungen entsteht Wasser? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wasserstoff",
+        "Methan",
+        "Holzkohle",
+        "Magnesium"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Wasser entsteht nur, wenn der Brennstoff Wasserstoff enthält."
+    }
+  ]
+}

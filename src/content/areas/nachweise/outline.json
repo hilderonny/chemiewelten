@@ -1,0 +1,77 @@
+{
+  "areaId": "nachweise",
+  "lessons": [
+    {
+      "id": "was-ist-ein-nachweis",
+      "title": "Was ist ein Nachweis?",
+      "topic": "A detection test shows a substance by a typical, visible sign; recap of the tests met so far (red cabbage for acids and bases, lime water for carbon dioxide).",
+      "goals": [
+        "Du kannst erklären, was ein Nachweis ist.",
+        "Du kannst Nachweise nennen, die du schon kennst."
+      ]
+    },
+    {
+      "id": "gase-nachweisen",
+      "title": "Gase nachweisen",
+      "topic": "The three gas tests side by side: glowing splint for oxygen, oxyhydrogen test for hydrogen, lime water for carbon dioxide.",
+      "goals": [
+        "Du kannst Sauerstoff, Wasserstoff und Kohlenstoffdioxid unterscheiden.",
+        "Du kannst zu jedem Gas den passenden Nachweis durchführen."
+      ]
+    },
+    {
+      "id": "faellungen",
+      "title": "Fällungen",
+      "topic": "Two clear solutions form a solid (precipitate): chloride with silver nitrate (salt water, hydrochloric acid); fluoride gives no precipitate; silver chloride turns grey in light.",
+      "goals": [
+        "Du kannst erklären, was eine Fällung ist.",
+        "Du kannst Chlorid mit Silbernitrat nachweisen.",
+        "Du kannst Chlorid und Fluorid mit dem Nachweis unterscheiden."
+      ]
+    },
+    {
+      "id": "sulfat-und-goldregen",
+      "title": "Sulfat und Goldregen",
+      "topic": "Sulfate with barium chloride (white precipitate); golden rain from lead nitrate and potassium iodide; lead and barium compounds are poisonous and virtual only.",
+      "goals": [
+        "Du kannst Sulfat nachweisen.",
+        "Du kannst den Goldregen-Versuch beschreiben und erklären, warum er nur virtuell stattfindet."
+      ]
+    },
+    {
+      "id": "staerke-und-iod",
+      "title": "Stärke und Iod",
+      "topic": "Iodine as a violet solid and as a detection agent: it turns starch deep blue (potatoes, bread); zinc and iodine react with water as catalyst.",
+      "goals": [
+        "Du kannst Stärke mit Iod nachweisen.",
+        "Du kannst Lebensmittel nennen, die Stärke enthalten."
+      ]
+    },
+    {
+      "id": "wasser-nachweisen",
+      "title": "Wasser nachweisen",
+      "topic": "Cobalt chloride paper turns from blue to pink with water; detecting the water formed when hydrogen or methane burns.",
+      "goals": [
+        "Du kannst Wasser mit Cobaltchlorid-Papier nachweisen.",
+        "Du kannst zeigen, dass beim Verbrennen von Wasserstoff Wasser entsteht."
+      ]
+    },
+    {
+      "id": "was-nicht-reagiert",
+      "title": "Was fast nie reagiert",
+      "topic": "Noble gases (helium, neon, argon) and gold hardly react; why balloons, lamps and jewellery use them; bromine, the liquid halogen, dissolves in water orange-brown (virtual only).",
+      "goals": [
+        "Du kannst Edelgase und Edelmetalle nennen und erklären, warum sie kaum reagieren.",
+        "Du kannst Beispiele nennen, wo das nützlich ist."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Nachweise und Fällungen",
+      "topic": "Mixed recap: gas tests, precipitations, starch, water and what does not react.",
+      "goals": [
+        "Du kannst für einen gesuchten Stoff den passenden Nachweis wählen und durchführen."
+      ]
+    }
+  ]
+}
