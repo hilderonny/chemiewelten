@@ -84,7 +84,7 @@ describe('react', () => {
   it('explains why nothing happens', () => {
     expect(react(['helium', 'wasser'], {}, chemData).none).toMatch(/Edelgase/)
     expect(react(['gold', 'salzsaeure'], { heat: 'high' }, chemData).none).toMatch(/Gold/)
-    expect(react(['kupfer', 'zucker'], {}, chemData).none).toMatch(/Nichts passiert/)
+    expect(react(['kupfer', 'kochsalz'], {}, chemData).none).toMatch(/Nichts passiert/)
   })
   it('prefers the most specific reaction', () => {
     expect(react(['natron', 'essig'], { heat: 'low' }, chemData).reaction.id).toBe('natron-essig')

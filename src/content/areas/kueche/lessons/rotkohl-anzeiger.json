@@ -1,0 +1,148 @@
+{
+  "id": "rotkohl-anzeiger",
+  "title": "Rotkohl als Anzeiger",
+  "intro": "Du lernst, wie du zu Hause einen Anzeiger herstellst und Küchenflüssigkeiten testest.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rotkohlsaft selbst machen",
+      "text": "Schneide etwas Rotkohl klein und übergieß ihn mit heißem Wasser. Lass alles abkühlen und gieß den violetten Saft ab.\n\nDieser Saft ist ein Anzeiger: Er zeigt mit seiner Farbe, ob etwas sauer oder basisch ist. Nur zusammen mit Erwachsenen ausprobieren.",
+      "tip": "Nur zusammen mit Erwachsenen ausprobieren."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge machst du Rotkohlsaft?",
+      "items": [
+        "Rotkohl klein schneiden",
+        "Mit heißem Wasser übergießen",
+        "Abkühlen lassen",
+        "Den violetten Saft abgießen"
+      ],
+      "explanation": "Das heiße Wasser holt den Farbstoff aus den Blättern."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Rotkohlsaft ist ein Anzeiger für sauer und basisch.",
+      "answer": true,
+      "explanation": "Er wird in Säuren rot und in Laugen grün."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Küchenflüssigkeiten testen",
+      "text": "Zitronensaft und Essig färben Rotkohlsaft rot: Sie sind sauer.\n\nNatron aus der Backstube löst sich beim Rühren in Wasser. Diese Natron-Lösung färbt Rotkohlsaft grün: Sie ist basisch.",
+      "tip": "Zitrone rot, Natron-Lösung grün."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Prüfe Zitronensaft mit Rotkohlsaft.",
+      "shelf": [
+        "rotkohlsaft",
+        "zitronensaft",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-zitrone"
+        ]
+      },
+      "explanation": "Zitronensaft ist sauer und färbt den Saft rot."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Löse Natron in Wasser und prüfe die Lösung mit Rotkohlsaft.",
+      "shelf": [
+        "natron",
+        "wasser",
+        "rotkohlsaft"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "rotkohl-natronwasser"
+        ]
+      },
+      "explanation": "Natron-Lösung ist schwach basisch und färbt den Saft grün."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Farbe zeigt Rotkohlsaft mit Natron-Lösung?",
+      "options": [
+        "grün",
+        "rot",
+        "violett"
+      ],
+      "answer": 0,
+      "explanation": "Natron-Lösung ist basisch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wasser bleibt violett",
+      "text": "Leitungswasser ist fast neutral. Darin bleibt Rotkohlsaft violett.\n\nSo hast du drei Farben: rot für sauer, violett für neutral, grün für basisch.",
+      "tip": "rot – violett – grün"
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Färbe den Rotkohlsaft mit etwas aus der Küche rot.",
+      "shelf": [
+        "rotkohlsaft",
+        "essig",
+        "zitronensaft"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-saeure",
+          "rotkohl-zitrone"
+        ]
+      },
+      "explanation": "Essig und Zitronensaft sind beide sauer."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welche Farbe zeigt Rotkohlsaft?",
+      "pairs": [
+        {
+          "left": "mit Zitronensaft",
+          "right": "rot"
+        },
+        {
+          "left": "mit Leitungswasser",
+          "right": "violett"
+        },
+        {
+          "left": "mit Natron-Lösung",
+          "right": "grün"
+        }
+      ],
+      "explanation": "Sauer, neutral, basisch – drei Farben."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Rotkohlsaft wird in Säuren ___ und in Laugen ___.",
+      "answers": [
+        "rot",
+        "grün"
+      ],
+      "distractors": [
+        "violett",
+        "gelb"
+      ],
+      "explanation": "Violett bleibt er nur in neutralen Lösungen."
+    }
+  ]
+}

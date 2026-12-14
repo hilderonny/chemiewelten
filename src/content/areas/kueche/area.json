@@ -1,0 +1,25 @@
+{
+  "id": "kueche",
+  "title": "Küchenchemie",
+  "description": "Chemie zum Nachkochen: Rotkohl als Anzeiger, Backpulver, Brausepulver, Zucker, Salzkristalle und Putzen mit Essig – mit Versuchen für zu Hause, zusammen mit Erwachsenen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "unlock": {
+    "after": [
+      "saeuren-laugen"
+    ]
+  },
+  "lessons": [
+    "rotkohl-anzeiger",
+    "backpulver",
+    "brausepulver",
+    "staerke-finden",
+    "zucker",
+    "salzkristalle",
+    "putzen",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-kueche"
+}

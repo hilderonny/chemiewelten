@@ -1,0 +1,76 @@
+{
+  "areaId": "kueche",
+  "lessons": [
+    {
+      "id": "rotkohl-anzeiger",
+      "title": "Rotkohl als Anzeiger",
+      "topic": "Making red cabbage juice at home (with adults) and testing kitchen liquids: lemon juice and vinegar turn it red, baking soda solution turns it green.",
+      "goals": [
+        "Du kannst erklären, wie du zu Hause Rotkohlsaft als Anzeiger herstellst.",
+        "Du kannst Küchenflüssigkeiten als sauer oder basisch einordnen."
+      ]
+    },
+    {
+      "id": "backpulver",
+      "title": "Backpulver",
+      "topic": "Baking soda releases carbon dioxide with an acid or with heat; baking powder contains baking soda plus an acid; why dough rises in the oven.",
+      "goals": [
+        "Du kannst erklären, warum Kuchenteig aufgeht.",
+        "Du kannst die zwei Wege nennen, wie Natron Gas abgibt."
+      ]
+    },
+    {
+      "id": "brausepulver",
+      "title": "Brausepulver",
+      "topic": "Citric acid and baking soda fizz as soon as water is added; making lemonade powder at home (sugar, baking soda, citric acid).",
+      "goals": [
+        "Du kannst erklären, warum Brausepulver im Mund prickelt.",
+        "Du kannst Brausepulver mit Erwachsenen selbst herstellen."
+      ]
+    },
+    {
+      "id": "staerke-finden",
+      "title": "Stärke finden",
+      "topic": "Starch in potatoes, bread, pasta and rice; the iodine test (virtual only); starch as plants' energy store.",
+      "goals": [
+        "Du kannst Lebensmittel mit Stärke nennen.",
+        "Du kannst Stärke im Labor nachweisen."
+      ]
+    },
+    {
+      "id": "zucker",
+      "title": "Zucker",
+      "topic": "Sugar dissolves faster in warm water, forms crystals (rock candy), turns into caramel when heated and finally chars to carbon and water.",
+      "goals": [
+        "Du kannst erklären, was mit Zucker beim Erhitzen passiert.",
+        "Du kannst erklären, warum sich Zucker in Tee schneller löst als in Eistee."
+      ]
+    },
+    {
+      "id": "salzkristalle",
+      "title": "Salzkristalle",
+      "topic": "Growing salt crystals by letting salt water evaporate (home experiment); sea salt from evaporation ponds; salt is not changed by dissolving.",
+      "goals": [
+        "Du kannst Salzkristalle züchten.",
+        "Du kannst erklären, wie Meersalz gewonnen wird."
+      ]
+    },
+    {
+      "id": "putzen",
+      "title": "Putzen mit Chemie",
+      "topic": "Vinegar dissolves lime in the kettle, soap loosens fat; cleaners are bases or acids and must never be mixed or touched without adults.",
+      "goals": [
+        "Du kannst erklären, warum Essig Kalk entfernt.",
+        "Du kannst die wichtigste Sicherheitsregel für Putzmittel nennen."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Küchenchemie",
+      "topic": "Mixed recap of the kitchen experiments.",
+      "goals": [
+        "Du kannst Küchenversuche erklären und sicher durchführen."
+      ]
+    }
+  ]
+}

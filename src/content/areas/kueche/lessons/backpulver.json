@@ -1,0 +1,117 @@
+{
+  "id": "backpulver",
+  "title": "Backpulver",
+  "intro": "Du lernst, warum Kuchenteig im Ofen aufgeht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Natron und Säure",
+      "text": "Natron sprudelt, wenn es auf eine Säure trifft, zum Beispiel auf Essig. Dabei entsteht das Gas Kohlenstoffdioxid.",
+      "tip": "Natron + Säure → Kohlenstoffdioxid."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass Natron mit Essig sprudeln.",
+      "shelf": [
+        "natron",
+        "essig",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "natron-essig"
+        ]
+      },
+      "explanation": "Natron und Essig bilden Kohlenstoffdioxid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Gas entsteht, wenn Natron auf Essig trifft?",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Sauerstoff",
+        "Wasserstoff"
+      ],
+      "answer": 0,
+      "explanation": "Die Bläschen sind Kohlenstoffdioxid."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wärme reicht auch",
+      "text": "Natron gibt auch ohne Säure Kohlenstoffdioxid ab, wenn es warm wird. Dafür reicht schon wenig Wärme.",
+      "tip": "Warmes Natron gibt Gas ab."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Lass Natron nur mit Wärme Gas abgeben.",
+      "shelf": [
+        "natron",
+        "zucker"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "natron-erhitzen"
+        ]
+      },
+      "explanation": "Warmes Natron zerfällt und gibt Kohlenstoffdioxid ab."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Natron gibt nur mit einer Säure ein Gas ab.",
+      "answer": false,
+      "explanation": "Auch Wärme allein reicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Backpulver im Teig",
+      "text": "Backpulver ist Natron mit einer trockenen Säure. Etwas Stärke hält es trocken.\n\nIm feuchten Teig und im heißen Ofen entsteht Kohlenstoffdioxid. Die Bläschen bleiben im Teig hängen – der Kuchen geht auf.",
+      "tip": "Gasbläschen lassen den Teig aufgehen."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was steckt in Backpulver? Mehrere Antworten sind richtig.",
+      "options": [
+        "Natron",
+        "eine trockene Säure",
+        "Hefe",
+        "Kochsalz"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Natron und Säure liefern zusammen das Gas."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Wie geht ein Kuchen auf? Ordne.",
+      "items": [
+        "Backpulver in den Teig rühren",
+        "Den Kuchen in den heißen Ofen schieben",
+        "Natron gibt Kohlenstoffdioxid ab",
+        "Der Teig geht auf"
+      ],
+      "explanation": "Erst Wärme und Feuchtigkeit, dann Gas, dann geht der Teig auf."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von warmem Natron aus.",
+      "reaction": "natron-erhitzen",
+      "explanation": "2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂."
+    }
+  ]
+}

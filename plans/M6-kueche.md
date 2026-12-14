@@ -22,3 +22,7 @@ As in M5; baseline green.
 
 ## 2. Steps / 3. Tests / 4. Docs / 5. Acceptance
 As in M5 (outline → review → lessons → review; validator green; README, status, Progress, assumptions).
+
+## Status
+- [x] Tests, validate, build green; browser test passes (56 lessons)
+- [ ] Owner review of lessons

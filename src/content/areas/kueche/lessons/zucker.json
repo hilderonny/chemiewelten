@@ -1,0 +1,124 @@
+{
+  "id": "zucker",
+  "title": "Zucker",
+  "intro": "Du lernst, was Zucker beim Lösen und Erhitzen macht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zucker löst sich",
+      "text": "Zucker löst sich beim Rühren in Wasser. In warmem Wasser geht es schneller, weil sich die Teilchen schneller bewegen.",
+      "tip": "Warm löst schneller."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Löse Zucker in Wasser.",
+      "shelf": [
+        "zucker",
+        "wasser",
+        "kochsalz"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "zucker-loesen"
+        ]
+      },
+      "explanation": "Zucker verteilt sich im Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wo löst sich Zucker am schnellsten?",
+      "options": [
+        "in heißem Tee",
+        "in kaltem Tee",
+        "in Eistee"
+      ],
+      "answer": 0,
+      "explanation": "Wärme macht die Teilchen schnell."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zuckerkristalle",
+      "text": "Hängt man einen Faden in eine sehr süße Lösung, wachsen daran langsam große Zuckerkristalle. So entsteht Kandiszucker.",
+      "tip": "Kandis = große Zuckerkristalle."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Kandiszucker besteht aus großen Zuckerkristallen.",
+      "answer": true,
+      "explanation": "Die Kristalle wachsen langsam aus der Lösung."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zucker in der Hitze",
+      "text": "Erhitzt man Zucker, schmilzt er und wird braun: Karamell. Wird es noch heißer, wird er schwarz. Übrig bleibt Kohlenstoff, Wasserdampf entweicht.\n\nHeißer Zucker verbrennt die Haut sehr stark – erhitzen nur hier im Spiel.",
+      "tip": "Erst Karamell, dann Kohle."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Erhitze Zucker, bis er schwarz wird.",
+      "shelf": [
+        "zucker",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "zucker-verkohlt"
+        ]
+      },
+      "explanation": "In großer Hitze zerfällt Zucker in Kohlenstoff und Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Was passiert nacheinander, wenn Zucker immer heißer wird?",
+      "items": [
+        "Zucker schmilzt.",
+        "Zucker wird braun: Karamell.",
+        "Zucker wird schwarz: Kohle."
+      ],
+      "explanation": "Am Ende bleibt nur Kohlenstoff übrig."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Erhitze Zucker stark. Was bleibt übrig?",
+      "shelf": [
+        "zucker"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "schwarze Kohle",
+            "weißes Pulver",
+            "gar nichts"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Der Kohlenstoff im Zucker bleibt als Kohle zurück."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Zersetzung von Zucker aus.",
+      "reaction": "zucker-verkohlt",
+      "explanation": "C₁₂H₂₂O₁₁ → 12 C + 11 H₂O."
+    }
+  ]
+}

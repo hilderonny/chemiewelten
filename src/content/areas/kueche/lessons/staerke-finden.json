@@ -1,0 +1,135 @@
+{
+  "id": "staerke-finden",
+  "title": "Stärke finden",
+  "intro": "Du lernst, wo Stärke steckt und wie man sie nachweist.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Energiespeicher",
+      "text": "Pflanzen speichern Energie als Stärke. Viel davon steckt in Kartoffeln, Brot, Nudeln und Reis.\n\nZucker und Salz sind keine Stärke.",
+      "tip": "Kartoffeln, Brot, Nudeln, Reis: viel Stärke."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Worin steckt viel Stärke? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kartoffeln",
+        "Reis",
+        "Würfelzucker",
+        "Kochsalz"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Kartoffeln und Reis sind Stärke-Speicher."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Stärke ist der Energiespeicher vieler Pflanzen.",
+      "answer": true,
+      "explanation": "Genau dafür bilden Pflanzen Stärke."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Iod-Test",
+      "text": "Iod färbt Stärke tiefblau. So findet man Stärke in Lebensmitteln.\n\nIod ist giftig und färbt die Haut. Den Test gibt es darum nur hier im Spiel.",
+      "tip": "Iod färbt Stärke tiefblau."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Weise Stärke nach.",
+      "shelf": [
+        "iod",
+        "staerke",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "iod-staerke"
+        ]
+      },
+      "explanation": "Iod und Stärke ergeben die tiefblaue Farbe."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Prüfe Zucker mit Iod. Wird er blau?",
+      "shelf": [
+        "iod",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, tiefblau."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Zucker ist keine Stärke."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Farbe zeigt Stärke mit Iod?",
+      "options": [
+        "tiefblau",
+        "rot",
+        "grün"
+      ],
+      "answer": 0,
+      "explanation": "Tiefblau ist das Zeichen für Stärke."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Stärke im Alltag",
+      "text": "Das Kochwasser von Kartoffeln ist trüb von Stärke. Mit Stärke werden Soßen dick, und früher machte man damit Hemdkragen steif.",
+      "tip": "Stärke macht Soßen dick."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was passt?",
+      "pairs": [
+        {
+          "left": "Kartoffel",
+          "right": "enthält viel Stärke"
+        },
+        {
+          "left": "Würfelzucker",
+          "right": "enthält keine Stärke"
+        },
+        {
+          "left": "Iod",
+          "right": "färbt Stärke blau"
+        }
+      ],
+      "explanation": "Iod hilft, Stärke zu finden."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Iod färbt ___ tiefblau. Pflanzen speichern darin ___.",
+      "answers": [
+        "Stärke",
+        "Energie"
+      ],
+      "distractors": [
+        "Zucker",
+        "Wasser"
+      ],
+      "explanation": "Stärke ist der Energiespeicher der Pflanzen."
+    }
+  ]
+}

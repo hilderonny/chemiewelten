@@ -1,0 +1,131 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Küchenchemie",
+  "intro": "Du wiederholst alles aus dem Gebiet Küchenchemie.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Säuren in der Küche",
+      "text": "Zitronensaft und Essig sind Säuren. Rotkohlsaft zeigt sie rot an. Natron sprudelt mit ihnen und lässt Kuchen aufgehen.",
+      "tip": "Säure + Natron → Kohlenstoffdioxid."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Färbe Rotkohlsaft rot.",
+      "shelf": [
+        "rotkohlsaft",
+        "essig",
+        "zitronensaft"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-saeure",
+          "rotkohl-zitrone"
+        ]
+      },
+      "explanation": "Beide Küchensäuren färben den Saft rot."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Lass Natron mit Essig sprudeln.",
+      "shelf": [
+        "natron",
+        "essig"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "natron-essig"
+        ]
+      },
+      "explanation": "Es entsteht Kohlenstoffdioxid."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum geht Kuchenteig auf?",
+      "options": [
+        "Backpulver bildet Kohlenstoffdioxid-Bläschen.",
+        "Der Zucker schmilzt.",
+        "Das Mehl wird zu Gas."
+      ],
+      "answer": 0,
+      "explanation": "Die Gasbläschen blähen den Teig auf."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Brause, Zucker und Kalk",
+      "text": "Zitronensäure und Natron prickeln, starke Hitze macht Zucker zu Kohle, Essig löst Kalk.",
+      "tip": "Drei Küchenreaktionen."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Mach Brause im Glas.",
+      "shelf": [
+        "zitronensaft",
+        "natron"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zitrone-natron"
+        ]
+      },
+      "explanation": "Zitronensaft und Natron bilden prickelndes Kohlenstoffdioxid."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Beim starken Erhitzen wird Zucker zu Kohle.",
+      "answer": true,
+      "explanation": "Erst Karamell, dann Kohle."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Entkalke mit einem Mittel aus der Küche.",
+      "shelf": [
+        "essig",
+        "kalk"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "essig-kalk"
+        ]
+      },
+      "explanation": "Essig löst Kalk."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Sicher zu Hause",
+      "text": "Rotkohlsaft, Salzkristalle und Brausepulver kannst du zu Hause ausprobieren – immer zusammen mit Erwachsenen. Putzmittel mischt man nie.",
+      "tip": "Nur zusammen mit Erwachsenen ausprobieren."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Versuche darfst du zusammen mit Erwachsenen zu Hause machen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Rotkohlsaft herstellen",
+        "Salzkristalle züchten",
+        "Brausepulver mischen",
+        "Putzmittel mischen",
+        "Zucker allein auf dem Herd erhitzen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Putzmittel mischt man nie, und heißer Zucker gehört in Erwachsenenhände."
+    }
+  ]
+}

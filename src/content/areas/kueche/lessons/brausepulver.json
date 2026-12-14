@@ -1,0 +1,130 @@
+{
+  "id": "brausepulver",
+  "title": "Brausepulver",
+  "intro": "Du lernst, warum Brausepulver prickelt, und wie du es selbst machst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Trocken passiert nichts",
+      "text": "Brausepulver enthält Zitronensäure und Natron. Solange beide trocken sind, passiert nichts.\n\nErst Wasser startet die Reaktion – in der Tüte bleibt alles ruhig.",
+      "tip": "Erst Wasser startet die Brause."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Mische trockene Zitronensäure und Natron. Passiert etwas?",
+      "shelf": [
+        "zitronensaeure",
+        "natron"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, es sprudelt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ohne Wasser reagieren die trockenen Pulver nicht."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Trockenes Brausepulver sprudelt schon in der Tüte.",
+      "answer": false,
+      "explanation": "Erst das Wasser in deinem Mund startet die Reaktion."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Im Mund",
+      "text": "Im Mund löst der Speichel die Zitronensäure. Jetzt reagiert sie mit dem Natron wie Zitronensaft.\n\nEs entsteht Kohlenstoffdioxid, das prickelt. Dabei wird es sogar etwas kühl.",
+      "tip": "Zitronensäure + Natron → prickelndes Kohlenstoffdioxid."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Gib Natron in Zitronensaft.",
+      "shelf": [
+        "zitronensaft",
+        "natron",
+        "zucker"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zitrone-natron"
+        ]
+      },
+      "explanation": "Zitronensäure und Natron bilden Kohlenstoffdioxid."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum prickelt Brausepulver im Mund?",
+      "options": [
+        "Es entstehen Bläschen aus Kohlenstoffdioxid.",
+        "Der Zucker kocht.",
+        "Das Natron wird heiß."
+      ],
+      "answer": 0,
+      "explanation": "Das Gas prickelt auf der Zunge."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Selbst gemacht",
+      "text": "Für Brausepulver mischst du zwei Teelöffel Zucker, einen Teelöffel Natron und einen Teelöffel Zitronensäure aus dem Supermarkt. Bewahre es trocken auf.\n\nNur zusammen mit Erwachsenen ausprobieren.",
+      "tip": "Nur zusammen mit Erwachsenen ausprobieren."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was brauchst du für Brausepulver? Mehrere Antworten sind richtig.",
+      "options": [
+        "Zucker",
+        "Natron",
+        "Zitronensäure",
+        "Kochsalz",
+        "Essig"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Zucker für den Geschmack, Natron und Zitronensäure für das Prickeln."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Gib Natron in Zitronensaft. Wird das Glas warm oder kalt?",
+      "shelf": [
+        "zitronensaft",
+        "natron"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "kalt",
+            "warm",
+            "gleich"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Die Reaktion nimmt Wärme auf. Darum fühlt sich Brause kühl an."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Brause-Reaktion aus.",
+      "reaction": "zitrone-natron",
+      "explanation": "C₆H₈O₇ + 3 NaHCO₃ → Na₃C₆H₅O₇ + 3 H₂O + 3 CO₂."
+    }
+  ]
+}

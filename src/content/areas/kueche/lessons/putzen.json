@@ -1,0 +1,122 @@
+{
+  "id": "putzen",
+  "title": "Putzen mit Chemie",
+  "intro": "Du lernst, wie Essig und Seife beim Putzen helfen und was du dabei beachten musst.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Essig gegen Kalk",
+      "text": "Im Wasserkocher bildet sich eine weiße Kruste aus Kalk. Essig ist eine Säure und löst den Kalk auf. Dabei sprudelt Kohlenstoffdioxid.",
+      "tip": "Säure löst Kalk."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Entferne Kalk mit Essig.",
+      "shelf": [
+        "essig",
+        "kalk",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "essig-kalk"
+        ]
+      },
+      "explanation": "Essig löst Kalk, dabei sprudelt Kohlenstoffdioxid."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum entfernt Essig Kalk?",
+      "options": [
+        "Essig ist eine Säure und löst Kalk.",
+        "Essig ist heiß.",
+        "Essig ist ein Gas."
+      ],
+      "answer": 0,
+      "explanation": "Säuren lösen Kalk auf."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Seife gegen Fett",
+      "text": "Fett lässt sich mit Wasser allein kaum abwaschen. Seife hilft: Ihre Teilchen halten sich an Fett und an Wasser fest und ziehen das Fett mit.\n\nSeifenwasser ist leicht basisch.",
+      "tip": "Seife verbindet Fett und Wasser."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Seife hilft, Fett mit Wasser abzuwaschen.",
+      "answer": true,
+      "explanation": "Seifenteilchen halten Fett und Wasser zusammen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die wichtigste Regel",
+      "text": "Putzmittel sind oft starke Säuren oder Laugen. Mischt man sie, können giftige Gase entstehen.\n\nDarum: Putzmittel nie mischen, nie in Trinkflaschen füllen und nur zusammen mit Erwachsenen benutzen.",
+      "tip": "Putzmittel nie mischen."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Regeln gelten für Putzmittel? Mehrere Antworten sind richtig.",
+      "options": [
+        "Putzmittel nie mischen",
+        "Nur mit Erwachsenen benutzen",
+        "Rohrreiniger mit der Hand anfassen",
+        "Reste in Trinkflaschen füllen"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Gemischte oder verwechselte Putzmittel sind gefährlich."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Essig mit Kalk aus.",
+      "reaction": "essig-kalk",
+      "explanation": "CaCO₃ + 2 CH₃COOH → Ca(CH₃COO)₂ + H₂O + CO₂."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Essig ist eine ___. Er löst ___.",
+      "answers": [
+        "Säure",
+        "Kalk"
+      ],
+      "distractors": [
+        "Lauge",
+        "Fett"
+      ],
+      "explanation": "Fett löst die Seife, Kalk der Essig."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Was hilft wobei?",
+      "pairs": [
+        {
+          "left": "Essig",
+          "right": "löst Kalk"
+        },
+        {
+          "left": "Seife",
+          "right": "löst Fett"
+        },
+        {
+          "left": "Rohrreiniger",
+          "right": "nur für Erwachsene"
+        }
+      ],
+      "explanation": "Jedes Mittel hat seine Aufgabe – und seine Regeln."
+    }
+  ]
+}

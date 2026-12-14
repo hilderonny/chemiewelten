@@ -1,0 +1,132 @@
+{
+  "id": "salzkristalle",
+  "title": "Salzkristalle",
+  "intro": "Du lernst, wie du Salzkristalle züchtest.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Salz bleibt Salz",
+      "text": "Kochsalz löst sich beim Rühren in Wasser. Es bleibt aber Salz – nur fein verteilt.",
+      "tip": "Gelöstes Salz bleibt Salz."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Löse Kochsalz in Wasser.",
+      "shelf": [
+        "kochsalz",
+        "wasser",
+        "sand"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "reaction": [
+          "kochsalz-loesen"
+        ]
+      },
+      "explanation": "Das Salz verteilt sich im Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Gelöstes Salz verwandelt sich in einen neuen Stoff.",
+      "answer": false,
+      "explanation": "Lösen ist keine Reaktion. Das Salz ist noch da."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kristalle züchten",
+      "text": "Löse viel Salz in warmem Wasser und gieß die Lösung in eine flache Schale. Stell sie einige Tage an einen warmen Ort.\n\nDas Wasser verdunstet, und das Salz bildet kleine Würfel: Kristalle. Nur zusammen mit Erwachsenen ausprobieren.",
+      "tip": "Nur zusammen mit Erwachsenen ausprobieren."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Wie züchtest du Salzkristalle?",
+      "items": [
+        "Viel Salz in warmem Wasser lösen",
+        "Die Lösung in eine flache Schale gießen",
+        "Einige Tage warm stehen lassen",
+        "Die Kristalle ansehen"
+      ],
+      "explanation": "Das Wasser muss langsam verdunsten."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welche Form haben Kochsalzkristalle?",
+      "options": [
+        "Würfel",
+        "Kugeln",
+        "Sterne"
+      ],
+      "answer": 0,
+      "explanation": "Kochsalz bildet würfelförmige Kristalle."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Meersalz",
+      "text": "Meersalz entsteht genauso: Man leitet Meerwasser in flache Becken. Die Sonne lässt das Wasser verdunsten, das Salz bleibt zurück.\n\nWärme und eine große Oberfläche lassen das Wasser schneller verdunsten.",
+      "tip": "Verdunsten: Wasser geht, Salz bleibt."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Beim Verdunsten verschwindet das ___. Das ___ bleibt zurück.",
+      "answers": [
+        "Wasser",
+        "Salz"
+      ],
+      "distractors": [
+        "Zucker",
+        "Sand"
+      ],
+      "explanation": "Salz verdunstet nicht."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was hilft, damit das Wasser schneller verdunstet? Mehrere Antworten sind richtig.",
+      "options": [
+        "ein warmer Ort",
+        "eine flache Schale",
+        "der Kühlschrank",
+        "ein Deckel"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Wärme und viel Oberfläche helfen, Kälte und ein Deckel bremsen."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Löse Kochsalz in Wasser. Was siehst du danach?",
+      "shelf": [
+        "kochsalz",
+        "wasser"
+      ],
+      "tools": [
+        "stir"
+      ],
+      "goal": {
+        "question": {
+          "options": [
+            "eine klare Lösung",
+            "weiße Flocken",
+            "Bläschen"
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Gelöstes Salz ist unsichtbar."
+    }
+  ]
+}

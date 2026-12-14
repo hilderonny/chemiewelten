@@ -1,14 +1,14 @@
 // Every build exercise must fit the 5×5 builder grid (and the browser test
 // can only solve what has a layout).
 import { describe, it, expect } from 'vitest'
-import { readdirSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { layoutMolecule, targetMolecule } from '../scripts/e2e/layout.mjs'
 import { substances } from '../src/content/chem/index.js'
 import { parseFormula, sameCounts, moleculeFormula } from '../src/lib/chem.js'
 
 const sameFormula = (mol, f) => sameCounts(parseFormula(moleculeFormula(mol)), parseFormula(f))
 const dir = new URL('../src/content/areas/', import.meta.url)
-const builds = readdirSync(dir).flatMap((a) => readdirSync(new URL(`${a}/lessons/`, dir)).flatMap((f) =>
+const builds = readdirSync(dir).filter((a) => existsSync(new URL(`${a}/lessons/`, dir))).flatMap((a) => readdirSync(new URL(`${a}/lessons/`, dir)).flatMap((f) =>
   JSON.parse(readFileSync(new URL(`${a}/lessons/${f}`, dir), 'utf8')).steps.filter((s) => s.type === 'build').map((s) => ({ where: `${a}/${f} ${s.id}`, s }))))
 
 describe('builder layouts', () => {
