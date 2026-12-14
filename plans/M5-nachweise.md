@@ -33,4 +33,4 @@ README area table, `CLAUDE.md` status, `docs/architecture.md` Progress, assumpti
 ## 5. Acceptance
 - [x] Tests, validate, build green
 - [x] All lessons playable at 360 px
-- [ ] Owner review of outline and lessons
+- [x] Owner review of outline and lessons
