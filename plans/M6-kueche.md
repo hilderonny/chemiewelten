@@ -25,4 +25,4 @@ As in M5 (outline → review → lessons → review; validator green; README, st
 
 ## Status
 - [x] Tests, validate, build green; browser test passes (56 lessons)
-- [ ] Owner review of lessons
+- [x] Owner review of lessons
