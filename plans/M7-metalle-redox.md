@@ -25,4 +25,4 @@ As in M5. Add a test that the copper chain is completable with the shelves of `l
 
 ## Status
 - [x] Tests, validate, build green; browser test passes (64 lessons); copper chain test added
-- [ ] Owner review of lessons
+- [x] Owner review of lessons
