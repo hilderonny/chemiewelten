@@ -12,7 +12,7 @@
 | M5 Area `nachweise` „Nachweise und Fällungen“ (uses the unused substances, makes every element discoverable) | ✔ | `plans/M5-nachweise.md` |
 | M6 Area `kueche` „Küchenchemie“ (everyday chemistry, home experiments with adults) | ✔ | `plans/M6-kueche.md` |
 | M7 Area `metalle` „Metalle und Elektronen“ (redox, reactivity series, copper cycle) | ✔ | `plans/M7-metalle-redox.md` |
-| M8 Area `organik` „Kohlenstoff-Welt“ (organic chemistry light, more for the builder) | ✔ (owner review of lessons pending) | `plans/M8-organik.md` |
+| M8 Area `organik` „Kohlenstoff-Welt“ (organic chemistry light, more for the builder) | ✔ | `plans/M8-organik.md` |
 
 ## Origin
 The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 2026) and is now independent: no shared package, no references back. Changes in one project are not carried over automatically.

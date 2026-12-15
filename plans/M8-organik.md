@@ -25,4 +25,4 @@ As in M5. Builder layouts for every new molecule must fit the 5×5 grid; check t
 
 ## Status
 - [x] Tests, validate, build green; browser test passes (72 lessons); unused-substance check is now an error
-- [ ] Owner review of lessons
+- [x] Owner review of lessons
