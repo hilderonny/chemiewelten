@@ -1,0 +1,132 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Kohlenstoff-Welt",
+  "intro": "Du wiederholst alles aus dem Gebiet Kohlenstoff-Welt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ketten und Bindungen",
+      "text": "Alkane haben nur Einfachbindungen: H = 2 · C + 2. Ethen hat eine Doppel-, Ethin eine Dreifachbindung.",
+      "tip": "Alkane, Ethen, Ethin."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Propan.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "propan"
+      },
+      "explanation": "C₃H₈: drei C, acht H."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Ethin.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "ethin"
+      },
+      "explanation": "H–C≡C–H."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Formel hat das Alkan mit zwei C-Atomen?",
+      "options": [
+        "C₂H₆",
+        "C₂H₄",
+        "C₂H₂"
+      ],
+      "answer": 0,
+      "explanation": "2 · 2 + 2 = 6 H."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gruppen und Verbrennen",
+      "text": "Die OH-Gruppe macht Alkohole, die COOH-Gruppe Säuren. Alle diese Stoffe verbrennen zu Kohlenstoffdioxid und Wasser.",
+      "tip": "OH: Alkohol. COOH: Säure."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue Essigsäure.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "essig"
+      },
+      "explanation": "CH₃–COOH."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verbrenne Campinggas.",
+      "shelf": [
+        "propan",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "propan-verbrennt"
+        ]
+      },
+      "explanation": "Propan verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Ethan aus.",
+      "reaction": "ethan-verbrennt",
+      "explanation": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Isomere und Eigenschaften",
+      "text": "Isomere haben dieselben Atome, aber einen anderen Bau – und darum andere Eigenschaften. Methanol ist giftig, Ethin brennt im Schweißbrenner, Ethen lässt Obst reifen.",
+      "tip": "Bau bestimmt die Eigenschaften."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Isomere haben dieselbe Summenformel.",
+      "answer": true,
+      "explanation": "Sie unterscheiden sich nur im Bau."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Was passt?",
+      "pairs": [
+        {
+          "left": "Methanol",
+          "right": "sehr giftig, nur virtuell"
+        },
+        {
+          "left": "Ethin",
+          "right": "Schweißbrenner"
+        },
+        {
+          "left": "Ethen",
+          "right": "lässt Obst reifen"
+        }
+      ],
+      "explanation": "Jede Kohlenstoff-Verbindung hat ihre Eigenschaften."
+    }
+  ]
+}

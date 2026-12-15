@@ -1,0 +1,110 @@
+{
+  "id": "die-alkane",
+  "title": "Die Alkane",
+  "intro": "Du lernst die einfachsten Kohlenstoff-Ketten kennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Familie",
+      "text": "Methan, Ethan und Propan gehören zu einer Familie: den Alkanen. Ihre Namen enden auf -an.\n\nMethan hat ein C-Atom, Ethan zwei, Propan drei. Alle C-Atome haben nur Einfachbindungen, der Rest ist mit H besetzt.",
+      "tip": "Alkane: nur C, H und Einfachbindungen."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Methan: CH₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "formula": "CH4"
+      },
+      "explanation": "Ein C mit vier H."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue Ethan: C₂H₆.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "ethan"
+      },
+      "explanation": "Zwei C verbunden, an jedem drei H."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie heißt das Alkan mit drei C-Atomen?",
+      "options": [
+        "Propan",
+        "Butan",
+        "Ethan"
+      ],
+      "answer": 0,
+      "explanation": "Meth- 1, Eth- 2, Prop- 3."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Muster",
+      "text": "Bei Alkanen gilt: doppelt so viele H wie C, plus zwei. Propan C₃H₈: 3 · 2 + 2 = 8.\n\nDas nächste Alkan, Butan C₄H₁₀, passt nicht mehr auf unser Baufeld – seine Kette ist zu lang.",
+      "code": "CH₄   C₂H₆   C₃H₈   C₄H₁₀",
+      "tip": "H = 2 · C + 2"
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue Propan: C₃H₈.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "propan"
+      },
+      "explanation": "Drei C in einer Reihe, außen je drei H, in der Mitte zwei."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele H-Atome hat ein Alkan mit 4 C-Atomen? Schreib die Zahl.",
+      "answers": [
+        "10",
+        "zehn"
+      ],
+      "explanation": "4 · 2 + 2 = 10: Butan ist C₄H₁₀."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welcher Name passt zur Formel?",
+      "pairs": [
+        {
+          "left": "CH₄",
+          "right": "Methan"
+        },
+        {
+          "left": "C₂H₆",
+          "right": "Ethan"
+        },
+        {
+          "left": "C₃H₈",
+          "right": "Propan"
+        }
+      ],
+      "explanation": "Die Vorsilbe zählt die C-Atome."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "In Alkanen hat jedes C-Atom vier Bindungen.",
+      "answer": true,
+      "explanation": "Kohlenstoff hat immer vier Bindungen."
+    }
+  ]
+}

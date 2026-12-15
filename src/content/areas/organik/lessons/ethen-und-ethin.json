@@ -1,0 +1,129 @@
+{
+  "id": "ethen-und-ethin",
+  "title": "Ethen und Ethin",
+  "intro": "Du lernst Kohlenstoff-Moleküle mit Doppel- und Dreifachbindung kennen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ethen",
+      "text": "Teilen zwei C-Atome eine Doppelbindung, bleiben für jedes nur zwei H. So ist Ethen gebaut: C₂H₄.\n\nEthen lässt Obst reifen. Aus ihm macht man den Kunststoff Polyethylen, zum Beispiel für Tüten.",
+      "code": "H     H\n  C=C\nH     H",
+      "tip": "Ethen: C=C."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Ethen: C₂H₄.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "ethen"
+      },
+      "explanation": "Zwei C mit Doppelbindung, an jedem zwei H."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ethen hat eine Doppelbindung zwischen den C-Atomen.",
+      "answer": true,
+      "explanation": "Darum hat jedes C nur noch zwei H."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ethin",
+      "text": "Mit einer Dreifachbindung bleibt für jedes C nur ein H: Ethin C₂H₂.\n\nEthin brennt mit reinem Sauerstoff so heiß, dass man damit Metall schweißt. Es ist explosiv – nur hier im Spiel.",
+      "code": "H–C≡C–H",
+      "tip": "Ethin: C≡C."
+    },
+    {
+      "id": "e3",
+      "type": "build",
+      "prompt": "Baue Ethin: H–C≡C–H.",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "target": {
+        "substance": "ethin"
+      },
+      "explanation": "Zwei C mit Dreifachbindung, an jedem ein H."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wie viele H-Atome hat ein Ethin-Molekül?",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Die Dreifachbindung lässt jedem C nur ein H."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Zünde den Schweißbrenner.",
+      "shelf": [
+        "ethin",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethin-verbrennt"
+        ]
+      },
+      "explanation": "Ethin und Sauerstoff geben eine sehr heiße Flamme."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mehr Bindungen, weniger H",
+      "text": "Ethan C₂H₆, Ethen C₂H₄, Ethin C₂H₂: Je mehr Bindungen die C-Atome untereinander teilen, desto weniger H haben Platz.",
+      "tip": "Ethan 6 H, Ethen 4 H, Ethin 2 H."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Ordne von vielen zu wenigen H-Atomen.",
+      "items": [
+        "Ethan",
+        "Ethen",
+        "Ethin"
+      ],
+      "explanation": "Einfach-, Doppel-, Dreifachbindung."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Verbrenne Ethen.",
+      "shelf": [
+        "ethen",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethen-verbrennt"
+        ]
+      },
+      "explanation": "Auch Ethen verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e8",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Ethin aus.",
+      "reaction": "ethin-verbrennt",
+      "explanation": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O."
+    }
+  ]
+}

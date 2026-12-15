@@ -1,0 +1,141 @@
+{
+  "id": "isomere-im-labor",
+  "title": "Isomere im Labor",
+  "intro": "Du vergleichst Isomere im Labor und baust Isopropanol.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gleiche Formel, gleiche Asche",
+      "text": "Ethanol und Dimethylether haben beide die Formel C₂H₆O. Beim Verbrennen entstehen darum dieselben Stoffe: Kohlenstoffdioxid und Wasser.\n\nBeide sind leicht entzündlich – nur hier im Spiel.",
+      "tip": "Gleiche Atome → gleiche Verbrennungsprodukte."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Dimethylether.",
+      "shelf": [
+        "dimethylether",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "dimethylether-verbrennt"
+        ]
+      },
+      "explanation": "Dimethylether verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Verbrenne Ethanol.",
+      "shelf": [
+        "ethanol",
+        "sauerstoff",
+        "dimethylether"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethanol-verbrennt"
+        ]
+      },
+      "explanation": "Ethanol verbrennt zu denselben Stoffen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Ethanol und Dimethylether verbrennen zu denselben Stoffen.",
+      "answer": true,
+      "explanation": "Beide bestehen aus denselben Atomen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Aber verschieden",
+      "text": "Trotzdem sind es verschiedene Stoffe: Ethanol ist flüssig, Dimethylether ein Gas, das in Sprühdosen steckt.",
+      "tip": "Anderer Bau, andere Eigenschaften."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue das Isomer mit der Formel C₂H₆O, das ein Gas ist.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "formula": "C2H6O"
+      },
+      "explanation": "Dimethylether: Das O sitzt zwischen den beiden C.",
+      "accept": [
+        "dimethylether"
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was unterscheidet Ethanol und Dimethylether?",
+      "options": [
+        "ihr Bau und ihr Zustand",
+        "ihre Atome",
+        "ihre Verbrennungsprodukte"
+      ],
+      "answer": 0,
+      "explanation": "Atome und Produkte sind gleich, der Bau nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Isopropanol",
+      "text": "Isopropanol C₃H₈O steckt in Desinfektionsmitteln. Seine OH-Gruppe sitzt am mittleren von drei C-Atomen.\n\nEs ist leicht entzündlich.",
+      "code": "  H H H\nH–C–C–C–H\n  H O H\n    H",
+      "tip": "Isopropanol: OH in der Mitte."
+    },
+    {
+      "id": "e6",
+      "type": "build",
+      "prompt": "Baue Isopropanol.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "isopropanol"
+      },
+      "explanation": "Drei C in einer Reihe, am mittleren das O mit seinem H."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Verbrenne Isopropanol.",
+      "shelf": [
+        "isopropanol",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "isopropanol-verbrennt"
+        ]
+      },
+      "explanation": "Auch Isopropanol verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e8",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Isopropanol aus.",
+      "reaction": "isopropanol-verbrennt",
+      "explanation": "2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O."
+    }
+  ]
+}

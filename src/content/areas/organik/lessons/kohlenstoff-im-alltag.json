@@ -1,0 +1,144 @@
+{
+  "id": "kohlenstoff-im-alltag",
+  "title": "Kohlenstoff im Alltag",
+  "intro": "Du lernst, warum es so viele Kohlenstoff-Verbindungen gibt und wo sie dir begegnen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Warum so viele?",
+      "text": "Kohlenstoff hat vier Bindungen. Er bildet lange Ketten, Doppel- und Dreifachbindungen und verbindet sich mit H, O und N.\n\nDarum gibt es Millionen verschiedener Kohlenstoff-Verbindungen.",
+      "tip": "Vier Bindungen + Ketten = riesige Vielfalt."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Warum bildet Kohlenstoff so viele Stoffe? Mehrere Antworten sind richtig.",
+      "options": [
+        "Er hat vier Bindungen.",
+        "Er bildet Ketten.",
+        "Er ist ein Edelgas.",
+        "Er hat nur eine Bindung."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Vier Bindungen und Ketten machen die Vielfalt möglich."
+    },
+    {
+      "id": "e2",
+      "type": "build",
+      "prompt": "Baue ein Molekül mit drei C-Atomen und einer OH-Gruppe, das auf das Baufeld passt.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "formula": "C3H8O"
+      },
+      "explanation": "Isopropanol passt, weil seine OH-Gruppe in der Mitte sitzt.",
+      "accept": [
+        "isopropanol"
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Überall Kohlenstoff",
+      "text": "Erdgas und Campinggas, Alkohol im Desinfektionsmittel, Essig, Zucker und Stärke im Essen, Kunststoff aus Ethen: Alles sind Kohlenstoff-Verbindungen.\n\nErhitzt man Zucker stark, bleibt schwarze Kohle übrig. Das zeigt den Kohlenstoff darin.",
+      "tip": "Kohlenstoff steckt in Essen, Brennstoffen und Kunststoff."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welcher Stoff steckt darin?",
+      "pairs": [
+        {
+          "left": "Erdgas",
+          "right": "Methan"
+        },
+        {
+          "left": "Campinggas",
+          "right": "Propan"
+        },
+        {
+          "left": "Desinfektionsmittel",
+          "right": "Isopropanol"
+        },
+        {
+          "left": "Plastiktüte",
+          "right": "Kunststoff aus Ethen"
+        }
+      ],
+      "explanation": "Kohlenstoff-Verbindungen begegnen dir überall."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Zeig, dass Zucker Kohlenstoff enthält.",
+      "shelf": [
+        "zucker",
+        "wasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "zucker-verkohlt"
+        ]
+      },
+      "explanation": "In großer Hitze bleibt vom Zucker schwarzer Kohlenstoff."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kohlenstoff im Kreislauf",
+      "text": "Verbrennt man Kohlenstoff-Verbindungen, entsteht Kohlenstoffdioxid. Pflanzen nehmen es wieder auf und bauen daraus Zucker und Stärke.",
+      "tip": "Verbrennen → CO₂ → Pflanzen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Beim Verbrennen von Kohlenstoff-Verbindungen entsteht Kohlenstoffdioxid.",
+      "answer": true,
+      "explanation": "Aus jedem C-Atom wird ein CO₂."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Zeig mit Kalkwasser, dass beim Verbrennen von Erdgas Kohlenstoffdioxid entsteht.",
+      "shelf": [
+        "methan",
+        "sauerstoff",
+        "kalkwasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Das Kohlenstoffdioxid aus dem Methan trübt das Kalkwasser."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Kohlenstoff hat ___ Bindungen und bildet lange ___.",
+      "answers": [
+        "vier",
+        "Ketten"
+      ],
+      "distractors": [
+        "zwei",
+        "Kugeln"
+      ],
+      "explanation": "Daher kommt die Vielfalt der Kohlenstoff-Verbindungen."
+    }
+  ]
+}

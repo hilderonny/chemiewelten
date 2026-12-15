@@ -1,0 +1,26 @@
+{
+  "id": "organik",
+  "title": "Kohlenstoff-Welt",
+  "description": "Ketten, Alkohole und Säuren aus Kohlenstoff: Alkane bauen, Brennstoffe vergleichen, Ethin und Essigsäure kennenlernen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "molekuele",
+      "verbrennung"
+    ]
+  },
+  "lessons": [
+    "die-alkane",
+    "alkane-verbrennen",
+    "methanol",
+    "ethen-und-ethin",
+    "essigsaeure",
+    "isomere-im-labor",
+    "kohlenstoff-im-alltag",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-organik"
+}

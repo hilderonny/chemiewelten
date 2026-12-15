@@ -90,9 +90,13 @@ export async function checkContent(root = CONTENT_DIR) {
   }
   for (const msg of checkAreaGraph(graph)) add(root, msg)
   for (const msg of checkTutorials(played)) add(root, msg)
+  // Every substance and every discoverable element must be reachable by a player.
+  // An error for the app's content; only a warning for other roots (test fixtures
+  // with a few lessons but the full chemistry data).
+  const report = root === CONTENT_DIR ? (msg) => add(root, msg) : (msg) => warnings.push(msg)
   const unreachable = unreachableSubstances(played, chem.data)
-  if (unreachable.length) warnings.push(`${unreachable.length} substances are on no lesson shelf and made by no reaction: ${unreachable.join(', ')}`)
+  if (unreachable.length) report(`${unreachable.length} substances are on no lesson shelf and made by no reaction: ${unreachable.join(', ')}`)
   const lost = unreachableElements(played, chem.data)
-  if (lost.length) warnings.push(`${lost.length} discoverable elements cannot be discovered yet (no lesson substance, not reachable in the free lab): ${lost.join(', ')}`)
+  if (lost.length) report(`${lost.length} discoverable elements cannot be discovered (no lesson substance, not reachable in the free lab): ${lost.join(', ')}`)
   return { problems, warnings, areaIds }
 }

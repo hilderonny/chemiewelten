@@ -1,0 +1,76 @@
+{
+  "areaId": "organik",
+  "lessons": [
+    {
+      "id": "die-alkane",
+      "title": "Die Alkane",
+      "topic": "Methane, ethane and propane as a series: names ending in -an, the pattern „twice as many H as C, plus two“ (CₙH₂ₙ₊₂); building them.",
+      "goals": [
+        "Du kannst Methan, Ethan und Propan bauen und benennen.",
+        "Du kannst die Formel eines Alkans aus der Zahl der C-Atome ableiten."
+      ]
+    },
+    {
+      "id": "alkane-verbrennen",
+      "title": "Alkane als Brennstoffe",
+      "topic": "Methane, ethane and propane (camping gas) burn to carbon dioxide and water; the longer the chain, the more oxygen is needed; balancing propane burning.",
+      "goals": [
+        "Du kannst die Verbrennung von Alkanen im Labor durchführen.",
+        "Du kannst die Verbrennung von Propan ausgleichen."
+      ]
+    },
+    {
+      "id": "methanol",
+      "title": "Methanol und Ethanol",
+      "topic": "Methanol (CH₃OH) is the smallest alcohol; it looks and smells like ethanol but is very poisonous (blindness), virtual only; both burn.",
+      "goals": [
+        "Du kannst Methanol bauen und mit Ethanol vergleichen.",
+        "Du kannst erklären, warum Methanol gefährlich ist."
+      ]
+    },
+    {
+      "id": "ethen-und-ethin",
+      "title": "Ethen und Ethin",
+      "topic": "Carbon double and triple bonds: ethene (fruit ripening, raw material for plastic) and ethyne (welding torch); building C=C and C≡C.",
+      "goals": [
+        "Du kannst Ethen und Ethin bauen.",
+        "Du kannst erklären, wofür man Ethen und Ethin nutzt."
+      ]
+    },
+    {
+      "id": "essigsaeure",
+      "title": "Essigsäure",
+      "topic": "The carboxyl group –COOH makes acetic acid an acid; building it, comparing it with ethanol (–OH), and its reactions with bases and lime.",
+      "goals": [
+        "Du kannst Essigsäure bauen und die Säuregruppe zeigen.",
+        "Du kannst OH-Gruppe und COOH-Gruppe unterscheiden."
+      ]
+    },
+    {
+      "id": "isomere-im-labor",
+      "title": "Isomere im Labor",
+      "topic": "Ethanol and dimethyl ether have the same formula and burn to the same products, but one is a liquid and the other a gas; isopropanol (C₃H₈O) as disinfectant.",
+      "goals": [
+        "Du kannst zeigen, dass Isomere gleiche Verbrennungsprodukte haben.",
+        "Du kannst Isopropanol bauen."
+      ]
+    },
+    {
+      "id": "kohlenstoff-im-alltag",
+      "title": "Kohlenstoff im Alltag",
+      "topic": "Carbon compounds everywhere: fuels, alcohols, vinegar, sugar and starch, plastics from ethene; why carbon can build so many substances (four bonds, chains).",
+      "goals": [
+        "Du kannst Kohlenstoff-Verbindungen aus dem Alltag nennen.",
+        "Du kannst erklären, warum es so viele Kohlenstoff-Verbindungen gibt."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Kohlenstoff-Welt",
+      "topic": "Mixed recap: alkanes, alcohols, double and triple bonds, acetic acid, isomers, burning.",
+      "goals": [
+        "Du kannst Kohlenstoff-Moleküle bauen, benennen und ihre Verbrennung ausgleichen."
+      ]
+    }
+  ]
+}

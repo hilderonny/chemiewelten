@@ -53,7 +53,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 | `order` | 3–6 items listed in the **correct** order (the app shuffles). The order must be objectively determined. |
 | `match` | 3–5 pairs, every right side unique. |
 | `input` | Answer is 1–3 words. List common spelling variants in `answers` (grading ignores case and extra spaces). |
-| `build` | `elements`: the tray (builder elements only, the needed ones plus at most 1–2 extra). `target: { substance }` when exactly that molecule counts; `target: { formula }` when every isomer counts, `accept` to allow only some of them. At most 12 atoms, no rings (5×5 grid, neighbour bonds). |
+| `build` | `elements`: the tray (builder elements only, the needed ones plus at most 1–2 extra). `target: { substance }` when exactly that molecule counts; `target: { formula }` when every isomer counts, `accept` to allow only some of them. At most 12 atoms, no rings (5×5 grid, neighbour bonds). Chains of C atoms with four partners cannot bend on the grid: at most three C in a row (propane), branches only where the neighbours' H atoms do not need the same cell (isopropanol fits, butane and isobutane do not). `test/e2e-layout.test.js` checks every build target. |
 | `lab` | `shelf` 2–6 substances, `tools` only those the task needs. `goal: { reaction: [ids] }` (one must happen; the validator checks it can) or `goal: { question }` (experiment, then answer what was observed). The prompt says what to do, not which button. |
 | `balance` | `reaction` with an equation of 2–5 substances; the answer is the smallest whole-number coefficients (data guarantees them). |
 

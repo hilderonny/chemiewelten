@@ -1,0 +1,126 @@
+{
+  "id": "alkane-verbrennen",
+  "title": "Alkane als Brennstoffe",
+  "intro": "Du lernst, wie Alkane verbrennen und wie viel Sauerstoff sie brauchen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gas zum Heizen",
+      "text": "Alkane sind wichtige Brennstoffe: Methan ist Erdgas, Propan steckt in Campinggas-Flaschen. Beim Verbrennen entstehen Kohlenstoffdioxid und Wasser.\n\nDiese Gase sind leicht entzündlich – nur hier im Spiel.",
+      "tip": "Alkan + Sauerstoff → Kohlenstoffdioxid + Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verbrenne Propan.",
+      "shelf": [
+        "propan",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "propan-verbrennt"
+        ]
+      },
+      "explanation": "Propan verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Verbrenne Ethan.",
+      "shelf": [
+        "ethan",
+        "sauerstoff",
+        "stickstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "ethan-verbrennt"
+        ]
+      },
+      "explanation": "Ethan braucht Sauerstoff, nicht Stickstoff."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was entsteht, wenn ein Alkan verbrennt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kohlenstoffdioxid",
+        "Wasser",
+        "Wasserstoff",
+        "Stickstoff"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Aus C wird Kohlenstoffdioxid, aus H wird Wasser."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Längere Kette, mehr Sauerstoff",
+      "text": "Je mehr C- und H-Atome ein Alkan hat, desto mehr Sauerstoff braucht es. Methan braucht 2 O₂, Propan schon 5 O₂.\n\nBeim Ausgleichen hilft wieder: erst C, dann H, dann O.",
+      "tip": "Mehr Kette, mehr Sauerstoff."
+    },
+    {
+      "id": "e4",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Propan aus.",
+      "reaction": "propan-verbrennt",
+      "explanation": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O."
+    },
+    {
+      "id": "e5",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Methan aus.",
+      "reaction": "methan-verbrennt",
+      "explanation": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Alkan braucht pro Molekül am meisten Sauerstoff?",
+      "options": [
+        "Propan",
+        "Ethan",
+        "Methan"
+      ],
+      "answer": 0,
+      "explanation": "Propan hat die meisten Atome."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Abgas prüfen",
+      "text": "Das Kohlenstoffdioxid im Abgas zeigt Kalkwasser: Es wird trüb.",
+      "tip": "Kalkwasser zeigt CO₂."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Verbrenne Propan und weise das Kohlenstoffdioxid nach.",
+      "shelf": [
+        "propan",
+        "sauerstoff",
+        "kalkwasser"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kalkwasser-probe"
+        ]
+      },
+      "explanation": "Das Kohlenstoffdioxid aus dem Propan trübt das Kalkwasser."
+    }
+  ]
+}

@@ -39,3 +39,6 @@ Numbered; append new ones, never renumber.
 | 33 | M7 data: zinc and magnesium displace copper, zinc displaces iron, carbon reduces copper oxide, copper plating by electrolysis of copper sulfate solution. Shelves never pair a metal with a salt solution of a nobler metal whose reaction is missing (e.g. magnesium with iron sulfate). | The lab must follow the reactivity series exactly. |
 | 34 | Electrons are taught only as „Teilchen, die von einem Stoff zum anderen wandern“; no charges, ions or half-equations. | Plan M7 model decision; age 12–14. |
 | 35 | After M7 only dimethyl ether is unused (M8 puts it on a shelf); the validator warning stays until then. | Plan M5 section 3. |
+| 36 | M8 replaces the planned lesson „bent chains“ with isopropanol (C₃H₈O, 12 atoms, fits the grid); bent carbon chains cannot exist on the square grid. | Every C with four partners uses all four sides; neighbouring H atoms would need the same cell. |
+| 37 | The layout helper of the browser test places atoms depth-first with H first, so a branch is complete before another branch touches it (needed for isopropanol). | Mirrors how a player builds without stray docking. |
+| 38 | With M8 every substance is used and every discoverable element reachable; the validator now reports both as errors for the app content (assumptions 10, 24 resolved). | Plan M5 section 3. |

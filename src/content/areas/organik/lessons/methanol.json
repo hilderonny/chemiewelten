@@ -1,0 +1,121 @@
+{
+  "id": "methanol",
+  "title": "Methanol und Ethanol",
+  "intro": "Du lernst den kleinsten Alkohol kennen und warum er gefährlich ist.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der kleinste Alkohol",
+      "text": "Ersetzt man im Methan ein H durch eine OH-Gruppe, entsteht Methanol: CH₃OH.\n\nDie OH-Gruppe macht es zum Alkohol, genau wie beim Ethanol.",
+      "code": "  H\nH–C–O–H\n  H",
+      "tip": "Methanol: CH₃OH."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Methanol: CH₃OH.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "methanol"
+      },
+      "explanation": "Ein C mit drei H und einer OH-Gruppe."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Gruppe macht Methanol zu einem Alkohol?",
+      "options": [
+        "–OH",
+        "–CH₃",
+        "C=C"
+      ],
+      "answer": 0,
+      "explanation": "Alkohole haben eine OH-Gruppe."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Sehr giftig",
+      "text": "Methanol sieht aus wie Ethanol und riecht fast genauso. Es ist aber sehr giftig: Schon kleine Mengen können blind machen.\n\nDarum gibt es Methanol nur hier im Spiel.",
+      "tip": "Methanol ist sehr giftig."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Methanol kann man am Geruch sicher von Ethanol unterscheiden.",
+      "answer": false,
+      "explanation": "Beide riechen fast gleich. Gerade das macht Methanol so gefährlich."
+    },
+    {
+      "id": "e4",
+      "type": "build",
+      "prompt": "Baue zum Vergleich Ethanol.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "ethanol"
+      },
+      "explanation": "Ethanol hat ein C-Atom mehr als Methanol."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Methanol brennt",
+      "text": "Methanol verbrennt mit fast unsichtbarer Flamme zu Kohlenstoffdioxid und Wasser.",
+      "tip": "Methanol + Sauerstoff → CO₂ + Wasser."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verbrenne Methanol.",
+      "shelf": [
+        "methanol",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "methanol-verbrennt"
+        ]
+      },
+      "explanation": "Methanol verbrennt zu Kohlenstoffdioxid und Wasser."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Verbrennung von Methanol aus.",
+      "reaction": "methanol-verbrennt",
+      "explanation": "2 CH₃OH + 3 O₂ → 2 CO₂ + 4 H₂O."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welcher Name passt?",
+      "pairs": [
+        {
+          "left": "CH₃OH",
+          "right": "Methanol"
+        },
+        {
+          "left": "C₂H₅OH",
+          "right": "Ethanol"
+        },
+        {
+          "left": "CH₄",
+          "right": "Methan"
+        }
+      ],
+      "explanation": "Die OH-Gruppe macht aus dem Alkan den Alkohol."
+    }
+  ]
+}

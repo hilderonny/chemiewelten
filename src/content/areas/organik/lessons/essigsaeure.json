@@ -1,0 +1,143 @@
+{
+  "id": "essigsaeure",
+  "title": "Essigsäure",
+  "intro": "Du lernst, welche Gruppe Essigsäure zur Säure macht.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Säuregruppe",
+      "text": "Essigsäure CH₃COOH steckt im Essig. Am zweiten C-Atom sitzen ein O mit Doppelbindung und eine OH-Gruppe.\n\nZusammen heißt das –COOH, die Säuregruppe.",
+      "code": "  H   O\nH–C–C\n  H   O–H",
+      "tip": "Säuregruppe: –COOH."
+    },
+    {
+      "id": "e1",
+      "type": "build",
+      "prompt": "Baue Essigsäure.",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "target": {
+        "substance": "essig"
+      },
+      "explanation": "Ein CH₃, daran ein C mit =O und –OH."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Gruppe macht Essigsäure zur Säure?",
+      "options": [
+        "–COOH",
+        "–OH",
+        "–CH₃"
+      ],
+      "answer": 0,
+      "explanation": "Erst die ganze Gruppe –COOH macht die Säure."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Alkohol oder Säure?",
+      "text": "Ethanol hat nur eine OH-Gruppe. Es ist keine Säure: Rotkohlsaft bleibt violett.\n\nEssigsäure färbt Rotkohlsaft rot.",
+      "tip": "Nur –COOH macht sauer."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Prüfe Ethanol mit Rotkohlsaft. Ist es sauer?",
+      "shelf": [
+        "rotkohlsaft",
+        "ethanol"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, rot."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Ethanol ist keine Säure."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Zeig mit Rotkohlsaft, welcher Stoff eine Säure ist.",
+      "shelf": [
+        "rotkohlsaft",
+        "essig",
+        "ethanol"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "rotkohl-saeure"
+        ]
+      },
+      "explanation": "Essigsäure färbt Rotkohlsaft rot."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die OH-Gruppe allein macht einen Stoff zur Säure.",
+      "answer": false,
+      "explanation": "Ethanol hat eine OH-Gruppe und ist keine Säure."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was Essigsäure kann",
+      "text": "Wie jede Säure reagiert Essigsäure mit Laugen und mit Kalk. Kalk löst sie unter Sprudeln.",
+      "tip": "Essigsäure löst Kalk."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Löse Kalk mit Essigsäure.",
+      "shelf": [
+        "essig",
+        "kalk",
+        "ethanol"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "essig-kalk"
+        ]
+      },
+      "explanation": "Essigsäure löst Kalk, Kohlenstoffdioxid sprudelt."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Essigsäure mit Kalk aus.",
+      "reaction": "essig-kalk",
+      "explanation": "CaCO₃ + 2 CH₃COOH → Ca(CH₃COO)₂ + H₂O + CO₂."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Welche Gruppe gehört zu welchem Stoff?",
+      "pairs": [
+        {
+          "left": "–OH",
+          "right": "Ethanol"
+        },
+        {
+          "left": "–COOH",
+          "right": "Essigsäure"
+        },
+        {
+          "left": "C≡C",
+          "right": "Ethin"
+        }
+      ],
+      "explanation": "Die Gruppe bestimmt, was ein Stoff kann."
+    }
+  ]
+}

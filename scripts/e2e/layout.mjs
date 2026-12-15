@@ -17,11 +17,18 @@ export function layoutMolecule(mol, size = GRID) {
   const adj = mol.atoms.map(() => [])
   for (const [i, j] of mol.bonds) { adj[i].push(j); adj[j].push(i) }
   const bonded = (i, j) => adj[i].includes(j)
-  // root: the atom with most neighbours, then breadth-first order
+  // root: the atom with most neighbours, then depth-first order with hydrogen
+  // first, so every branch is complete before the next one can touch it
   const root = adj.reduce((best, a, i) => (a.length > adj[best].length ? i : best), 0)
-  const order = [root]
+  const order = []
   const parent = { [root]: -1 }
-  for (let k = 0; k < order.length; k++) for (const j of adj[order[k]]) if (!(j in parent)) { parent[j] = order[k]; order.push(j) }
+  const visit = (i) => {
+    order.push(i)
+    const kids = adj[i].filter((j) => !(j in parent)).sort((x, y) => (mol.atoms[y] === 'H') - (mol.atoms[x] === 'H'))
+    for (const j of kids) parent[j] = i
+    for (const j of kids) visit(j)
+  }
+  visit(root)
   if (order.length !== n) return null // not connected
 
   const cell = new Array(n).fill(null)
@@ -62,10 +69,7 @@ export function layoutMolecule(mol, size = GRID) {
 
 // Molecules for build targets given only as a formula when no substance in the
 // data has that formula (add a substance instead where it makes sense).
-export const FORMULA_MOLECULES = {
-  C3H8: { atoms: ['C', 'C', 'C', 'H', 'H', 'H', 'H', 'H', 'H', 'H', 'H'], bonds: [[0, 1, 1], [1, 2, 1], [0, 3, 1], [0, 4, 1], [0, 5, 1], [1, 6, 1], [1, 7, 1], [2, 8, 1], [2, 9, 1], [2, 10, 1]] },
-  C2H4: { atoms: ['C', 'C', 'H', 'H', 'H', 'H'], bonds: [[0, 1, 2], [0, 2, 1], [0, 3, 1], [1, 4, 1], [1, 5, 1]] },
-}
+export const FORMULA_MOLECULES = {}
 
 /**
  * The molecule a build exercise expects: its target substance, else the first

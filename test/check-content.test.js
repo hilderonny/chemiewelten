@@ -136,3 +136,12 @@ describe('checkContent lesson steps', () => {
   })
 })
 
+
+describe('reachability of the chemistry data', () => {
+  it('only warns about unused substances for fixture roots (the app content treats it as an error)', async () => {
+    // the app content uses every substance; a fixture root only warns
+    const { problems, warnings } = await checkContent(OK)
+    expect(problems).toEqual([])
+    expect(warnings.join()).toMatch(/substances are on no lesson shelf/)
+  })
+})

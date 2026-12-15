@@ -22,3 +22,7 @@ As in M5; baseline green.
 
 ## 2. Steps / 3. Tests / 4. Docs / 5. Acceptance
 As in M5. Builder layouts for every new molecule must fit the 5×5 grid; check them when writing the lessons.
+
+## Status
+- [x] Tests, validate, build green; browser test passes (72 lessons); unused-substance check is now an error
+- [ ] Owner review of lessons
