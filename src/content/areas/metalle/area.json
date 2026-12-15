@@ -1,0 +1,26 @@
+{
+  "id": "metalle",
+  "title": "Metalle und Elektronen",
+  "description": "Warum manche Metalle rosten und andere glänzen: Elektronen wandern, Metalle verdrängen sich, Kupfer läuft im Kreis – und Strom macht Metall.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "unlock": {
+    "after": [
+      "verbrennung",
+      "saeuren-laugen"
+    ]
+  },
+  "lessons": [
+    "edel-und-unedel",
+    "elektronen-wandern",
+    "die-redoxreihe",
+    "kupferkreislauf",
+    "metalle-gewinnen",
+    "rost",
+    "strom-und-metalle",
+    "rueckblick"
+  ],
+  "badgeIcon": "area-metalle"
+}

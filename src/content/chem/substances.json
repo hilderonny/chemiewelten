@@ -69,6 +69,8 @@
 {"id": "magnesiumchlorid", "name": "Magnesiumchlorid-Lösung", "formula": "MgCl2", "state": "solution", "look": {"kind": "bottle", "color": "c"}},
 {"id": "eisensulfat", "name": "Eisensulfat-Lösung", "formula": "FeSO4", "state": "solution", "look": {"kind": "bottle", "color": "l"}},
 {"id": "kupfersulfat", "name": "Kupfersulfat-Lösung", "formula": "CuSO4", "state": "solution", "look": {"kind": "bottle", "color": "B"}, "danger": "Kupfersulfat ist giftig."},
+{"id": "zinksulfat", "name": "Zinksulfat-Lösung", "formula": "ZnSO4", "state": "solution", "look": {"kind": "bottle", "color": "c"}},
+{"id": "magnesiumsulfat", "name": "Magnesiumsulfat-Lösung", "formula": "MgSO4", "state": "solution", "look": {"kind": "bottle", "color": "c"}},
 {"id": "kupferhydroxid", "name": "Kupferhydroxid", "formula": "Cu(OH)2", "state": "solid", "look": {"kind": "powder", "color": "B"}},
 {"id": "silbernitrat", "name": "Silbernitrat-Lösung", "formula": "AgNO3", "state": "solution", "look": {"kind": "bottle", "color": "c"}, "danger": "Silbernitrat ätzt und färbt die Haut schwarz."},
 {"id": "silberchlorid", "name": "Silberchlorid", "formula": "AgCl", "state": "solid", "look": {"kind": "powder", "color": "5"}},

@@ -22,3 +22,7 @@ As in M5; baseline green.
 
 ## 2. Steps / 3. Tests / 4. Docs / 5. Acceptance
 As in M5. Add a test that the copper chain is completable with the shelves of `labor` + `metalle` alone.
+
+## Status
+- [x] Tests, validate, build green; browser test passes (64 lessons); copper chain test added
+- [ ] Owner review of lessons

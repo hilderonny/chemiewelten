@@ -1,0 +1,127 @@
+{
+  "id": "rueckblick",
+  "title": "Rückblick: Metalle und Elektronen",
+  "intro": "Du wiederholst alles aus dem Gebiet Metalle und Elektronen.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Elektronen und die Reihe",
+      "text": "Unedle Metalle geben Elektronen leicht ab. Sie verdrängen edlere Metalle aus deren Lösungen. Die Redoxreihe ordnet sie.",
+      "tip": "Unedel verdrängt edel."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verdränge Kupfer aus seiner Lösung.",
+      "shelf": [
+        "zink",
+        "kupfersulfat",
+        "gold"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zink-kupfersulfat"
+        ]
+      },
+      "explanation": "Zink ist unedler als Kupfer."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Ordne vom unedelsten zum edelsten Metall.",
+      "items": [
+        "Calcium",
+        "Magnesium",
+        "Zink",
+        "Eisen",
+        "Kupfer",
+        "Gold"
+      ],
+      "explanation": "So steht es in der Redoxreihe."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Hol mit Kohle Kupfer aus Kupferoxid.",
+      "shelf": [
+        "kupferoxid",
+        "kohle"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupferoxid-kohle"
+        ]
+      },
+      "explanation": "Kohlenstoff bindet den Sauerstoff."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum verzinkt man Leitplanken?",
+      "options": [
+        "Das unedlere Zink schützt das Eisen.",
+        "Zink glänzt schöner.",
+        "Zink ist leichter als Eisen."
+      ],
+      "answer": 0,
+      "explanation": "Zink opfert sich zuerst."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Strom",
+      "text": "Strom liefert Elektronen und kann so Metalle aus Lösungen gewinnen.",
+      "tip": "Strom = Elektronen."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Verkupfere mit Strom.",
+      "shelf": [
+        "kupfersulfat",
+        "wasser"
+      ],
+      "tools": [
+        "current"
+      ],
+      "goal": {
+        "reaction": [
+          "verkupfern"
+        ]
+      },
+      "explanation": "Kupfer setzt sich am Minuspol ab."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Gib Kupfer in Zinksulfat-Lösung. Passiert etwas?",
+      "shelf": [
+        "kupfer",
+        "zinksulfat"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, Zink setzt sich ab."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kupfer ist edler und kann Zink nicht verdrängen."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Bei einer Redoxreaktion gibt ein Stoff Elektronen ab und ein anderer nimmt sie auf.",
+      "answer": true,
+      "explanation": "Das ist der Kern jeder Redoxreaktion."
+    }
+  ]
+}

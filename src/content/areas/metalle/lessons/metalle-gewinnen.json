@@ -1,0 +1,135 @@
+{
+  "id": "metalle-gewinnen",
+  "title": "Metalle gewinnen",
+  "intro": "Du lernst, wie man Metalle aus ihren Oxiden gewinnt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Metalle im Gestein",
+      "text": "Die meisten Metalle stecken in der Natur als Oxide im Gestein, dem Erz. Um das Metall zu bekommen, muss man den Sauerstoff entfernen.\n\nDas schafft ein Stoff, der Sauerstoff noch lieber bindet, zum Beispiel heißer Wasserstoff. Wasserstoff ist brennbar – nur hier im Spiel.",
+      "tip": "Sauerstoff weg → Metall."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Hol mit Wasserstoff Kupfer aus Kupferoxid.",
+      "shelf": [
+        "kupferoxid",
+        "wasserstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupferoxid-wasserstoff"
+        ]
+      },
+      "explanation": "Wasserstoff nimmt den Sauerstoff, Kupfer bleibt übrig."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was macht der Wasserstoff mit dem Kupferoxid?",
+      "options": [
+        "Er nimmt ihm den Sauerstoff weg.",
+        "Er färbt es blau.",
+        "Er löst es auf."
+      ],
+      "answer": 0,
+      "explanation": "Aus dem Sauerstoff und dem Wasserstoff wird Wasser."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kohle als Helfer",
+      "text": "Auch glühende Kohle holt Sauerstoff aus Oxiden: 2 CuO + C → 2 Cu + CO₂.\n\nIm Hochofen holt Kohlenstoff so das Eisen aus dem Eisenerz.",
+      "tip": "Kohlenstoff holt Sauerstoff aus Erz."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Hol mit Kohle Kupfer aus Kupferoxid.",
+      "shelf": [
+        "kupferoxid",
+        "kohle"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupferoxid-kohle"
+        ]
+      },
+      "explanation": "Kohle nimmt den Sauerstoff und wird zu Kohlenstoffdioxid."
+    },
+    {
+      "id": "e4",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Kupferoxid mit Kohle aus.",
+      "reaction": "kupferoxid-kohle",
+      "explanation": "2 CuO + C → 2 Cu + CO₂."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Im Hochofen holt Kohlenstoff den Sauerstoff aus dem Eisenerz.",
+      "answer": true,
+      "explanation": "So gewinnt man Eisen in großen Mengen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Thermit",
+      "text": "Aluminium bindet Sauerstoff noch stärker als Eisen. Mit rotem Eisenoxid reagiert es so heftig, dass flüssiges Eisen entsteht. So schweißt man Schienen.\n\nThermit ist sehr gefährlich – nur hier im Spiel.",
+      "tip": "Aluminium holt Sauerstoff aus Eisenoxid."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Zünde Thermit.",
+      "shelf": [
+        "eisenrot",
+        "aluminium"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "thermit"
+        ]
+      },
+      "explanation": "Aluminium nimmt dem Eisenoxid den Sauerstoff, flüssiges Eisen entsteht."
+    },
+    {
+      "id": "e7",
+      "type": "balance",
+      "prompt": "Gleiche die Thermit-Reaktion aus.",
+      "reaction": "thermit",
+      "explanation": "Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Wer holt wo den Sauerstoff?",
+      "pairs": [
+        {
+          "left": "Wasserstoff",
+          "right": "aus Kupferoxid im Labor"
+        },
+        {
+          "left": "Kohlenstoff",
+          "right": "aus Eisenerz im Hochofen"
+        },
+        {
+          "left": "Aluminium",
+          "right": "aus Eisenoxid beim Thermit"
+        }
+      ],
+      "explanation": "Immer bindet ein Stoff den Sauerstoff stärker als das Metall."
+    }
+  ]
+}

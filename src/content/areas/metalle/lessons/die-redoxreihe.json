@@ -1,0 +1,145 @@
+{
+  "id": "die-redoxreihe",
+  "title": "Die Redoxreihe",
+  "intro": "Du lernst, Metalle nach ihrer Neigung zu ordnen, Elektronen abzugeben.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wer verdrängt wen?",
+      "text": "Ein unedleres Metall verdrängt ein edleres aus seiner Lösung. Magnesium, Zink und Eisen verdrängen Kupfer.\n\nZink verdrängt sogar Eisen aus Eisensulfat-Lösung.",
+      "tip": "Das unedlere Metall verdrängt das edlere."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Verdränge Kupfer mit dem unedelsten Metall.",
+      "shelf": [
+        "magnesium",
+        "kupfersulfat",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "magnesium-kupfersulfat"
+        ]
+      },
+      "explanation": "Magnesium ist sehr unedel und verdrängt Kupfer heftig."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein unedleres Metall verdrängt ein edleres aus seiner Lösung.",
+      "answer": true,
+      "explanation": "Das unedlere Metall gibt seine Elektronen ab."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Verdränge Eisen aus seiner Lösung.",
+      "shelf": [
+        "zink",
+        "eisensulfat",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zink-eisensulfat"
+        ]
+      },
+      "explanation": "Zink ist unedler als Eisen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Reihe",
+      "text": "Aus vielen solchen Versuchen entsteht die Redoxreihe:\n\nCalcium – Magnesium – Aluminium – Zink – Eisen – Kupfer – Silber – Gold\n\nGanz links stehen sehr unedle Metalle. Calcium reagiert sogar mit Wasser.",
+      "tip": "Links unedel, rechts edel."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Gib Eisen in Zinkchlorid-Lösung. Passiert etwas?",
+      "shelf": [
+        "eisen",
+        "zinkchlorid"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, Zink setzt sich ab."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Eisen ist edler als Zink und kann es nicht verdrängen."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Ordne vom unedelsten zum edelsten Metall.",
+      "items": [
+        "Magnesium",
+        "Zink",
+        "Eisen",
+        "Kupfer",
+        "Gold"
+      ],
+      "explanation": "So steht es in der Redoxreihe."
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Lass das unedelste Metall mit Wasser reagieren.",
+      "shelf": [
+        "calcium",
+        "kupfer",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "calcium-wasser"
+        ]
+      },
+      "explanation": "Calcium ist so unedel, dass es Wasser zerlegt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Vorhersagen",
+      "text": "Mit der Reihe kannst du vorhersagen: Ein Metall reagiert mit der Lösung eines Metalls, das rechts von ihm steht.",
+      "tip": "Links reagiert mit der Lösung von rechts."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Zink kommt in Kupfersulfat-Lösung. Was passiert?",
+      "options": [
+        "Kupfer setzt sich ab.",
+        "Nichts passiert.",
+        "Zink wird blau."
+      ],
+      "answer": 0,
+      "explanation": "Zink steht links von Kupfer, ist also unedler."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Kupfer verdrängt Zink aus Zinksulfat-Lösung.",
+      "answer": false,
+      "explanation": "Kupfer ist edler als Zink."
+    },
+    {
+      "id": "e9",
+      "type": "balance",
+      "prompt": "Gleiche die Reaktion von Calcium mit Wasser aus.",
+      "reaction": "calcium-wasser",
+      "explanation": "Ca + 2 H₂O → Ca(OH)₂ + H₂."
+    }
+  ]
+}

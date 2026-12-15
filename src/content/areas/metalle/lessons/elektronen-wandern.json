@@ -1,0 +1,136 @@
+{
+  "id": "elektronen-wandern",
+  "title": "Elektronen wandern",
+  "intro": "Du lernst, wie Elektronen von einem Metall zum anderen wandern.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eisen im blauen Bad",
+      "text": "Legst du Eisen in blaue Kupfersulfat-Lösung, wird das Eisen rot überzogen. Die Lösung wird grün.\n\nAuf dem Eisen hat sich Kupfer abgesetzt. Kupfersulfat ist giftig – nur hier im Spiel.",
+      "tip": "Eisen in Kupfersulfat wird rot."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Leg Eisen in Kupfersulfat-Lösung.",
+      "shelf": [
+        "kupfersulfat",
+        "eisen",
+        "kupfer"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kupfersulfat-eisen"
+        ]
+      },
+      "explanation": "Kupfer setzt sich auf dem Eisen ab, Eisensulfat entsteht."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was setzt sich auf dem Eisen ab?",
+      "options": [
+        "Kupfer",
+        "Rost",
+        "Salz"
+      ],
+      "answer": 0,
+      "explanation": "Der rote Belag ist Kupfer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Was dabei passiert",
+      "text": "Die Eisen-Atome geben Elektronen ab und gehen in die Lösung. Die Kupfer-Teilchen in der Lösung nehmen diese Elektronen auf und werden zu Kupfer-Metall.\n\nWenn Elektronen von einem Stoff zum anderen wandern, heißt das Redoxreaktion.",
+      "tip": "Redox: Elektronen wandern."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Bei einer Redoxreaktion wandern Elektronen von einem Stoff zu einem anderen.",
+      "answer": true,
+      "explanation": "Einer gibt ab, der andere nimmt auf."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Was passiert womit?",
+      "pairs": [
+        {
+          "left": "Eisen",
+          "right": "gibt Elektronen ab"
+        },
+        {
+          "left": "Kupfer-Teilchen in der Lösung",
+          "right": "nehmen Elektronen auf"
+        },
+        {
+          "left": "die Lösung",
+          "right": "wird grün"
+        }
+      ],
+      "explanation": "Eisen geht in Lösung, Kupfer kommt heraus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auch mit Zink – aber nicht umgekehrt",
+      "text": "Zink macht es genauso: Kupfer setzt sich ab, die blaue Lösung wird farblos.\n\nUmgekehrt klappt es nicht: Kupfer gibt seine Elektronen nicht an Eisen ab. In Eisensulfat-Lösung passiert mit Kupfer nichts.",
+      "tip": "Nur das unedlere Metall gibt Elektronen ab."
+    },
+    {
+      "id": "e5",
+      "type": "lab",
+      "prompt": "Lass Kupfer auf Zink abscheiden.",
+      "shelf": [
+        "zink",
+        "kupfersulfat",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "zink-kupfersulfat"
+        ]
+      },
+      "explanation": "Zink gibt Elektronen an die Kupfer-Teilchen ab."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Eisen gibt ___ ab. Dabei setzt sich ___ ab.",
+      "answers": [
+        "Elektronen",
+        "Kupfer"
+      ],
+      "distractors": [
+        "Sauerstoff",
+        "Zink"
+      ],
+      "explanation": "Die Elektronen des Eisens machen aus Kupfer-Teilchen Kupfer-Metall."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Gib Kupfer in Eisensulfat-Lösung. Passiert etwas?",
+      "shelf": [
+        "kupfer",
+        "eisensulfat"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nein, nichts passiert.",
+            "Ja, Eisen setzt sich ab."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Kupfer ist edler als Eisen und gibt keine Elektronen ab."
+    }
+  ]
+}

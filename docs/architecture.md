@@ -11,7 +11,7 @@
 | Area `saeuren-laugen` (8 lessons) | ✔ | – (outlined and reviewed with the skills) |
 | M5 Area `nachweise` „Nachweise und Fällungen“ (uses the unused substances, makes every element discoverable) | ✔ | `plans/M5-nachweise.md` |
 | M6 Area `kueche` „Küchenchemie“ (everyday chemistry, home experiments with adults) | ✔ | `plans/M6-kueche.md` |
-| M7 Area `metalle` „Metalle und Elektronen“ (redox, reactivity series, copper cycle) | planned | `plans/M7-metalle-redox.md` |
+| M7 Area `metalle` „Metalle und Elektronen“ (redox, reactivity series, copper cycle) | ✔ (owner review of lessons pending) | `plans/M7-metalle-redox.md` |
 | M8 Area `organik` „Kohlenstoff-Welt“ (organic chemistry light, more for the builder) | planned | `plans/M8-organik.md` |
 
 ## Origin

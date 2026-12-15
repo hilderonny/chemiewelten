@@ -1,0 +1,118 @@
+{
+  "id": "strom-und-metalle",
+  "title": "Strom und Metalle",
+  "intro": "Du lernst, was Strom mit Elektronen zu tun hat und wie man mit Strom verkupfert.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Strom sind Elektronen",
+      "text": "Elektrischer Strom ist nichts anderes als wandernde Elektronen in einem Kabel.\n\nStrom kann darum Reaktionen antreiben, zum Beispiel Wasser zerlegen.",
+      "tip": "Strom = wandernde Elektronen."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Zerlege Wasser mit Strom.",
+      "shelf": [
+        "wasser"
+      ],
+      "tools": [
+        "current"
+      ],
+      "goal": {
+        "reaction": [
+          "wasser-elektrolyse"
+        ]
+      },
+      "explanation": "Strom zerlegt Wasser in Wasserstoff und Sauerstoff."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was ist elektrischer Strom?",
+      "options": [
+        "wandernde Elektronen",
+        "heißes Wasser",
+        "ein Gas im Kabel"
+      ],
+      "answer": 0,
+      "explanation": "Elektronen fließen durch das Kabel."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verkupfern",
+      "text": "Fließt Strom durch Kupfersulfat-Lösung, bekommen die Kupfer-Teilchen am Minuspol Elektronen. Dort setzt sich rotes Kupfer ab, am Pluspol sprudelt Sauerstoff.\n\nSo überzieht man Gegenstände mit Kupfer. Kupfersulfat ist giftig – nur hier im Spiel.",
+      "tip": "Strom scheidet Kupfer ab."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Gewinne mit Strom Kupfer aus Kupfersulfat-Lösung.",
+      "shelf": [
+        "kupfersulfat",
+        "wasser",
+        "kupfer"
+      ],
+      "tools": [
+        "current"
+      ],
+      "goal": {
+        "reaction": [
+          "verkupfern"
+        ]
+      },
+      "explanation": "Der Strom liefert die Elektronen, Kupfer setzt sich ab."
+    },
+    {
+      "id": "e4",
+      "type": "balance",
+      "prompt": "Gleiche das Verkupfern aus.",
+      "reaction": "verkupfern",
+      "explanation": "2 CuSO₄ + 2 H₂O → 2 Cu + O₂ + 2 H₂SO₄."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Mit Strom kann man Kupfer aus einer Lösung gewinnen.",
+      "answer": true,
+      "explanation": "Strom bringt den Kupfer-Teilchen die Elektronen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Batterie",
+      "text": "In einer Batterie stecken zwei verschiedene Metalle in einer leitenden Flüssigkeit. Das unedlere Metall gibt Elektronen ab, sie fließen durch das Kabel zum edleren.\n\nSchon eine Zitrone mit einem Zink- und einem Kupferblech liefert ein wenig Strom.",
+      "tip": "Elektronen fließen vom unedleren zum edleren Metall."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "In einer Zink-Kupfer-Batterie fließen die Elektronen …",
+      "options": [
+        "vom Zink zum Kupfer",
+        "vom Kupfer zum Zink",
+        "gar nicht"
+      ],
+      "answer": 0,
+      "explanation": "Zink ist unedler und gibt die Elektronen ab."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was braucht eine einfache Batterie? Mehrere Antworten sind richtig.",
+      "options": [
+        "zwei verschiedene Metalle",
+        "eine leitende Flüssigkeit",
+        "zwei gleiche Metalle",
+        "nur ein Stück Gold"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Erst der Unterschied zwischen den Metallen bringt die Elektronen zum Fließen."
+    }
+  ]
+}

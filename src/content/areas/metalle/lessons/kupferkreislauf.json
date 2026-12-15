@@ -1,0 +1,138 @@
+{
+  "id": "kupferkreislauf",
+  "title": "Der Kupferkreislauf",
+  "intro": "Du führst Kupfer durch drei Reaktionen wieder zu Kupfer zurück.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Schritt 1: Kupferoxid",
+      "text": "Erhitzt du Kupfer mit Sauerstoff, wird es schwarz: Kupferoxid entsteht.",
+      "tip": "Kupfer + Sauerstoff → Kupferoxid."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Mach aus Kupfer Kupferoxid.",
+      "shelf": [
+        "kupfer",
+        "sauerstoff"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupfer-oxidiert"
+        ]
+      },
+      "explanation": "In großer Hitze verbinden sich Kupfer und Sauerstoff."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe hat Kupferoxid?",
+      "options": [
+        "schwarz",
+        "rot",
+        "blau"
+      ],
+      "answer": 0,
+      "explanation": "Kupferoxid ist ein schwarzes Pulver."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schritt 2 und 3",
+      "text": "Warme Schwefelsäure löst Kupferoxid. Es entsteht blaue Kupfersulfat-Lösung.\n\nMit Eisen setzt sich daraus wieder rotes Kupfer ab. Schwefelsäure ist ätzend – nur hier im Spiel.",
+      "tip": "Kupferoxid → Kupfersulfat → Kupfer."
+    },
+    {
+      "id": "e3",
+      "type": "lab",
+      "prompt": "Mach aus Kupferoxid blaue Kupfersulfat-Lösung.",
+      "shelf": [
+        "kupferoxid",
+        "schwefelsaeure",
+        "kupfer"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupferoxid-schwefelsaeure"
+        ]
+      },
+      "explanation": "Warme Schwefelsäure löst Kupferoxid zu Kupfersulfat."
+    },
+    {
+      "id": "e4",
+      "type": "lab",
+      "prompt": "Hol aus Kupfersulfat wieder Kupfer.",
+      "shelf": [
+        "kupfersulfat",
+        "eisen",
+        "kupferoxid"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "kupfersulfat-eisen"
+        ]
+      },
+      "explanation": "Eisen verdrängt das Kupfer aus der Lösung."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring den Kupferkreislauf in die richtige Reihenfolge.",
+      "items": [
+        "Kupfer erhitzen: Kupferoxid entsteht",
+        "Kupferoxid in warmer Schwefelsäure lösen: Kupfersulfat",
+        "Eisen dazugeben: Kupfer setzt sich ab"
+      ],
+      "explanation": "Am Ende ist wieder Kupfer da."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nichts geht verloren",
+      "text": "Im Kreislauf wechseln die Kupfer-Atome nur ihre Partner: erst Sauerstoff, dann Sulfat, dann keiner mehr.\n\nKein einziges Kupfer-Atom geht verloren.",
+      "tip": "Atome bleiben, Partner wechseln."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Im Kupferkreislauf geht Kupfer verloren.",
+      "answer": false,
+      "explanation": "Die Kupfer-Atome bleiben die ganze Zeit erhalten."
+    },
+    {
+      "id": "e7",
+      "type": "lab",
+      "prompt": "Mach aus Kupferoxid in zwei Schritten wieder Kupfer.",
+      "shelf": [
+        "kupferoxid",
+        "schwefelsaeure",
+        "eisen"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "kupfersulfat-eisen"
+        ]
+      },
+      "explanation": "Erst Kupfersulfat herstellen, dann mit Eisen das Kupfer zurückholen."
+    },
+    {
+      "id": "e8",
+      "type": "balance",
+      "prompt": "Gleiche Schritt 1 des Kreislaufs aus.",
+      "reaction": "kupfer-oxidiert",
+      "explanation": "2 Cu + O₂ → 2 CuO."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "edel-und-unedel",
+  "title": "Edel und unedel",
+  "intro": "Du lernst, warum manche Metalle gern reagieren und andere kaum.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Unedel und edel",
+      "text": "Magnesium, Zink und Eisen lösen sich in Säure und verbinden sich mit Sauerstoff. Solche Metalle heißen unedel.\n\nKupfer, Silber und Gold reagieren kaum. Sie heißen edel. Salzsäure ist ätzend – nur hier im Spiel.",
+      "tip": "Unedel: reagiert gern. Edel: kaum."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass ein unedles Metall in Salzsäure sprudeln.",
+      "shelf": [
+        "magnesium",
+        "kupfer",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "magnesium-salzsaeure"
+        ]
+      },
+      "explanation": "Magnesium ist unedel und löst sich in Säure."
+    },
+    {
+      "id": "e2",
+      "type": "lab",
+      "prompt": "Gib Gold in Salzsäure. Was passiert?",
+      "shelf": [
+        "gold",
+        "salzsaeure"
+      ],
+      "tools": [],
+      "goal": {
+        "question": {
+          "options": [
+            "Nichts passiert.",
+            "Es sprudelt."
+          ],
+          "answer": 0
+        }
+      },
+      "explanation": "Gold ist edel und reagiert nicht."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Metalle sind unedel? Mehrere Antworten sind richtig.",
+      "options": [
+        "Magnesium",
+        "Zink",
+        "Gold",
+        "Silber"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Magnesium und Zink reagieren gern, Gold und Silber kaum."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Elektronen",
+      "text": "Atome enthalten noch kleinere Teilchen: Elektronen. Unedle Metalle geben ihre Elektronen leicht ab – darum reagieren sie gern.\n\nEdle Metalle halten ihre Elektronen fest. Das ist ein Modell, das viele Reaktionen erklärt.",
+      "tip": "Unedle Metalle geben leicht Elektronen ab."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Unedle Metalle geben leicht Elektronen ab.",
+      "answer": true,
+      "explanation": "Genau das macht sie reaktionsfreudig."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Warum glänzt Gold auch nach Jahrhunderten noch?",
+      "options": [
+        "Es hält seine Elektronen fest und reagiert kaum.",
+        "Es wird jeden Tag geputzt.",
+        "Es ist besonders hart."
+      ],
+      "answer": 0,
+      "explanation": "Gold reagiert nicht mit Sauerstoff oder Wasser."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wer reagiert am liebsten?",
+      "text": "Magnesium brennt grell, Eisen rostet langsam, Kupfer wird nur in großer Hitze schwarz, Gold reagiert nie.\n\nJe unedler ein Metall, desto lieber verbindet es sich mit Sauerstoff.",
+      "tip": "Magnesium > Eisen > Kupfer > Gold"
+    },
+    {
+      "id": "e6",
+      "type": "lab",
+      "prompt": "Verbrenne das Metall, das am liebsten mit Sauerstoff reagiert.",
+      "shelf": [
+        "magnesium",
+        "sauerstoff",
+        "gold"
+      ],
+      "tools": [
+        "heat"
+      ],
+      "goal": {
+        "reaction": [
+          "magnesium-verbrennt"
+        ]
+      },
+      "explanation": "Magnesium ist sehr unedel und brennt grell."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne vom unedelsten zum edelsten Metall.",
+      "items": [
+        "Magnesium",
+        "Eisen",
+        "Kupfer",
+        "Gold"
+      ],
+      "explanation": "Magnesium gibt Elektronen am leichtesten ab, Gold am schwersten."
+    }
+  ]
+}

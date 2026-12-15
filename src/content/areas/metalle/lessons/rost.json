@@ -1,0 +1,116 @@
+{
+  "id": "rost",
+  "title": "Rost und Rostschutz",
+  "intro": "Du lernst, wie Rost entsteht und wie man Eisen davor schützt.",
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rost",
+      "text": "Eisen rostet, wenn Wasser und Sauerstoff lange auf es einwirken. Dabei gibt Eisen Elektronen an den Sauerstoff ab – auch das ist eine Redoxreaktion.\n\nSalz beschleunigt das Rosten. Darum rosten Autos und Fahrräder im Winter durch Streusalz schneller.",
+      "tip": "Rost braucht Wasser und Sauerstoff."
+    },
+    {
+      "id": "e1",
+      "type": "lab",
+      "prompt": "Lass Eisen rosten.",
+      "shelf": [
+        "eisen",
+        "sauerstoff",
+        "wasser"
+      ],
+      "tools": [],
+      "goal": {
+        "reaction": [
+          "eisen-rostet"
+        ]
+      },
+      "explanation": "Eisen, Sauerstoff und Wasser bilden Rost."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was braucht Eisen zum Rosten? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wasser",
+        "Sauerstoff",
+        "Licht",
+        "Wärme vom Brenner"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Rost entsteht langsam aus Wasser und Sauerstoff."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum rostet ein Fahrrad im Winter schneller?",
+      "options": [
+        "Streusalz und Nässe beschleunigen das Rosten.",
+        "Kälte macht Eisen weich.",
+        "Im Winter gibt es mehr Sauerstoff."
+      ],
+      "answer": 0,
+      "explanation": "Salz beschleunigt das Rosten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rostschutz",
+      "text": "Lack, Öl und Fett halten Wasser und Sauerstoff vom Eisen fern.\n\nBeim Verzinken bekommt Eisen eine Zinkschicht. Zink ist unedler: Es gibt seine Elektronen zuerst ab und opfert sich für das Eisen.",
+      "tip": "Zink opfert sich für das Eisen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Zink schützt Eisen, weil es unedler ist und zuerst reagiert.",
+      "answer": true,
+      "explanation": "Erst wenn das Zink verbraucht ist, rostet das Eisen."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Welcher Rostschutz passt?",
+      "pairs": [
+        {
+          "left": "Gartenzaun",
+          "right": "Lack"
+        },
+        {
+          "left": "Fahrradkette",
+          "right": "Öl"
+        },
+        {
+          "left": "Leitplanke",
+          "right": "Verzinken"
+        }
+      ],
+      "explanation": "Jeder Schutz hält Wasser und Sauerstoff fern oder opfert sich."
+    },
+    {
+      "id": "e6",
+      "type": "balance",
+      "prompt": "Gleiche die Rost-Reaktion aus.",
+      "reaction": "eisen-rostet",
+      "explanation": "4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze.",
+      "text": "Eisen rostet mit ___ und ___.",
+      "answers": [
+        "Wasser",
+        "Sauerstoff"
+      ],
+      "distractors": [
+        "Stickstoff",
+        "Licht"
+      ],
+      "explanation": "Fehlt eins von beiden, rostet Eisen nicht.",
+      "anyOrder": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "areaId": "metalle",
+  "lessons": [
+    {
+      "id": "edel-und-unedel",
+      "title": "Edel und unedel",
+      "topic": "Recap: base metals react with oxygen and acids, noble metals hardly; new idea: base metals give away tiny particles called electrons easily.",
+      "goals": [
+        "Du kannst edle und unedle Metalle unterscheiden.",
+        "Du kannst erklären, was unedle Metalle gerne abgeben."
+      ]
+    },
+    {
+      "id": "elektronen-wandern",
+      "title": "Elektronen wandern",
+      "topic": "Iron in copper sulfate solution: iron gives electrons to the copper particles, copper deposits, the solution turns green; such an electron transfer is a redox reaction.",
+      "goals": [
+        "Du kannst beschreiben, was passiert, wenn Eisen in Kupfersulfat-Lösung kommt.",
+        "Du kannst eine Redoxreaktion als Wandern von Elektronen erklären."
+      ]
+    },
+    {
+      "id": "die-redoxreihe",
+      "title": "Die Redoxreihe",
+      "topic": "Ordering metals by experiment: magnesium, zinc and iron push copper out of its solution, zinc pushes out iron, copper pushes out nobody; calcium even reacts with water; the series from very base to noble.",
+      "goals": [
+        "Du kannst Metalle mit Versuchen nach ihrer Neigung ordnen, Elektronen abzugeben.",
+        "Du kannst mit der Redoxreihe vorhersagen, ob eine Reaktion stattfindet."
+      ]
+    },
+    {
+      "id": "kupferkreislauf",
+      "title": "Der Kupferkreislauf",
+      "topic": "Copper → copper oxide → copper sulfate → copper again: in every step the copper atoms stay, only their partners change.",
+      "goals": [
+        "Du kannst den Kupferkreislauf im Labor durchführen.",
+        "Du kannst erklären, warum dabei kein Kupfer verloren geht."
+      ]
+    },
+    {
+      "id": "metalle-gewinnen",
+      "title": "Metalle gewinnen",
+      "topic": "Most metals occur as oxides in ores; hydrogen and carbon take the oxygen away; thermite (aluminium and iron oxide, virtual only) and the blast furnace.",
+      "goals": [
+        "Du kannst erklären, wie man ein Metall aus seinem Oxid gewinnt.",
+        "Du kannst Kupfer aus Kupferoxid zurückgewinnen."
+      ]
+    },
+    {
+      "id": "rost",
+      "title": "Rost und Rostschutz",
+      "topic": "Iron rusts with water and oxygen; protection by paint, oil and a zinc coating, where the more base zinc gives its electrons first.",
+      "goals": [
+        "Du kannst erklären, was Eisen zum Rosten braucht.",
+        "Du kannst Rostschutz-Verfahren nennen und erklären."
+      ]
+    },
+    {
+      "id": "strom-und-metalle",
+      "title": "Strom und Metalle",
+      "topic": "Electric current is moving electrons: it splits water and plates copper out of copper sulfate solution; batteries let electrons flow from a base to a nobler metal.",
+      "goals": [
+        "Du kannst erklären, wie man mit Strom verkupfert.",
+        "Du kannst in einfachen Worten erklären, was in einer Batterie passiert."
+      ]
+    },
+    {
+      "id": "rueckblick",
+      "title": "Rückblick: Metalle und Elektronen",
+      "topic": "Mixed recap: noble and base, electron transfer, reactivity series, copper cycle, winning metals, rust, electrolysis.",
+      "goals": [
+        "Du kannst Reaktionen von Metallen mit der Redoxreihe erklären."
+      ]
+    }
+  ]
+}

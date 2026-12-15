@@ -141,6 +141,10 @@ describe('free lab after the areas (M4 content)', () => {
     const found = new Set(discoveredElements({ lessonSubstances: completedLab(completed, lessonLab).substances, discovered, reactions, formulaOf }))
     for (const e of elements.filter((x) => x.discoverable)) expect(found.has(e.symbol), e.symbol).toBe(true)
   })
+  it('completes the copper chain with the shelves of labor and metalle alone', () => {
+    const r = after(['labor', 'metalle'])
+    for (const id of chains.find((c) => c.id === 'copper').reactions) expect(r.reactions.has(id), id).toBe(true)
+  })
   it('makes every chain discoverable once all areas are done', () => {
     const r = after(areas.map((a) => a.id))
     for (const c of chains) for (const id of c.reactions) expect(r.reactions.has(id), `${c.id}: ${id}`).toBe(true)
