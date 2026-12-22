@@ -86,6 +86,7 @@ npm test           # Tests
 npm run validate   # Inhalte prüfen
 npm run e2e        # alle Lektionen im Browser durchspielen (einmalig vorher: npx playwright install chromium)
 npm run build      # Produktions-Build nach dist/
+npm run check      # Tests, Inhaltsprüfung und Build in einem
 ```
 
 Technik: Vue 3, Vite, Pinia, Vue Router, vite-plugin-pwa, Zod und Vitest. Ein Push auf `main` veröffentlicht die App über GitHub Pages. Im Entwicklungsserver gibt es zusätzlich die Inhaltsprüfung `#/review?area=<gebiet>` und den Styleguide `#/styleguide`.
