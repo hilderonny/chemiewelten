@@ -42,3 +42,7 @@ Numbered; append new ones, never renumber.
 | 36 | M8 replaces the planned lesson „bent chains“ with isopropanol (C₃H₈O, 12 atoms, fits the grid); bent carbon chains cannot exist on the square grid. | Every C with four partners uses all four sides; neighbouring H atoms would need the same cell. |
 | 37 | The layout helper of the browser test places atoms depth-first with H first, so a branch is complete before another branch touches it (needed for isopropanol). | Mirrors how a player builds without stray docking. |
 | 38 | With M8 every substance is used and every discoverable element reachable; the validator now reports both as errors for the app content (assumptions 10, 24 resolved). | Plan M5 section 3. |
+| 39 | Assumptions stay numbered rows in this file; the template would give each its own file in `docs/decisions/`. | Plans and docs refer to these numbers; existing rules stay (decision 0001). |
+| 40 | `CLAUDE.md` may have 1100 words instead of the template's 400. | The project conventions stay complete and always loaded; the limit still stops growth. |
+| 41 | `docs/architecture.md` stays one file (limit 2000 words) instead of topic files of 800 words. | Skills and plans refer to it; it is split when it exceeds the limit. |
+| 42 | The word limit for skills covers only the four process skills; the three content skills are longer and stay unchanged. Plans up to M8 are exempt from the template check. | They were written and approved before the process was taken over. |

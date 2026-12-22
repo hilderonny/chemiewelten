@@ -1,0 +1,32 @@
+{
+  "words": {
+    "CLAUDE.md": 1100,
+    "docs/status.md": 300,
+    "docs/decisions/README.md": 1500,
+    "docs/decisions/*.md": 600,
+    "docs/meta/authoring.md": 600,
+    "plans/README.md": 400,
+    "docs/lessons-learned.md": 800,
+    "docs/architecture.md": 2000,
+    ".claude/skills/change-process/SKILL.md": 400,
+    ".claude/skills/close-session/SKILL.md": 400,
+    ".claude/skills/implement-plan/SKILL.md": 400,
+    ".claude/skills/plan-milestone/SKILL.md": 400
+  },
+  "required": [
+    "CLAUDE.md",
+    "README.md",
+    "docs/status.md",
+    "docs/decisions/README.md",
+    "docs/lessons-learned.md",
+    "docs/archive.md",
+    "docs/glossary.md",
+    "docs/meta/authoring.md",
+    "plans/README.md",
+    ".claude/settings.json",
+    "docs/architecture.md",
+    "docs/assumptions.md",
+    "docs/content-guide.md",
+    ".githooks/pre-commit"
+  ]
+}

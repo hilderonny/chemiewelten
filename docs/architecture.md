@@ -1,18 +1,6 @@
 # Architecture
 
-## Progress
-| Milestone | Status | Plan |
-|---|---|---|
-| M1 Scaffold: code taken over from Lernwelten and trimmed (areas without worlds, no avatar/items/illustrations/share/generator), own save key, five-tab navigation, demo area `labor` | ✔ | `plans/M1-scaffold.md` |
-| M1b Art: biome `lab`, nav icons, map marker, badge symbol `labor` | ✔ | `plans/M1b-art.md` |
-| M2 Chemistry data, interactive exercises (`build`, `lab`, `balance`), coach tutorials | ✔ | `plans/M2-lab-exercises.md` |
-| M3 Free lab (combine to discover), reaction book, periodic table | ✔ | `plans/M3-sandbox-and-elements.md` |
-| M4 First areas (content): `labor` (9 lessons), `stoffe` (7), `molekuele` (8), `verbrennung` (8) | ✔ | `plans/M4-first-areas.md` |
-| Area `saeuren-laugen` (8 lessons) | ✔ | – (outlined and reviewed with the skills) |
-| M5 Area `nachweise` „Nachweise und Fällungen“ (uses the unused substances, makes every element discoverable) | ✔ | `plans/M5-nachweise.md` |
-| M6 Area `kueche` „Küchenchemie“ (everyday chemistry, home experiments with adults) | ✔ | `plans/M6-kueche.md` |
-| M7 Area `metalle` „Metalle und Elektronen“ (redox, reactivity series, copper cycle) | ✔ | `plans/M7-metalle-redox.md` |
-| M8 Area `organik` „Kohlenstoff-Welt“ (organic chemistry light, more for the builder) | ✔ | `plans/M8-organik.md` |
+Milestones and progress: `docs/status.md`.
 
 ## Origin
 The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 2026) and is now independent: no shared package, no references back. Changes in one project are not carried over automatically.
@@ -74,7 +62,8 @@ The code base was copied from Lernwelten (`hilderonny/lernwelten`, state Dec 202
 - **Accessibility:** 360 px width, touch targets ≥ 44 px, status never by colour alone, `prefers-reduced-motion` disables animations.
 - **Validation:** `npm run validate` (`scripts/validate-content.mjs` → `scripts/lib/check-content.mjs`) checks schema, ids vs. folders, outline consistency, the unlock graph, the chemistry data (118 elements, references, molecules fill valences and match formulas, balanced equations with smallest coefficients, no two reactions with the same input), interactive exercises (builder elements, reachable lab goals, equations) and the tutorial guard; substances no lesson shelf offers and no reaction makes, and discoverable elements no player can reach, are errors for the app content (warnings for test fixtures). The same check runs in `npm test`.
 - **Browser test:** `npm run e2e` (`scripts/e2e/play-lessons.mjs`, Playwright, own Vite server) plays every lesson at 360 px like a player: follows the coach, answers every exercise with its intended solution (lab plans from the reaction data, builder layouts from `scripts/e2e/layout.mjs`, balance from the equation) and expects „Richtig!“ and the result screen. Failures get a screenshot in `test-results/e2e/`. `test/e2e-layout.test.js` checks that every build target fits the 5×5 grid.
-- **Deployment:** GitHub Actions (`.github/workflows/deploy.yml`) runs tests, validate and build and deploys `dist/` to GitHub Pages on push to `main`. PWA via vite-plugin-pwa with its own `cacheId`.
+- **Checks:** `npm run check` (tests incl. `test/meta.test.js` for the instructions, validate, build) runs in the pre-commit hook (`.githooks/`, activated by the SessionStart hook) and in CI (`.github/workflows/check.yml`).
+- **Deployment:** GitHub Actions (`.github/workflows/deploy.yml`) runs `npm run check` and deploys `dist/` to GitHub Pages on push to `main`. PWA via vite-plugin-pwa with its own `cacheId`.
 
 ## Decisions M3
 - Combine to discover with real chemistry only: products of a discovery join the shelf, so chains open new substances; no tiers, merging, energy or timers.
