@@ -17,7 +17,7 @@ Taken over (reasons: decision with the given number in the template):
 - The repository is the source; project memory holds only pointers (0011).
 - Skills `/plan-milestone`, `/implement-plan`, `/close-session`, `/change-process`.
 
-Where the template contradicts existing rules, the project's rule stays: assumptions 39–43 in `docs/assumptions.md`.
+Where the template contradicts existing rules, the project's rule stays: assumptions 39–42 in `docs/assumptions.md`.
 
 Not taken over: `/start-project` with `docs/spec.md` (0003; the project is running, `CLAUDE.md` holds goal and boundaries) and the hosting question (0008; the project already deploys to GitHub Pages).
 

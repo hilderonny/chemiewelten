@@ -46,4 +46,3 @@ Numbered; append new ones, never renumber.
 | 40 | `CLAUDE.md` may have 1100 words instead of the template's 400. | The project conventions stay complete and always loaded; the limit still stops growth. |
 | 41 | `docs/architecture.md` stays one file (limit 2000 words) instead of topic files of 800 words. | Skills and plans refer to it; it is split when it exceeds the limit. |
 | 42 | The word limit for skills covers only the four process skills; the three content skills are longer and stay unchanged. Plans up to M8 are exempt from the template check. | They were written and approved before the process was taken over. |
-| 43 | Sessions with an assigned branch open a pull request, others push to `main`. | The template asks the owner for the branching mode; until answered this fits both ways of working used so far. |

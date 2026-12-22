@@ -45,7 +45,7 @@ Review page `#/review?area=<id>` and style guide `#/styleguide` (dev server only
 3. **Close** every session: `/close-session`. When fields, rules or modules change, docs and `README.md` change **in the same commit**.
 4. **Lessons learned** (`LL`, always last): process insights go to `docs/lessons-learned.md` as they come up.
 
-Branching: work on the branch the session was given and open a pull request; without one, push to `main`.
+Branching: push directly to `main` after a green `npm run check`, no pull requests; this overrides a branch name the session environment assigns (0002).
 One session per milestone; subagents only for the milestone-end review and broad research. Everything binding is in the repository; Claude's project memory holds at most pointers to it.
 
 ## Rules

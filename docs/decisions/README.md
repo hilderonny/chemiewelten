@@ -21,3 +21,4 @@ A changed decision gets a new file; the old one is kept with `Status: superseded
 | No. | Title | Status |
 |---|---|---|
 | [0001](0001-process-from-template.md) | Development process taken over from the project template | accepted |
+| [0002](0002-push-directly-to-main.md) | Push directly to `main` | accepted |
