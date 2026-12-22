@@ -1,5 +1,7 @@
 # CLAUDE.md – Chemiewelten
 
+**Start every session by reading `docs/status.md`.** Read other docs only when needed (doc map).
+
 ## Goal
 Gamified chemistry PWA for ages 10–14, a sister project of Lernwelten (`hilderonny/lernwelten`) with the same principles and look but **interactive**: players build molecules, mix substances, heat and observe, balance equations, explore a free lab (combine-to-discover sandbox) and fill a periodic table and a reaction book. One local profile per device, no server. Content (lessons and chemistry data) is written by Claude Code sessions with project skills and shipped as static JSON.
 
@@ -12,6 +14,7 @@ npm install
 npm run dev        # dev server
 npm run build      # production build → dist/
 npm test           # vitest run
+npm run check      # everything that must be green before a commit: tests, validate, build (pre-commit hook and CI run it)
 npm run validate   # schema + cross-reference + chemistry check of all content
 npm run e2e        # plays every lesson in Chromium at 360 px (-- --area <id> [--lesson <id>])
 ```
@@ -31,12 +34,38 @@ Review page `#/review?area=<id>` and style guide `#/styleguide` (dev server only
 - **Safety:** dangerous reactions are virtual only, with a learn card explaining why; anything resembling a home experiment says „Nur zusammen mit Erwachsenen ausprobieren.“
 - **Hosting:** GitHub Pages (static, hash routing, relative `base`).
 
-## Orientation
-Read **`docs/architecture.md` first** (exists from M1), then the code. Assumptions are numbered in `docs/assumptions.md` (append, never renumber). When fields, rules or modules change, update docs and `README.md` **in the same commit**.
+## Roles
+- The owner decides goals, scope and everything users see; Claude proposes and implements.
+- Accepted decisions in `docs/decisions/` and in a plan are binding while implementing.
+- Missing detail: make the smallest sensible assumption, record it in `docs/assumptions.md` (append, never renumber), continue. Ask only if a wrong guess is costly to undo.
 
 ## Workflow
-Milestones are planned in `plans/Mx-<name>.md` (template `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. End of a milestone: tests + validate + build green, docs and `README.md` updated, status below updated. Mockups: `plans/mockups.png`.
+1. **Plan** with the owner: `/plan-milestone` writes `plans/Mx-<name>.md`; milestones that change what users see get approved mockups first.
+2. **Implement** in a fresh session: `/implement-plan` (owner: "Setze `plans/Mx-….md` um"), no follow-up questions.
+3. **Close** every session: `/close-session`. When fields, rules or modules change, docs and `README.md` change **in the same commit**.
+4. **Lessons learned** (`LL`, always last): process insights go to `docs/lessons-learned.md` as they come up.
 
-## Status / milestones
-M1 Scaffold ✔ (code taken over from Lernwelten, now independent) · M1b Art (biome `lab`, nav icons, map marker, badge symbol) ✔ · M2 Chemistry data, lab exercises + coach ✔ · M3 Free lab, reaction book, periodic table ✔ · M3 Free lab, reaction book, periodic table (planned) · M4 First areas ✔ (`labor`, `stoffe`, `molekuele`, `verbrennung`; 32 lessons) · Area `saeuren-laugen` ✔ (8 lessons, reviewed by the owner) · M5 `nachweise` ✔ (8 lessons, reviewed by the owner) · M6 `kueche` ✔ (8 lessons, reviewed by the owner) · M7 `metalle` ✔ (8 lessons, reviewed by the owner) · M8 `organik` ✔ (8 lessons, reviewed by the owner).
-Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, real physics/chemistry simulation, AI calls in the app.
+Branching: work on the branch the session was given and open a pull request; without one, push to `main`.
+One session per milestone; subagents only for the milestone-end review and broad research. Everything binding is in the repository; Claude's project memory holds at most pointers to it.
+
+## Rules
+- Every fact lives in exactly one place (schema, data, config, one doc); everything else references it.
+- Domain logic is pure (no UI, no clock, no randomness unless injected) and tested without a browser.
+- A rule that can be checked by a test or hook is enforced there, not only written here.
+- Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, real physics/chemistry simulation, AI calls in the app.
+
+## Changing instructions or the process
+Before editing this file, `docs/meta/`, `plans/README.md` or `.claude/`: read `docs/meta/authoring.md` and use `/change-process`.
+
+## Doc map
+| Question | File |
+|---|---|
+| What is done, what is next | `docs/status.md` |
+| How the code is organised (read before the code) | `docs/architecture.md` |
+| What the owner decided | `docs/decisions/README.md` (index, then one file), decisions per milestone in `docs/architecture.md` |
+| What Claude assumed | `docs/assumptions.md` |
+| How content is written | `docs/content-guide.md`; for the owner `docs/inhalte-erstellen.md` |
+| German term ↔ identifier | `docs/glossary.md` |
+| How a plan must look; first mockups | `plans/README.md`, `plans/mockups.png` |
+| How instructions are written, size limits | `docs/meta/authoring.md`, `docs/meta/limits.json` |
+| Finished detail (never required reading) | `docs/archive.md` |
